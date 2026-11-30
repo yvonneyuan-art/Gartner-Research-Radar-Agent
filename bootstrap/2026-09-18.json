@@ -19,6 +19,7 @@
       "id": "8e47fa95de3997b0",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond",
       "title": "Gartner Unveils Top Strategic Predictions for 2027 and Beyond",
+      "title_zh": "面向 2027 年及以后的战略预测",
       "published": "2026-09-15",
       "updated": null,
       "analysts": [
@@ -50,6 +51,7 @@
       "id": "a65509988a97d7a0",
       "url": "https://www.gartner.com/en/documents/8377781",
       "title": "Gartner Magic Quadrant for Server Virtualization Platforms",
+      "title_zh": "服务器虚拟化平台魔力象限",
       "published": "2026-09-14",
       "updated": null,
       "analysts": [
@@ -84,6 +86,7 @@
       "id": "9957225c4c02e5d4",
       "url": "https://www.gartner.com/en/documents/8381581",
       "title": "Critical Capabilities for Server Virtualization Platforms",
+      "title_zh": "服务器虚拟化平台关键能力评估",
       "published": "2026-09-14",
       "updated": null,
       "analysts": [
@@ -120,6 +123,7 @@
       "id": "3316694d4af53d1e",
       "url": "https://www.gartner.com/en/documents/8367249",
       "title": "Securing Agentic AI Against Insider Data Risks",
+      "title_zh": "如何防范智能体 AI 带来的内部数据风险",
       "published": "2026-09-10",
       "updated": null,
       "analysts": [
@@ -149,6 +153,7 @@
       "id": "8816a83a2aae06b4",
       "url": "https://www.gartner.com/en/documents/8363049",
       "title": "Leverage Open-Weight AI Models to Optimize AI Infrastructure Economics",
+      "title_zh": "如何利用开放权重模型改善 AI 基础设施的成本效益",
       "published": "2026-09-09",
       "updated": null,
       "analysts": [
@@ -180,6 +185,7 @@
       "id": "ca6dac24150de111",
       "url": "https://www.gartner.com/en/documents/8353849",
       "title": "Critical Capabilities for Container Management",
+      "title_zh": "容器管理关键能力评估",
       "published": "2026-09-08",
       "updated": null,
       "analysts": [
@@ -218,6 +224,7 @@
       "id": "c6c4a564bdbde37e",
       "url": "https://www.gartner.com/en/documents/8345417",
       "title": "Gartner Magic Quadrant for Distributed Hybrid Infrastructure",
+      "title_zh": "分布式混合基础设施魔力象限",
       "published": "2026-09-07",
       "updated": null,
       "analysts": [
@@ -252,6 +259,7 @@
       "id": "ec8ad6c936e73ebf",
       "url": "https://www.gartner.com/en/documents/8353449",
       "title": "Where AI Agents Add Immediate Value in K8s Ops",
+      "title_zh": "AI 智能体在哪些 Kubernetes 运维场景中能立即发挥作用？",
       "published": "2026-09-07",
       "updated": null,
       "analysts": [
@@ -282,6 +290,7 @@
       "id": "ea80b06282cde0ae",
       "url": "https://www.gartner.com/en/documents/8340217",
       "title": "Gartner Magic Quadrant for Container Management",
+      "title_zh": "容器管理魔力象限",
       "published": "2026-09-02",
       "updated": null,
       "analysts": [
@@ -319,6 +328,7 @@
       "id": "221a518cf4b77932",
       "url": "https://www.gartner.com/en/documents/8300053",
       "title": "How to Optimize the ROI for Data Agents",
+      "title_zh": "如何提高数据智能体的投资回报率",
       "published": "2026-08-25",
       "updated": null,
       "analysts": [
@@ -350,6 +360,7 @@
       "id": "045e410d3494d5c8",
       "url": "https://www.gartner.com/en/documents/8287221",
       "title": "AI Infrastructure Health Quadrant: A Framework to Optimize Performance and Token Efficiency",
+      "title_zh": "AI 基础设施健康度象限：如何同时优化性能与 Token 效率",
       "published": "2026-08-20",
       "updated": null,
       "analysts": [

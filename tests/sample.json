@@ -9,6 +9,7 @@
   },
   "extraction": {
     "relevant": true,
+    "title_zh": "服务器虚拟化平台魔力象限",
     "analysts": [
       {"value": "Tony Harvey", "quote": "Tony Harvey"},
       {"value": "Daniel Bowers", "quote": "Daniel Bowers"},

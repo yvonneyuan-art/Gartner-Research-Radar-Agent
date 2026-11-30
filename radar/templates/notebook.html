@@ -44,12 +44,12 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 <label class="lookup" hidden>查找研究<br><input type="search" id="lookup" placeholder="输入编号、研究方向、优先级或关键词"></label><p id="matches" class="meta" aria-live="polite"></p>
 {% for group in groups %}<details class="library-group"><summary>{{ group.label }} <span class="meta">· {{ group.count }} 篇{% if group.tiers.priority %} · P1 {{ group.tiers.priority|length }} 篇{% endif %}</span></summary>
 {% for tier,items in group.tiers.items() if items %}<details class="library-tier" data-tier="{{ tier }}"{% if tier=='priority' %} open{% endif %}><summary>{{ labels[tier] }} · {{ items|length }} 篇</summary>
-{% for r in items %}<article id="r-{{ r.anchor }}" data-priority="{{ labels[tier] }}"><details><summary>[{{ r.number }}] {{ r.title }}</summary><div class="source-body"><h3><a href="{{ r.url }}" rel="noopener noreferrer" target="_blank">{{ r.title }} ↗</a></h3>
+{% for r in items %}<article id="r-{{ r.anchor }}" data-priority="{{ labels[tier] }}" data-original-title="{{ r.title }}"><details><summary>[{{ r.number }}] {{ r.title_zh or r.title }}</summary><div class="source-body"><h3><a href="{{ r.url }}" rel="noopener noreferrer" target="_blank">{{ r.title_zh or r.title }} ↗</a></h3>
 <p class="meta source-meta">{{ r.direction_names|join(' / ') }}<br>发布日期：{{ r.published or '未核实' }}{% if r.updated %} · 更新日期：{{ r.updated }}{% endif %} · 收录日期：{{ r.first_seen }}{% if r.is_new %} <span class="badge status">本周收录</span>{% endif %}<br>分析师：{{ r.analysts|join('、') or '未核实' }} · 全文访问：{{ r.access }}</p><p>{{ r.summary }}</p>
 {% if r.reading and r.reading.note %}<p><strong>阅读提示</strong>　{{ r.reading.note }}</p>{% endif %}{% if r.outline %}<details><summary>公开目录</summary><ul>{% for item in r.outline %}<li>{{ item }}</li>{% endfor %}</ul></details>{% endif %}</div></details></article>{% endfor %}</details>{% endfor %}
 {% if group.related %}<details class="related"><summary>其他方向的相关研究 · {{ group.related|length }} 篇</summary>
-{% for tier,label in labels.items() %}{% set links=group.related|selectattr('priority_label','equalto',label)|list %}{% if links %}<p class="meta">{{ label }}</p><ul>{% for r in links %}<li><a href="#r-{{ r.anchor }}">[{{ r.number }}] {{ r.title }}</a></li>{% endfor %}</ul>{% endif %}{% endfor %}</details>{% endif %}</details>{% endfor %}</section>
-<footer><p>仅使用 Gartner 公开信息。摘要不等于付费全文，未披露的信息不作推测。分析与关注理由为归纳判断。</p>{% for edition in editions %}{% if edition.errors %}<details><summary>{{ edition.end }} 检索缺口</summary><ul>{% for error in edition.errors %}<li>{{ error }}</li>{% endfor %}</ul></details>{% endif %}{% endfor %}</footer></main><script>
+{% for tier,label in labels.items() %}{% set links=group.related|selectattr('priority_label','equalto',label)|list %}{% if links %}<p class="meta">{{ label }}</p><ul>{% for r in links %}<li><a href="#r-{{ r.anchor }}">[{{ r.number }}] {{ r.title_zh or r.title }}</a></li>{% endfor %}</ul>{% endif %}{% endfor %}</details>{% endif %}</details>{% endfor %}</section>
+<footer><p>研究标题为中文译名，点击可查看 Gartner 原文。摘要不等于付费全文，未披露的信息不作推测。分析与关注理由为归纳判断。</p>{% for edition in editions %}{% if edition.errors %}<details><summary>{{ edition.end }} 检索缺口</summary><ul>{% for error in edition.errors %}<li>{{ error }}</li>{% endfor %}</ul></details>{% endif %}{% endfor %}</footer></main><script>
 const query = document.getElementById('lookup');
 const groups = [...document.querySelectorAll('.library-group')];
 const cards = [...document.querySelectorAll('article[id]')];
@@ -59,7 +59,7 @@ function searchLibrary() {
   let count = 0;
   const words = term.split(/\s+/);
   for (const card of cards) {
-    const text = (card.dataset.priority + ' ' + card.textContent).toLowerCase();
+    const text = (card.dataset.priority + ' ' + card.dataset.originalTitle + ' ' + card.textContent).toLowerCase();
     card.hidden = !!term && !words.every(word => text.includes(word));
     if (!card.hidden) count++;
   }

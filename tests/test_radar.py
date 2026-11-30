@@ -24,6 +24,16 @@ class RadarTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 canonical(url)
 
+    def test_new_research_needs_a_chinese_title_without_changing_its_identity(self):
+        extraction = self.fixture['extraction']
+        for invalid in (None, '', 'Server Virtualization'):
+            with self.subTest(title=invalid), self.assertRaisesRegex(ValueError, 'Chinese research title'):
+                clean_record(self.fixture['hit'], dict(extraction, title_zh=invalid), self.config['topics'])
+        state = classify(self.record, None, date(2026, 9, 12), date(2026, 9, 18))
+        revised = dict(self.record, title_zh='服务器虚拟化平台的魔力象限')
+        classify(revised, state, date(2026, 9, 19), date(2026, 9, 25))
+        self.assertEqual(revised['status'], '已收录')
+
     def test_missing_proof_cannot_create_metadata(self):
         obj = copy.deepcopy(self.fixture['extraction'])
         obj['analysts'] = [{'value': 'Invented Person', 'quote': 'Tony Harvey'}]
@@ -97,7 +107,9 @@ class RadarTests(unittest.TestCase):
             render(first, data / 'site')
             html = (data / 'site/index.html').read_text()
             self.assertNotIn('<script>alert(1)</script>', html)
-            self.assertIn('&lt;script&gt;alert(1)&lt;/script&gt;', html)
+            self.assertIn('data-original-title="&lt;script&gt;alert(1)&lt;/script&gt;"', html)
+            self.assertIn('[001] 服务器虚拟化平台魔力象限</summary>', html)
+            self.assertIn('>服务器虚拟化平台魔力象限 ↗</a>', html)
             with self.assertRaises(ServiceError):
                 notify(data, '2026-09-18', 'https://example.com', 'webhook')
 
