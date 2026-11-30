@@ -19,6 +19,7 @@ def prose(value):
 def notebook(editions):
     """Merge documents across editions; append analysis within each module."""
     records, aliases, cores, signals, themes = {}, {}, [], [], {}
+    backreads = []
     seen = {}
     latest = editions[-1]['end']
 
@@ -39,6 +40,12 @@ def notebook(editions):
             previous = records.get(key)
             merged = dict(previous or {})
             merged.update({k: v for k, v in record.items() if v or k not in merged})
+            # A later title-only hit must not replace a useful, reviewed abstract.
+            if (previous and previous.get('reading', {}).get('tier') in ('priority', 'reference')
+                    and record.get('reading', {}).get('tier') == 'lead'):
+                for field in ('reading', 'summary', 'why', 'outline'):
+                    if field in previous:
+                        merged[field] = previous[field]
             merged['first_seen'] = previous['first_seen'] if previous else end
             merged['anchor'] = previous['anchor'] if previous else record['id']
             merged['is_new'] = merged['first_seen'] == latest
@@ -48,6 +55,8 @@ def notebook(editions):
         signal_points = points(edition['analysis']['signals'], 'signals')
         if signal_points:
             signals.append({'date': end, 'points': signal_points})
+        for item in edition['analysis'].get('backreads', []):
+            backreads.append(dict(item, date=end))
         for topic in edition['active_topics']:
             topic_points = points(edition['analysis']['themes'].get(topic, []), topic)
             if topic_points:
@@ -56,6 +65,11 @@ def notebook(editions):
     for number, record in enumerate(ordered, start=1):
         record['number'] = f'{number:03d}'
     numbers = {r['anchor']: r['number'] for r in ordered}
-    return dict(title=TITLE, records=ordered[::-1], aliases=aliases, numbers=numbers, cores=cores[::-1],
+    labels = {'priority': '优先阅读', 'reference': '专题参考', 'lead': '待核实线索', 'peripheral': '低相关归档'}
+    groups = {tier: [] for tier in labels}
+    for r in reversed(ordered):
+        tier = r.get('reading', {}).get('tier', 'lead')
+        groups[tier if tier in groups else 'lead'].append(r)
+    return dict(groups=groups, labels=labels, backreads=backreads, title=TITLE, records=ordered[::-1], aliases=aliases, numbers=numbers, cores=cores[::-1],
                 signals=signals[::-1], themes={topic: blocks[::-1] for topic, blocks in themes.items()},
                 latest=editions[-1], editions=editions[::-1])

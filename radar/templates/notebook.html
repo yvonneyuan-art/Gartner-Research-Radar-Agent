@@ -13,12 +13,72 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 @media(min-width:1100px){main{width:calc(100% - 400px);margin:0 auto}.sidebar-nav{position:fixed;top:44px;left:16px;width:180px;max-height:calc(100vh - 88px);overflow-y:auto;display:flex;flex-direction:column;gap:8px;margin:0;padding:20px 14px;background:var(--white);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 24px #11539108}.nav-heading{display:block;padding:0 10px 14px;font-weight:700;color:var(--brand-dark)}.nav-heading small{display:block;font-size:12px;font-weight:400;color:var(--muted);margin-top:4px}.sidebar-nav a{display:block;border-color:transparent;padding:10px 12px}.sidebar-nav a:hover,.sidebar-nav a:focus-visible{background:var(--tint);border-color:#c6ddf3}.sidebar-nav .nav-top{margin:16px 0 0;border-top:1px solid var(--line);border-radius:0;font-size:12px;color:var(--muted)}}
 @media(max-width:1099px){section,article,.anchor{scroll-margin-top:92px}}
 @media print{body{background:white;border-top:0}main{padding:0;width:auto;margin:0}.sidebar-nav{display:none}.hero{background:#eef4fa;color:var(--ink);border:1px solid var(--line)}.hero h2,.hero a,.hero .history time,.hero .muted{color:var(--brand-dark)}.topic,article{break-inside:avoid}}
+
+.archive,.library-group{background:white;border:1px solid var(--line);border-radius:8px;padding:11px 18px}.archive>summary,.library-group>summary{font-weight:650}
+.library-group article{padding:0;margin:0;border:0;border-top:1px solid var(--line);border-radius:0}
+.library-group article>details{margin:0;padding:12px 0}.library-group article summary{font-weight:550;overflow-wrap:anywhere}
+.source-body{padding:0 8px 4px}.source-body p{margin:8px 0}.lookup[hidden]{display:none}.lookup{display:block;margin:12px 0 18px}.lookup input{font:inherit;width:min(100%,34rem);padding:8px 12px;border:1px solid #9ab0c5;border-radius:5px;margin-top:4px}
+.reading{border-left:3px solid var(--brand);background:white;padding:12px 20px;margin:12px 0}.reading h4{margin:0 0 4px;color:var(--brand-dark)}.reading .point{margin:0}
+.library-group article:target{border:2px solid var(--brand);padding:0 10px;background:#eaf3fc}
 </style></head><body><main id="report-top">
 {% macro points(items) %}{% for p in items %}<p class="point">{{ p.text }} <span class="refs">{% for id in p.sources %}{% if id in aliases %}<a href="#r-{{ aliases[id] }}">[{{ numbers[aliases[id]] }}]</a> {% endif %}{% endfor %}</span></p>{% endfor %}{% endmacro %}
-<div class="overline">GARTNER / RESEARCH RADAR</div><h1>{{ title }}</h1><p class="meta">最近更新：{{ latest.end }} · 累计收录 {{ records|length }} 项研究</p>
-<nav class="sidebar-nav" aria-label="周报目录"><div class="nav-heading">周报目录<small>{{ latest.end }}</small></div><a href="#judgments">核心判断</a>{% if themes %}<a href="#themes">主题进展</a>{% endif %}{% if signals %}<a href="#signals">跨主题趋势</a>{% endif %}<a href="#sources">研究汇总</a><a class="nav-top" href="#report-top">返回顶部 ↑</a></nav>
-<section id="judgments"><h2>核心判断</h2>{% for block in cores %}{% if block.date == latest.end %}{% if block.points %}<div class="hero judgment-card anchor" id="edition-{{ block.date }}"><h3><time>{{ block.date }}</time> <span class="badge status">本周新增</span></h3>{{ points(block.points) }}</div>{% else %}<div class="judgment-empty anchor" id="edition-{{ block.date }}"><time>{{ block.date }}</time><p class="muted">本次暂无新的核心判断。</p></div>{% endif %}{% elif block.points %}<details class="judgment-history anchor" id="edition-{{ block.date }}"><summary><time>{{ block.date }}</time><span class="history-hint">历史判断 · 点击展开</span></summary><div class="history-body">{{ points(block.points) }}</div></details>{% else %}<div class="anchor" id="edition-{{ block.date }}"></div>{% endif %}{% endfor %}</section>
-{% if themes %}<section id="themes"><h2>按主题看进展</h2><div class="topics">{% for topic, blocks in themes.items() %}<div class="topic"><h3>{{ topic }}</h3>{% for block in blocks %}{% if block.date == latest.end %}<div class="history"><time>{{ block.date }}</time>{% if block.points %} <span class="badge status">本周新增</span>{% endif %}{{ points(block.points) }}</div>{% else %}<details class="history topic-history"><summary><time>{{ block.date }}</time><span class="topic-hint">历史洞察 · 点击展开</span></summary>{{ points(block.points) }}</details>{% endif %}{% endfor %}</div>{% endfor %}</div></section>{% endif %}
-{% if signals %}<section id="signals"><h2>跨主题趋势信号</h2>{% for block in signals %}{% if block.date == latest.end %}<div class="history"><time>{{ block.date }}</time>{% if block.points %} <span class="badge status">本周新增</span>{% endif %}{{ points(block.points) }}</div>{% else %}<details class="history topic-history"><summary><time>{{ block.date }}</time><span class="topic-hint">历史洞察 · 点击展开</span></summary>{{ points(block.points) }}</details>{% endif %}{% endfor %}<p class="muted">趋势分析为对公开资料的归纳与推断。</p></section>{% endif %}
-<section id="sources"><h2>研究汇总</h2><p class="meta">文章按日期从老到新编号，从 001 开始；页面按新到老展示。日期未披露的研究使用首次收录日期。</p>{% for r in records %}<article id="r-{{ r.anchor }}"><h3><a href="{{ r.url }}" target="_blank" rel="noopener noreferrer">[{{ r.number }}] {{ r.title }} ↗</a></h3><p class="meta source-meta">{{ r.topics|join(' / ') }}<br>发布日期：{{ r.published or '未披露' }}{% if r.is_new %}{% if not r.published %} · 收录日期：{{ r.first_seen }}{% endif %} <span class="badge status">本周新增</span>{% endif %}{% if r.updated %} · 更新日期：{{ r.updated }}{% endif %} · 分析师：{{ r.analysts|join('、') or '未披露' }} · 全文访问：{{ r.access }}</p><p>{{ r.summary }}</p>{% if r.outline %}<details><summary>公开目录</summary><ul>{% for item in r.outline %}<li>{{ item }}</li>{% endfor %}</ul></details>{% endif %}{% if r.why %}<p><strong>关注理由：</strong>{{ r.why }}</p>{% endif %}</article>{% endfor %}</section>
-<footer><p>仅使用 Gartner 公开信息。摘要不等于付费全文，未披露的信息不作推测。分析与关注理由为归纳判断。</p>{% for edition in editions %}{% if edition.errors %}<details><summary>{{ edition.end }} 检索缺口</summary><ul>{% for error in edition.errors %}<li>{{ error }}</li>{% endfor %}</ul></details>{% endif %}{% endfor %}<p class="notice">{{ latest.no_new_summary }}</p></footer></main></body></html>
+<div class="overline">GARTNER / RESEARCH RADAR</div><h1>{{ title }}</h1><p class="meta">最近更新：{{ latest.end }} · 本周收录 {{ records|selectattr('is_new')|list|length }} 篇 · 确认本期发布或更新 {{ latest.new_count }} 篇</p>
+<nav class="sidebar-nav" aria-label="周报目录"><div class="nav-heading">周报目录<small>{{ latest.end }}</small></div><a href="#judgments">核心判断</a><a href="#themes">主题进展与补读</a>{% if signals %}<a href="#signals">跨主题趋势</a>{% endif %}<a href="#sources">研究汇总</a><a class="nav-top" href="#report-top">返回顶部 ↑</a></nav>
+{% macro dated(d, label) %}<time>{{ d }}</time> <span class="badge status">{{ label }}</span>{% endmacro %}
+<section id="judgments"><h2>核心判断</h2>
+{% set current = cores[0] %}<div id="edition-{{ current.date }}" class="anchor {{ 'hero judgment-card' if current.points else 'judgment-empty' }}">
+{% if current.points %}<h3>{{ dated(current.date, '本周进展') }}</h3>{{ points(current.points) }}{% else %}<time>{{ current.date }}</time> · 本期暂无可确认的新判断。{% endif %}</div>
+{% if cores|length > 1 %}<details class="archive"><summary>历史核心判断</summary>{% for block in cores[1:] %}<details class="judgment-history anchor" id="edition-{{ block.date }}"><summary><time>{{ block.date }}</time></summary><div class="history-body">{{ points(block.points) if block.points else '当期未形成新判断。' }}</div></details>{% endfor %}</details>{% endif %}</section>
+
+<section id="themes"><h2>按主题看进展</h2>
+{% for topic, blocks in themes.items() %}{% for b in blocks if b.date == latest.end %}<div class="topic"><h3>{{ topic }}</h3>{{ dated(b.date, '本周进展') }}{{ points(b.points) }}</div>{% endfor %}{% endfor %}
+{% set picks = backreads|selectattr('date','equalto',latest.end)|list %}{% if picks %}<h3>{{ dated(latest.end,'本期补读') }}</h3>{% for p in picks %}<div class="reading"><h4>{{ p.topic }}</h4>{{ points([p]) }}</div>{% endfor %}{% endif %}
+<p class="meta">{{ latest.no_new_summary }}</p>
+{% if editions|length > 1 %}<details class="archive"><summary>历史主题洞察与补读</summary>{% for e in editions[1:] %}{% set ns=namespace(has=false) %}{% for topic,blocks in themes.items() %}{% if blocks|selectattr('date','equalto',e.end)|list %}{% set ns.has=true %}{% endif %}{% endfor %}
+{% set prior=backreads|selectattr('date','equalto',e.end)|list %}{% if ns.has or prior %}<details class="history"><summary>{{ e.end }}</summary>{% for topic,blocks in themes.items() %}{% for b in blocks if b.date == e.end %}<h4>{{ topic }}</h4>{{ points(b.points) }}{% endfor %}{% endfor %}{% for p in prior %}<h4>{{ p.topic }} · 当期补读</h4>{{ points([p]) }}{% endfor %}</details>{% endif %}{% endfor %}</details>{% endif %}</section>
+
+{% if signals %}<section id="signals"><h2>跨主题趋势信号</h2>{% for b in signals if b.date==latest.end %}{{ dated(b.date,'本周进展') }}{{ points(b.points) }}{% endfor %}
+{% set past=signals|rejectattr('date','equalto',latest.end)|list %}{% if past %}<details class="archive"><summary>历史跨主题信号</summary>{% for b in past %}<details><summary>{{ b.date }}</summary>{{ points(b.points) }}</details>{% endfor %}</details>{% endif %}</section>{% endif %}
+
+<section id="sources"><h2>研究汇总</h2><p class="meta">共 {{ records|length }} 篇，按阅读价值分组。点开标题可查看摘要、日期与原文。</p>
+<label class="lookup" hidden>查找研究<br><input type="search" id="lookup" placeholder="输入编号、主题或关键词"></label><p id="matches" class="meta" aria-live="polite"></p>
+{% for tier,items in groups.items() if items %}<details class="library-group" data-tier="{{ tier }}"><summary>{{ labels[tier] }} · {{ items|length }} 篇</summary>
+{% for r in items %}<article id="r-{{ r.anchor }}"><details><summary>[{{ r.number }}] {{ (r.reading.note if r.reading and r.reading.note else r.title) if tier=='priority' else r.title }}</summary><div class="source-body"><h3><a href="{{ r.url }}" rel="noopener noreferrer" target="_blank">{{ r.title }} ↗</a></h3>
+<p class="meta source-meta">{{ r.topics|join(' / ') }}<br>发布日期：{{ r.published or '未核实' }}{% if r.updated %} · 更新日期：{{ r.updated }}{% endif %} · 收录日期：{{ r.first_seen }}{% if r.is_new %} <span class="badge status">本周收录</span>{% endif %}<br>分析师：{{ r.analysts|join('、') or '未核实' }} · 全文访问：{{ r.access }}</p><p>{{ r.summary }}</p>
+{% if tier!='priority' and r.reading and r.reading.note %}<p><strong>阅读提示</strong>　{{ r.reading.note }}</p>{% endif %}{% if r.outline %}<details><summary>公开目录</summary><ul>{% for item in r.outline %}<li>{{ item }}</li>{% endfor %}</ul></details>{% endif %}</div></details></article>{% endfor %}</details>{% endfor %}</section>
+<footer><p>仅使用 Gartner 公开信息。摘要不等于付费全文，未披露的信息不作推测。分析与关注理由为归纳判断。</p>{% for edition in editions %}{% if edition.errors %}<details><summary>{{ edition.end }} 检索缺口</summary><ul>{% for error in edition.errors %}<li>{{ error }}</li>{% endfor %}</ul></details>{% endif %}{% endfor %}</footer></main><script>
+const query = document.getElementById('lookup');
+const groups = [...document.querySelectorAll('.library-group')];
+const cards = [...document.querySelectorAll('article[id]')];
+query.closest('label').hidden = false;
+function searchLibrary() {
+  const term = query.value.trim().toLowerCase();
+  let count = 0;
+  for (const card of cards) {
+    card.hidden = !!term && !card.textContent.toLowerCase().includes(term);
+    if (!card.hidden) count++;
+  }
+  for (const group of groups) {
+    group.hidden = !!term && !group.querySelector('article:not([hidden])');
+    group.open = !!term && !group.hidden;
+  }
+  document.getElementById('matches').textContent = term ? '找到 ' + count + ' 篇' : '';
+}
+query.addEventListener('input', searchLibrary);
+function revealTarget() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (!target) return;
+  if (target.matches('article') && query.value) { query.value = ''; searchLibrary(); }
+  for (let el = target; el; el = el.parentElement) {
+    if (el.tagName === 'DETAILS') el.open = true;
+  }
+  if (target.matches('article')) target.querySelector('details').open = true;
+  requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+}
+window.addEventListener('hashchange', revealTarget);
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link && link.hash === location.hash) revealTarget();
+});
+revealTarget();
+</script></body></html>

@@ -113,7 +113,9 @@ def decorate(report):
     report['active_topics'] = [t for t in report['topics'] if any(t in r['topics'] for r in report['active_records'])]
     report['inactive_topics'] = [t for t in report['topics'] if t not in report['active_topics']]
     period = '近一个月' if report.get('initial') else '本周'
-    if report['inactive_topics']:
+    if len(report['inactive_topics']) == len(report['topics']):
+        report['no_new_summary'] = period + '未检出可确认的新增或更新研究。'
+    elif report['inactive_topics']:
         report['no_new_summary'] = period + '，' + '、'.join(report['inactive_topics']) + ' 未检出可确认的新增或更新研究。'
     else:
         report['no_new_summary'] = period + '所有跟踪主题均检出新增或更新研究。'

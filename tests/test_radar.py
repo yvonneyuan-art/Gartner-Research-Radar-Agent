@@ -59,6 +59,16 @@ class RadarTests(unittest.TestCase):
         self.assertEqual(result['core'], [])
         self.assertEqual(result['signals'], [])
 
+    def test_background_with_verified_abstract_is_only_a_backread(self):
+        source = dict(self.record, status='补充背景', reading={'tier': 'priority'})
+        item = {'text': '产品选型观察', 'sources': [source['id']], 'topic': 'Virtualization'}
+        reply = {'core': [item], 'themes': {'Virtualization': [item]}, 'backreads': [item, item]}
+        with patch('radar.research.llm', return_value=reply):
+            result = synthesize([source], self.config)
+        self.assertEqual(result['core'], [])
+        self.assertEqual(result['themes']['Virtualization'], [])
+        self.assertEqual(result['backreads'], [item])
+
     def test_offline_render_idempotency_and_html_escape(self):
         with tempfile.TemporaryDirectory() as directory:
             data = Path(directory)
@@ -70,8 +80,8 @@ class RadarTests(unittest.TestCase):
             first['records'][0]['title'] = '<script>alert(1)</script>'
             render(first, data / 'site')
             html = (data / 'site/index.html').read_text()
-            self.assertNotIn('<script>', html)
-            self.assertIn('&lt;script&gt;', html)
+            self.assertNotIn('<script>alert(1)</script>', html)
+            self.assertIn('&lt;script&gt;alert(1)&lt;/script&gt;', html)
             with self.assertRaises(ServiceError):
                 notify(data, '2026-09-18', 'https://example.com', 'webhook')
 
