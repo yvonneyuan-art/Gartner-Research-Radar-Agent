@@ -1208,12 +1208,19 @@
         "text": "企业智能体平台应保留关键资产的可迁移性。Gartner 建议将推理模型与企业拥有的记忆、集成和技能解耦，降低供应商锁定风险。产品启示：Zentrix 可据此检查这些资产能否跨模型、跨平台复用，减少客户更换模型时重建业务能力的成本。",
         "sources": [
           "6b1815a8d62e99fa"
+        ],
+        "topics": [
+          "Agentic AI"
         ]
       },
       {
         "text": "AI 成本管理需要覆盖许可费与运行消耗。Gartner 新增编码代理成本预测工具，关注许可与令牌费用难以预测的问题。产品启示：企业 AI 平台可评估按应用或智能体展示费用构成与预算消耗的能力；该工具针对编码代理，不能直接推定所有 AI 场景均适用。",
         "sources": [
           "76f027ede4c199b0"
+        ],
+        "topics": [
+          "Cloud Management & FinOps",
+          "Agentic AI"
         ]
       }
     ],
@@ -1247,6 +1254,10 @@
         "sources": [
           "3ca1b23a2919587d",
           "76f027ede4c199b0"
+        ],
+        "topics": [
+          "Cloud Management & FinOps",
+          "Agentic AI"
         ]
       }
     ]

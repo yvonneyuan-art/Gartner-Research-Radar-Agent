@@ -1056,18 +1056,34 @@
         "sources": [
           "03394bda4c67bece",
           "0da7f63e195f6999"
+        ],
+        "topics": [
+          "AI Security",
+          "Agentic AI",
+          "Cloud / Private & Hybrid",
+          "Cloud Management & FinOps"
         ]
       },
       {
         "text": "伦敦大会次日给出2027年AI基础设施五大情景及超级云厂商、主权云走向，并称AI将重塑I&O岗位为守护、延展、颠覆三类。对HCI与虚拟化厂商的含义是：需在私有部署形态中预留AI推理与主权合规的差异化选项（推断）。",
         "sources": [
           "3df8269277a4c35f"
+        ],
+        "topics": [
+          "AI Infrastructure",
+          "Cloud / Private & Hybrid",
+          "HCI",
+          "Virtualization"
         ]
       },
       {
         "text": "边缘代理式AI规模化被指向分布式可观测性、安全与token经济三类托管难题，并主张将AIOps、SecOps、FinOps整合为统一边缘平台。对云管理与FinOps产品的含义是：跨域计量与成本归属需覆盖代理与边缘节点（推断）。",
         "sources": [
           "b277df96df58ed51"
+        ],
+        "topics": [
+          "Cloud Management & FinOps",
+          "Agentic AI"
         ]
       }
     ],
@@ -1145,6 +1161,11 @@
         "sources": [
           "03394bda4c67bece",
           "b277df96df58ed51"
+        ],
+        "topics": [
+          "AI Security",
+          "Agentic AI",
+          "Cloud Management & FinOps"
         ]
       },
       {
@@ -1152,6 +1173,13 @@
         "sources": [
           "36fd5704f8235747",
           "3df8269277a4c35f"
+        ],
+        "topics": [
+          "Cloud / Private & Hybrid",
+          "HCI",
+          "Virtualization",
+          "AI Infrastructure",
+          "Agentic AI"
         ]
       }
     ]

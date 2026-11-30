@@ -1629,18 +1629,33 @@
         "text": "新记录提出AI智能体自主运维依赖可机器执行的运维知识，需将基础设施经验、实践与治理控制固化为软件定义的运维控制平面。推断：对私有云与超融合厂商而言，竞争点将从提供虚拟化/云平台转向能否沉淀可复用的运维知识资产与自动化控制面；此类能力当前不可假定已具备。",
         "sources": [
           "813e2c6699ed9f3c"
+        ],
+        "topics": [
+          "Agentic AI",
+          "Cloud / Private & Hybrid",
+          "HCI"
         ]
       },
       {
         "text": "新研究主张生成式AI工作负载需求差异大，过度标准化的基础设施难以扩展与运维，应按工作负载对齐架构。推断：对私有云与HCI方案意味着需支持按工作负载分层的资源池与弹性配置，而非单一统一架构；此为产品设计启示，非Gartner结论。",
         "sources": [
           "4be6a3f4b810d35b"
+        ],
+        "topics": [
+          "AI Infrastructure",
+          "Cloud / Private & Hybrid",
+          "HCI"
         ]
       },
       {
         "text": "新研究指出代理式AI在边缘规模化受制于分布式可观测性、安全与token经济性，需专门托管能力。推断：边缘+代理AI场景对具备统一可观测性与成本度量的私有云管理平台构成需求，但该条为搜索摘要、无日期，仅作方向参考。",
         "sources": [
           "b277df96df58ed51"
+        ],
+        "topics": [
+          "Cloud Management & FinOps",
+          "Agentic AI",
+          "Cloud / Private & Hybrid"
         ]
       }
     ],
@@ -1721,6 +1736,10 @@
         "sources": [
           "040047f9a3c047eb",
           "4be6a3f4b810d35b"
+        ],
+        "topics": [
+          "AI Infrastructure",
+          "Cloud / Private & Hybrid"
         ]
       },
       {
@@ -1728,6 +1747,11 @@
         "sources": [
           "813e2c6699ed9f3c",
           "8d3cbcb33188ec4d"
+        ],
+        "topics": [
+          "Agentic AI",
+          "AI Security",
+          "Cloud Management & FinOps"
         ]
       }
     ]

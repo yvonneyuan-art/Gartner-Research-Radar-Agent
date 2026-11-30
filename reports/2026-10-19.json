@@ -673,12 +673,20 @@
         "text": "智能体身份集成仍需保留独立的权限控制。Gartner 对 Workday 收购 C1.ai 的分析建议 CISO 保留专门的 IAM 控制。产品启示：Zentrix 对接应用厂商身份能力时，应评估独立授权、权限撤销与审计的边界，避免把厂商集成视为完整的身份治理。",
         "sources": [
           "b870fbd16e94e034"
+        ],
+        "topics": [
+          "AI Security",
+          "Agentic AI"
         ]
       },
       {
         "text": "AI 基础设施扩容需要评估需求未兑现的风险。Gartner 预测，若维持当前投资节奏，到 2030 年或有超过 3.5 万亿美元相关支出面临减值风险。产品启示：企业 AI 平台的容量规划可采用分阶段扩容和需求情景测算；该预测不代表私有云项目必然亏损。",
         "sources": [
           "42b3d7c77d4b7b5e"
+        ],
+        "topics": [
+          "AI Infrastructure",
+          "Cloud Management & FinOps"
         ]
       }
     ],
@@ -713,6 +721,10 @@
           "b870fbd16e94e034",
           "df1509bef81a7c73",
           "0b600facdd420802"
+        ],
+        "topics": [
+          "Agentic AI",
+          "AI Security"
         ]
       },
       {
@@ -720,6 +732,11 @@
         "sources": [
           "42b3d7c77d4b7b5e",
           "c6ad67401c6d1cbf"
+        ],
+        "topics": [
+          "AI Infrastructure",
+          "Cloud Management & FinOps",
+          "Agentic AI"
         ]
       }
     ]

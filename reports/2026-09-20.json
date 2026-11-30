@@ -634,12 +634,19 @@
         "text": "AI安全被单列为增长市场：Gartner预计保障AI市场2027年达47.83亿美元，同比增长68.7%，细分包含AI应用安全、使用控制、治理平台与网关，AI代理攻击与供应链风险为主要推动力。",
         "sources": [
           "ba5bde83f980f49c"
+        ],
+        "topics": [
+          "AI Security",
+          "Agentic AI"
         ]
       },
       {
         "text": "规模化落地仍是瓶颈：Gartner调查称仅22%的组织成功在多业务单元规模化AI，但85%职能负责人计划2026年增加支出，显示投入与产出之间存在落差。",
         "sources": [
           "468758113524aad1"
+        ],
+        "topics": [
+          "Cloud Management & FinOps"
         ]
       }
     ],
