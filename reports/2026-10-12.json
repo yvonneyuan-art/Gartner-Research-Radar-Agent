@@ -92,7 +92,11 @@
           "quote": "Already a Gartner client?\nLog In"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考 API 管理与应用模块化对智能体集成的约束。"
+      }
     },
     {
       "id": "6da94b3ef9aaaa4d",
@@ -148,7 +152,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "面向创新团队的一般流程，难以指导平台选型。"
+      }
     },
     {
       "id": "99d756776ff89b7c",
@@ -209,7 +217,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考影子 AI 涉及日志、备份、训练数据时的留存风险。"
+      }
     },
     {
       "id": "963d086bdd1db83e",
@@ -273,7 +285,11 @@
           "quote": "Journalists can receive additional information and/or request an interview with Stephanie Clement"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "人力资源峰会，主要讨论绩效与管理岗位。"
+      }
     },
     {
       "id": "f9272d19cf5097ce",
@@ -317,7 +333,11 @@
           "quote": ""
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "重点是 CIO 与人力资源部门的组织协作。"
+      }
     },
     {
       "id": "bb76ce70328e5164",
@@ -379,7 +399,11 @@
           "quote": "Already a Gartner client?\nLog In\nTo access these insights and much more, talk to Gartner today."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可查智能体开发生命周期中的软件质量保障市场。"
+      }
     },
     {
       "id": "df1509bef81a7c73",
@@ -489,7 +513,11 @@
           "quote": "Gartner client? Log in for personalized search results."
         }
       },
-      "status": "本周更新"
+      "status": "本周更新",
+      "reading": {
+        "tier": "peripheral",
+        "note": "面向制造业工业资产与应用竞争。"
+      }
     },
     {
       "id": "76a682e440839992",
@@ -588,7 +616,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "公开材料没有列出题名提到的七项做法。"
+      }
     },
     {
       "id": "5f6f0ad315905562",
@@ -662,7 +694,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "只有选型主题，没有实际选择标准。"
+      }
     },
     {
       "id": "e6d54fd76a84f82c",
@@ -726,7 +762,11 @@
           "quote": "Already a Gartner client?\nLog In"
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于解释模型定价和调用频率对可变成本的影响。"
+      }
     },
     {
       "id": "fbfaf8d9267eee4c",
@@ -773,7 +813,11 @@
           "quote": "Already a Gartner client?\nLog In"
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "peripheral",
+        "note": "主要讨论零售转化和购物助手。"
+      }
     },
     {
       "id": "41fd5be77a4d7ff9",
@@ -822,7 +866,11 @@
           "quote": "Gartner clients can learn more in 3 Tips to Tackle Cultural Inhibitors to Data Governance Success."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "提供治理采用阻力与组织协作的调查背景。"
+      }
     },
     {
       "id": "276f98bac812e538",
@@ -881,7 +929,11 @@
           "quote": ""
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "安全峰会背景，适合按具体威胁查阅。"
+      }
     },
     {
       "id": "c646ba6d953b93df",
@@ -932,7 +984,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "priority",
+        "note": "智能体互相通信时，应能追溯发起方、责任人和执行记录。"
+      }
     }
   ],
   "analysis": {

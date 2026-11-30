@@ -52,7 +52,11 @@
           "quote": ""
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考终端运维引入智能体时的授权边界与费用控制。"
+      }
     },
     {
       "id": "3df8269277a4c35f",
@@ -161,7 +165,11 @@
           "quote": "Gartner clients can read more in Top Strategic Technology Trends in Software Engineering for 2026, 2H Update."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可查软件工程中的代理沙箱、本地推理与评估驱动开发。"
+      }
     },
     {
       "id": "286fed6de8ed76ec",
@@ -205,7 +213,11 @@
           "quote": "Members of the media can find additional information and insights in the"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "讨论营销高管的岗位职责变化。"
+      }
     },
     {
       "id": "b277df96df58ed51",
@@ -255,7 +267,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "peripheral",
+        "note": "以边缘托管服务为主要研究对象。"
+      }
     },
     {
       "id": "42d2d8b06a267862",
@@ -292,7 +308,11 @@
           "quote": "Gartner clients can log in to access the full library."
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "peripheral",
+        "note": "聚焦供应链行业应用。"
+      }
     },
     {
       "id": "0b4e4bbcae88af68",
@@ -323,7 +343,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "缺少具体自适应风险治理策略。"
+      }
     },
     {
       "id": "dff91dbbca4261b8",
@@ -361,7 +385,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "缺少 I&O 效能诊断维度。"
+      }
     },
     {
       "id": "e0ba04891dab8d95",
@@ -398,7 +426,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "缺少数据与 AI 产品的交付方法。"
+      }
     },
     {
       "id": "aefe458c649b3a7b",
@@ -435,7 +467,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "仅有 Gartner 的通用研究介绍。"
+      }
     },
     {
       "id": "a89e8eab928777f5",
@@ -472,7 +508,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "缺少迁移服务评价标准的具体变化。"
+      }
     },
     {
       "id": "3715acad5e73b112",
@@ -510,7 +550,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "没有披露同行实施经验。"
+      }
     },
     {
       "id": "c86aaa370b8cc9ca",
@@ -547,7 +591,11 @@
           "quote": "Gartner research, which includes in-depth proprietary studies"
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "未给出数据素养与 AI 治理问题的具体证据。"
+      }
     },
     {
       "id": "99fb32eb050f54fa",
@@ -585,7 +633,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "缺少架构整合方案与价值依据。"
+      }
     },
     {
       "id": "7a72f2fe79fd5d4a",
@@ -689,7 +741,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可查企业扩大 AI 使用时的责任归属机制。"
+      }
     },
     {
       "id": "76659507144a5de2",
@@ -734,7 +790,11 @@
           "quote": "Gartner clients can read more in Forecast: AI Spending, Worldwide, 2025-2030, 1Q26."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "全球 AI 支出的早期预测，引用时应与更新批次区分。"
+      }
     },
     {
       "id": "588e57c96ef1f929",
@@ -779,7 +839,11 @@
           "quote": "Gartner clients can read more in Forecast Analysis: AI-Optimized IaaS, Worldwide, 2026."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于解释训练与推理支出结构的变化。"
+      }
     },
     {
       "id": "0da7f63e195f6999",
@@ -846,7 +910,11 @@
           "quote": "We are bringing you news and highlights from the Gartner IT Infrastructure, Operations & Cloud Strategies Conference, taking place this week in London, U.K. Below is a collection of the key announcements and insights coming out of the conference."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "多主题会议综述，适合回查主权云与运维议题。"
+      }
     },
     {
       "id": "03394bda4c67bece",
@@ -893,7 +961,11 @@
           "quote": "Gartner clients can read more in 2026 Heads of Infrastructure and IT Operations Priority: Scaling Agentic AI in I&O and Why Most Agentic AI Strategies Fail: 8 Critical Pitfalls I&O Must Avoid."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可回查企业 I&O 调查中的非人类身份与运行时治理问题。"
+      }
     },
     {
       "id": "c9620fcb5a81a76f",
@@ -946,7 +1018,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可查 I&O 团队引入自主工作流的组织框架。"
+      }
     }
   ],
   "analysis": {

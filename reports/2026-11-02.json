@@ -64,7 +64,11 @@
           "quote": "Already a Gartner client?\nLog In"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "适合查编码代理许可费与用量费的预算边界。"
+      }
     },
     {
       "id": "42c6d29fecb52036",
@@ -185,7 +189,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "priority",
+        "note": "采购智能体平台时，检查更换推理模型后记忆、集成与技能能否继续使用。"
+      }
     },
     {
       "id": "f919484be6dab2c0",
@@ -234,7 +242,11 @@
           "quote": "Learn more in the complimentary Gartner webinar How Soaring Memory Prices Are Changing Technology Spending."
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "全球 IT 支出预测，适合做市场规模背景。"
+      }
     },
     {
       "id": "b9d7e718d447245c",
@@ -273,7 +285,11 @@
           "quote": "Gartner clients can log in to access the full library"
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考基础设施技术债如何影响 AI 平台投资。"
+      }
     },
     {
       "id": "929762a81a7efc5a",
@@ -310,7 +326,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "只有议程标题与通用研究介绍。"
+      }
     },
     {
       "id": "624d574f9df3b7c6",
@@ -350,7 +370,11 @@
           "quote": "Gartner clients can log in to access the full library."
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "摘要列出规划主题，但缺少对应的规划建议。"
+      }
     },
     {
       "id": "2e28c8b444fb4f19",
@@ -387,7 +411,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "peripheral",
+        "note": "主要面向人力资源部门。"
+      }
     },
     {
       "id": "d07c265b59b073d9",
@@ -424,7 +452,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "未披露路线图的实质步骤。"
+      }
     },
     {
       "id": "f5636e7acf3763ae",
@@ -461,7 +493,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "通用平台介绍没有提供影子 AI 治理办法。"
+      }
     },
     {
       "id": "080785526714472b",
@@ -499,7 +535,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "缺少对具体智能体风险与影响的说明。"
+      }
     },
     {
       "id": "d3d4a9bfc37aeee5",
@@ -537,7 +577,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "仿真环境用于评估智能体的产品观察。"
+      }
     },
     {
       "id": "99edd93104971de3",
@@ -574,7 +618,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可查内部审计人员关注的身份、责任与第三方依赖。"
+      }
     },
     {
       "id": "1d5b4536ee2a14be",
@@ -611,7 +659,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "数字通信治理市场背景，摘要没有具体厂商比较。"
+      }
     },
     {
       "id": "3fe71169283d3049",
@@ -648,7 +700,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可查跨部门治理智能体扩散的组织安排。"
+      }
     },
     {
       "id": "77c6eebf373d5dd5",
@@ -685,7 +741,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "peripheral",
+        "note": "人力资源部门的治理指南。"
+      }
     },
     {
       "id": "52462669ab05e19e",
@@ -722,7 +782,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "按能力与风险配置智能体自主性的讨论。"
+      }
     },
     {
       "id": "3ca1b23a2919587d",
@@ -760,7 +824,11 @@
           "quote": "Included in Full Research."
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "priority",
+        "note": "用每个成功任务的成本比较模型与路由，能把重试和失败计入选型。"
+      }
     },
     {
       "id": "53a2d10961ece8c4",
@@ -800,7 +868,11 @@
           "quote": "Gartner clients can log in to access the full library"
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "priority",
+        "note": "决定智能体工作负载放在哪里时，综合比较合规边界、延迟与结果成本。"
+      }
     },
     {
       "id": "18c04a9ea83cb113",
@@ -856,7 +928,11 @@
           "quote": "Already a Gartner client?\nLog In\nTo access these insights and much more, talk to Gartner today."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "priority",
+        "note": "将智能体技能作为软件资产管理时，需明确归属、审批和退役流程。"
+      }
     },
     {
       "id": "40cd284f7f049ed7",
@@ -916,7 +992,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "软件资产管理外包的采购背景。"
+      }
     },
     {
       "id": "49ac24c16d81c884",
@@ -969,7 +1049,11 @@
           "quote": "Gartner clients can read more in Top AI Trends in Infrastructure and IT Operations for 2027."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可回看 I&O 对混合 AI、Token 成本和自主运维的趋势预测。"
+      }
     },
     {
       "id": "02119cdc8b1d67fd",
@@ -1019,7 +1103,11 @@
           "quote": "Non-clients can find more information here."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "适合查 CIO 层的 AI 投资与治理安排。"
+      }
     },
     {
       "id": "3949f755385e99c3",
@@ -1080,7 +1168,11 @@
           "quote": "Gartner client?Log in for personalized search results."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可供查阅企业治理计划的先后顺序。"
+      }
     }
   ],
   "analysis": {

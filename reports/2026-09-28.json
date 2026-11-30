@@ -58,7 +58,11 @@
           "quote": "Gartner clients can read more inCurrent State of AI in Finance, 2026and nonclients can read The CFO Report."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "主要讨论财务部门的投资管理和人才能力。"
+      }
     },
     {
       "id": "76a682e440839992",
@@ -163,7 +167,11 @@
           "quote": "Gartner clients can learn more in 3 Actions CISOs Must Take to Combat AI-Driven Social Engineering and Agentic Threats."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "主题以深度伪造社交工程为主。"
+      }
     },
     {
       "id": "8e35ef634db664d1",
@@ -292,7 +300,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "本周更新"
+      "status": "本周更新",
+      "reading": {
+        "tier": "peripheral",
+        "note": "研究对象是传播风险与叙事情报。"
+      }
     },
     {
       "id": "cc7c5d03e5ce49b4",
@@ -552,7 +564,11 @@
           "quote": "Already a Gartner client?\nLog In"
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "AWS 能力分层适合查竞品覆盖面。"
+      }
     },
     {
       "id": "2a99e7cbc57769fc",
@@ -640,7 +656,11 @@
           "quote": "Already a Gartner client?\nTo access these insights and much more, talk to Gartner today."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "用于讨论智能体工作负载选错开发路径后的重建成本。"
+      }
     }
   ],
   "analysis": {

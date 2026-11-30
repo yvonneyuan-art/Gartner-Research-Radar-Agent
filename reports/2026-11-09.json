@@ -71,7 +71,11 @@
           "quote": "Already a Gartner client?\nLog In"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "priority",
+        "note": "可据此区分资源访问、运行时执行和独立监督三个安全控制位置。"
+      }
     },
     {
       "id": "21a6b364f1a5e0a5",
@@ -130,7 +134,11 @@
           "quote": "Included in Full Research"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "用于采购部门筛选新技术，缺少具体平台决定。"
+      }
     },
     {
       "id": "f7308f1049e52b43",
@@ -188,7 +196,11 @@
           "quote": "We are bringing you news and highlights from the Gartner Customer Service and Support Conference"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "主要面向客户服务业务。"
+      }
     },
     {
       "id": "632155631408452b",
@@ -237,7 +249,11 @@
           "quote": ""
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "结论聚焦客服坐席与用工安排。"
+      }
     },
     {
       "id": "3910d4d17dea1b3b",
@@ -274,7 +290,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可查数字主权方案涉及的自托管、加密与开放标准。"
+      }
     },
     {
       "id": "866fd417aafa9142",
@@ -312,7 +332,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "peripheral",
+        "note": "云 ERP 的行业选型研究。"
+      }
     },
     {
       "id": "7195f064a06d9fee",
@@ -349,7 +373,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "peripheral",
+        "note": "面向非技术管理者的 AI 素养培养。"
+      }
     },
     {
       "id": "05c66d08cedde0c4",
@@ -387,7 +415,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于讨论智能体委托权限与运行时强制执行。"
+      }
     },
     {
       "id": "423f8114e49a2684",
@@ -424,7 +456,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可查低代码平台对应用治理与成本核算的要求。"
+      }
     },
     {
       "id": "b9c5f8ad269438aa",
@@ -474,7 +510,11 @@
           "quote": ""
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "peripheral",
+        "note": "重点是 HR 如何处理节省出的人力。"
+      }
     },
     {
       "id": "d23ddf490029d0b5",
@@ -535,7 +575,11 @@
           "quote": "To access these insights and much more, talk to Gartner today."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可查软件资产管理与 FinOps 托管服务的市场范围。"
+      }
     },
     {
       "id": "f3a6563425d7aace",
@@ -579,7 +623,11 @@
           "quote": "Gartner clients can read more in 2026 Gartner CEO Survey: The Playbook for AI Value Demands a New Operating Model"
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "提供企业证明 AI 回报困难的调查背景。"
+      }
     },
     {
       "id": "1c2b4ceaa1237609",
@@ -625,7 +673,11 @@
           "quote": "Gartner clients can read more in Bridging the AI Trough: 3 Gaps To Close for the 2027 CIO and Technology Executive Agenda."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考试点进入生产前的终止条件。"
+      }
     },
     {
       "id": "5ae6b34b77b0a37a",
@@ -670,7 +722,11 @@
           "quote": "Gartner clients can read more in3Q26 Emerging Risk Reportand nonclients can read the Quarterly Emerging Risks Report."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考管理层对 AI 投资准备度的风险判断。"
+      }
     },
     {
       "id": "cb99f232cebd45ad",
@@ -751,7 +807,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "适合查受治理的企业上下文如何为智能体提供输入。"
+      }
     }
   ],
   "analysis": {

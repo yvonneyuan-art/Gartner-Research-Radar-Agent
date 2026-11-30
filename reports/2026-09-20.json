@@ -114,7 +114,11 @@
           "quote": "Gartner clients can read more in Forecast: AI Spending, Worldwide, 2025-2030, 2Q26."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于回看不同批次的全球 AI 支出预测。"
+      }
     },
     {
       "id": "02333e7b63e21f43",
@@ -151,7 +155,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "priority",
+        "note": "评估 Proxmox 替代方案时，企业支持时段是可单独核验的采购条件。"
+      }
     },
     {
       "id": "ae2a101d1cf085ec",
@@ -206,7 +214,11 @@
           "quote": "Gartner clients can log in to access the full library."
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "peripheral",
+        "note": "面向高管的组织设计，离平台产品选型较远。"
+      }
     },
     {
       "id": "5154094fc1b73ae8",
@@ -247,7 +259,11 @@
           "quote": "Included in Full Research"
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "虚拟机迁移工具选型入口，摘要未列出具体工具差异。"
+      }
     },
     {
       "id": "c5137183dd0b6c78",
@@ -296,7 +312,11 @@
           "quote": "Gartner clients can read more in Forecast: Semiconductors and Electronics, Worldwide, 2024-2030, 2Q26."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "peripheral",
+        "note": "半导体与存储器收入预测，主要对象是硬件市场。"
+      }
     },
     {
       "id": "ba5bde83f980f49c",
@@ -346,7 +366,11 @@
           "quote": "Gartner clients can read more in the report Forecasting the $16.4 Billion Opportunity in Securing AI."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "适合判断 AI 安全预算涉及哪些产品类别。"
+      }
     },
     {
       "id": "8159cfdd6b565839",
@@ -397,7 +421,11 @@
           "quote": ""
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "peripheral",
+        "note": "主要讨论用工结构和人才安排。"
+      }
     },
     {
       "id": "468758113524aad1",
@@ -434,7 +462,11 @@
           "quote": "Gartner clients can read more in C-Suite AI Survey: How High AI Performers Differ From the Rest and C-Suite AI Survey Reveals Misdirected Bets and Overlooked Wins."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可作为讨论企业 AI 跨业务扩展难度的调查依据。"
+      }
     },
     {
       "id": "c3e8d0f746b5e20b",
@@ -498,7 +530,11 @@
           "quote": "Already a Gartner client?\nTo access these insights and much more, talk to Gartner today."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可作 I&O 采用智能体的早期预测背景。"
+      }
     },
     {
       "id": "438562d2f5c95e37",
@@ -574,7 +610,11 @@
           "quote": "To access these insights and much more, talk to Gartner today."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "提供自动化战略的分类，适合查阅编排与流程智能的边界。"
+      }
     }
   ],
   "analysis": {

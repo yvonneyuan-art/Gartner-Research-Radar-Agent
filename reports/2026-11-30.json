@@ -74,7 +74,11 @@
           "quote": "We are bringing you news and highlights from the Gartner IT Infrastructure, Operations & Cloud Strategies Conference"
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "云与智能体的会议材料，不能单独验证虚拟机迁移方案。"
+      }
     },
     {
       "id": "7a72f2fe79fd5d4a",
@@ -114,7 +118,11 @@
           "quote": "Gartner clients can log in to access the full library."
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "可查制定 AI 治理章程时的模板资源。"
+      }
     },
     {
       "id": "b776a278c5b0802b",
@@ -152,7 +160,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "公开摘录没有列出路由策略或单位成本的核算方法。"
+      }
     },
     {
       "id": "b4c10c42fcea00c0",
@@ -162,24 +174,36 @@
         "Agentic AI",
         "AI Security"
       ],
-      "analysts": [],
+      "analysts": [
+        "Tom Powledge",
+        "Matt Milone"
+      ],
       "published": null,
-      "updated": null,
+      "updated": "2026-11-17",
       "research_type": "未知",
       "access": "未知",
-      "summary": "该页面仅有关于Gartner研究的一般性说明，未提供报告正文或目录。标题指向AI安全运营中心(SOC)智能体用于威胁调查的供应商评估，但公开文本中无实质分析内容。",
+      "summary": "Gartner 分析了 Torq 在威胁调查中结合确定性规则、智能体推理和上下文图的做法，同时把告警类型覆盖和托管交付列为市场比较维度。",
       "outline": [],
-      "why": "推断：标题显示涉及AI SOC智能体供应商比较，与Agentic AI及AI安全主题相关，但页面无正文，信息有限。",
-      "evidence_level": "公开页面提取",
+      "why": "产品启示：可查安全运营智能体如何结合确定性规则和智能体推理。",
+      "evidence_level": "公开摘要复核",
       "proof": {
-        "analysts": [],
+        "analysts": [
+          {
+            "value": "Tom Powledge",
+            "quote": "Tom Powledge"
+          },
+          {
+            "value": "Matt Milone",
+            "quote": "Matt Milone"
+          }
+        ],
         "published": {
           "value": null,
           "quote": ""
         },
         "updated": {
-          "value": null,
-          "quote": ""
+          "value": "2026-11-17",
+          "quote": "Last Updated: 17 November 2026"
         },
         "research_type": {
           "value": "unknown",
@@ -190,7 +214,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可查安全运营智能体如何结合确定性规则和智能体推理。"
+      }
     },
     {
       "id": "761d6be0bca4af0b",
@@ -199,20 +227,27 @@
       "topics": [
         "AI Infrastructure"
       ],
-      "analysts": [],
-      "published": null,
+      "analysts": [
+        "Kumar Dhir"
+      ],
+      "published": "2026-11-12",
       "updated": null,
       "research_type": "未知",
       "access": "未知",
-      "summary": "该Gartner文档标题涉及Anthropic的企业发展势头与AI基础设施经济性。公开页面仅包含Gartner研究的一般性说明，未提供报告正文、作者或发布日期等具体内容。",
+      "summary": "Gartner 观察到 Anthropic 从编码工具扩展到企业智能体工作流。按量收入与长期基础设施采购承诺之间存在期限差异，需要结合利用率、客户留存和盈利能力判断风险。",
       "outline": [],
-      "why": "推断：标题涉及AI基础设施经济性，与AI基础设施主题相关；但公开内容仅为通用介绍，无法确认报告类型与分析细节。",
-      "evidence_level": "公开页面提取",
+      "why": "产品启示：可参考按量收入与长期基础设施承诺之间的经营风险。",
+      "evidence_level": "公开摘要复核",
       "proof": {
-        "analysts": [],
+        "analysts": [
+          {
+            "value": "Kumar Dhir",
+            "quote": "Kumar Dhir"
+          }
+        ],
         "published": {
-          "value": null,
-          "quote": ""
+          "value": "2026-11-12",
+          "quote": "Published: 12 November 2026"
         },
         "updated": {
           "value": null,
@@ -227,7 +262,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考按量收入与长期基础设施承诺之间的经营风险。"
+      }
     },
     {
       "id": "67073b003b6e3b3f",
@@ -236,20 +275,32 @@
       "topics": [
         "AI Security"
       ],
-      "analysts": [],
-      "published": null,
+      "analysts": [
+        "Nick Ingelbrecht",
+        "Milly Xiang"
+      ],
+      "published": "2026-11-13",
       "updated": null,
       "research_type": "未知",
       "access": "未知",
-      "summary": "该页面标题为新兴技术：主权AI研究的热门用例，正文仅介绍Gartner研究类型包括专有研究、同业与行业最佳实践、趋势分析和量化建模。未公开报告具体内容。",
+      "summary": "Gartner 预计主权 AI 将影响关键基础设施、金融与医疗等领域，建议产品负责人按目标客户的风险和监管要求选择优先用例。",
       "outline": [],
-      "why": "推断：标题涉及主权AI，与AI安全主题相关，但公开文本仅为研究介绍，无实质内容。",
-      "evidence_level": "公开页面提取",
+      "why": "产品启示：可用于梳理主权 AI 在高监管行业的风险要求。",
+      "evidence_level": "公开摘要复核",
       "proof": {
-        "analysts": [],
+        "analysts": [
+          {
+            "value": "Nick Ingelbrecht",
+            "quote": "Nick Ingelbrecht"
+          },
+          {
+            "value": "Milly Xiang",
+            "quote": "Milly Xiang"
+          }
+        ],
         "published": {
-          "value": null,
-          "quote": ""
+          "value": "2026-11-13",
+          "quote": "Published: 13 November 2026"
         },
         "updated": null,
         "research_type": {
@@ -261,7 +312,11 @@
           "quote": "Gartner research, which includes in-depth proprietary studies"
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于梳理主权 AI 在高监管行业的风险要求。"
+      }
     },
     {
       "id": "79427186e0216843",
@@ -272,20 +327,32 @@
         "AI Security",
         "AI Infrastructure"
       ],
-      "analysts": [],
-      "published": null,
+      "analysts": [
+        "Varsha Mehta",
+        "Nicholas Carter"
+      ],
+      "published": "2026-10-15",
       "updated": null,
       "research_type": "未知",
       "access": "未知",
-      "summary": "该页面标题指向关于多智能体系统AI网关的研究，涉及跨模型、工具与智能体的策略执行。公开提取文本仅含Gartner研究的一般性说明，未提供报告正文、作者或发布详情。",
+      "summary": "Gartner 指出，多智能体系统中的 AI 网关需要在模型、工具和智能体之间的调用路径上执行策略。只做模型路由，无法覆盖智能体之间的委托。",
       "outline": [],
-      "why": "推断：标题同时涉及多智能体(Agentic AI)与策略执行，可能属AI安全与AI基础设施范畴，但公开内容不足以确认报告类型或作者。",
-      "evidence_level": "公开页面提取",
+      "why": "产品启示：当一个智能体把任务交给另一个时，网关策略还需约束后续的工具调用。",
+      "evidence_level": "公开摘要复核",
       "proof": {
-        "analysts": [],
+        "analysts": [
+          {
+            "value": "Varsha Mehta",
+            "quote": "Varsha Mehta"
+          },
+          {
+            "value": "Nicholas Carter",
+            "quote": "Nicholas Carter"
+          }
+        ],
         "published": {
-          "value": null,
-          "quote": ""
+          "value": "2026-10-15",
+          "quote": "Published: 15 October 2026"
         },
         "updated": {
           "value": null,
@@ -300,7 +367,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "补充背景",
+      "reading": {
+        "tier": "priority",
+        "note": "当一个智能体把任务交给另一个时，网关策略还需约束后续的工具调用。"
+      }
     },
     {
       "id": "dab223b1ac4691f8",
@@ -310,20 +381,27 @@
         "Cloud / Private & Hybrid",
         "Cloud Management & FinOps"
       ],
-      "analysts": [],
-      "published": null,
+      "analysts": [
+        "Dylan Roberts"
+      ],
+      "published": "2026-06-11",
       "updated": null,
       "research_type": "未知",
       "access": "未知",
-      "summary": "该文档标题为多云基础设施可观测性指导框架，属于Gartner研究方法类内容，页面仅说明Gartner研究包含深度专有研究、同行与行业最佳实践、趋势分析和量化建模。",
+      "summary": "研究讨论如何统一观测多个公有云上的基础设施。随着 AI 基础设施使用增加，平台团队需要把这类资源纳入现有可观测性治理。",
       "outline": [],
-      "why": "推断：标题聚焦多云基础设施可观测性，与云管理及混合云主题相关，但摘要未给出具体内容，需正文确认分析师与发布日期。",
-      "evidence_level": "搜索摘要",
+      "why": "产品启示：可查多公有云基础设施统一观测如何纳入 AI 工作负载。",
+      "evidence_level": "公开摘要复核",
       "proof": {
-        "analysts": [],
+        "analysts": [
+          {
+            "value": "Dylan Roberts",
+            "quote": "Dylan Roberts"
+          }
+        ],
         "published": {
-          "value": null,
-          "quote": ""
+          "value": "2026-06-11",
+          "quote": "Published: 11 June 2026"
         },
         "updated": {
           "value": null,
@@ -338,7 +416,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可查多公有云基础设施统一观测如何纳入 AI 工作负载。"
+      }
     },
     {
       "id": "c1cb3264a83ebecd",
@@ -376,7 +458,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "目前材料不足以比较 AI TRiSM 服务商。"
+      }
     },
     {
       "id": "ff4145857a3748ff",
@@ -413,7 +499,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "只定位到运行时 IAM 议题，未取得具体控制办法。"
+      }
     },
     {
       "id": "45597531ebb8d4fa",
@@ -450,7 +540,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "只提到多年云承诺，未披露合同治理机制。"
+      }
     },
     {
       "id": "0298bff9fa9d2e1c",
@@ -460,20 +554,27 @@
         "Virtualization",
         "Kubernetes"
       ],
-      "analysts": [],
-      "published": null,
+      "analysts": [
+        "Alexandru Giurovici"
+      ],
+      "published": "2024-08-30",
       "updated": null,
       "research_type": "未知",
       "access": "未知",
-      "summary": "该Gartner文档探讨企业是否应将KubeVirt作为Broadcom(VMware)替代方案来评估，属虚拟化与Kubernetes交叉领域的公开研究页面。",
+      "summary": "Gartner 提供评估框架，用于判断 KubeVirt 能否承担现有本地虚拟化工作负载。评估覆盖技术能力，也考虑组织的实际实施条件。",
       "outline": [],
-      "why": "推断：标题直接指向VMware替代与KubeVirt，与虚拟化及Kubernetes主题相关；仅见公开概述文字。",
-      "evidence_level": "公开页面提取",
+      "why": "产品启示：评估 KubeVirt 替代 VMware 时，需同时验证技术可行性与团队实施条件。",
+      "evidence_level": "公开摘要复核",
       "proof": {
-        "analysts": [],
+        "analysts": [
+          {
+            "value": "Alexandru Giurovici",
+            "quote": "Alexandru Giurovici"
+          }
+        ],
         "published": {
-          "value": null,
-          "quote": ""
+          "value": "2024-08-30",
+          "quote": "Published: 30 August 2024"
         },
         "updated": {
           "value": null,
@@ -488,7 +589,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "补充背景",
+      "reading": {
+        "tier": "priority",
+        "note": "评估 KubeVirt 替代 VMware 时，需同时验证技术可行性与团队实施条件。"
+      }
     },
     {
       "id": "cf020ae6a32177fb",
@@ -526,7 +631,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "缺少能说明何时适用决策模型的公开材料。"
+      }
     },
     {
       "id": "ffabf1adeff63fa2",
@@ -563,7 +672,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "当前收录版本未提供可核实的指标设计方法。"
+      }
     },
     {
       "id": "21cff3f49207e5a7",
@@ -572,20 +685,32 @@
       "topics": [
         "AI Infrastructure"
       ],
-      "analysts": [],
-      "published": null,
+      "analysts": [
+        "Jaishiv Prakash",
+        "Sushovan Mukhopadhyay"
+      ],
+      "published": "2026-02-13",
       "updated": null,
       "research_type": "未知",
       "access": "未知",
-      "summary": "该页面标题为生成式AI推理平台架构的三大原则，正文仅说明Gartner研究包含专有研究、行业最佳实践、趋势分析与量化建模等内容，未公开具体架构原则正文。",
+      "summary": "公开摘要把生产级生成式 AI 平台的需求归纳为动态编排、标准化部署和低延迟推理，面向负责平台韧性与效率的基础设施架构师。",
       "outline": [],
-      "why": "推断：标题指向AI推理平台架构研究，与AI基础设施主题相关，但公开内容仅为Gartner研究通用说明，无实质细节。",
-      "evidence_level": "搜索摘要",
+      "why": "产品启示：可用于规划推理平台对动态编排、统一部署和低延迟的支持。",
+      "evidence_level": "公开摘要复核",
       "proof": {
-        "analysts": [],
+        "analysts": [
+          {
+            "value": "Jaishiv Prakash",
+            "quote": "Jaishiv Prakash"
+          },
+          {
+            "value": "Sushovan Mukhopadhyay",
+            "quote": "Sushovan Mukhopadhyay"
+          }
+        ],
         "published": {
-          "value": null,
-          "quote": ""
+          "value": "2026-02-13",
+          "quote": "Published: 13 February 2026"
         },
         "updated": {
           "value": null,
@@ -600,7 +725,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于规划推理平台对动态编排、统一部署和低延迟的支持。"
+      }
     },
     {
       "id": "d4d95669a21849df",
@@ -637,7 +766,11 @@
           "quote": "Gartner clients can log in to access the full library."
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考高管在 AI 治理中的跨职能协调职责。"
+      }
     },
     {
       "id": "e047919f8d17eeb8",
@@ -674,7 +807,11 @@
           "quote": ""
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "priority",
+        "note": "选购 AI FinOps 工具前，先确定由谁把费用关联到业务结果。"
+      }
     },
     {
       "id": "d171621ae8361329",
@@ -724,7 +861,11 @@
           "quote": "The most recent IT spending forecast research is available to Gartner clients in Gartner Market Databook, 3Q26 Update."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "区域支出预测，适合按地区查询。"
+      }
     },
     {
       "id": "ff4dd8207cece145",
@@ -789,91 +930,46 @@
           "quote": "We are bringing you news and highlights from Gartner IT Symposium/Xpo"
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "区域会议综述，主权 AI 与沙箱开发均有涉及。"
+      }
     }
   ],
   "analysis": {
-    "core": [
-      {
-        "text": "微软AI FinOps推动CDAO从成本报告转向AI价值管理，但企业尚未准备好。推断：对Zentrix云管理而言，若客户开始要求AI工作负载的价值归因能力，需先补齐AI FinOps度量与价值管理能力，再谈与微软新功能的对接，不宜假定现有平台已具备该能力。",
-        "sources": [
-          "e047919f8d17eeb8"
-        ]
-      }
-    ],
+    "core": [],
     "themes": {
-      "Cloud / Private & Hybrid": [
-        {
-          "text": "大会讨论主权云与多云趋势。推断：私有云方案若面向印度等主权敏感市场，需将数据驻留与主权云定位纳入方案说明，而非仅强调资源池化。此为方向性背景材料，非本期新增结论。",
-          "sources": [
-            "3df8269277a4c35f"
-          ]
-        }
-      ],
-      "Virtualization": [
-        {
-          "text": "Gartner公开议题探讨企业是否应将KubeVirt作为Broadcom(VMware)替代方案评估。推断：虚拟化替代评估正被引向Kubernetes原生路径，Zentrix若涉及VM迁移叙事，需明确与KubeVirt类方案的能力边界，避免笼统宣称可替代。",
-          "sources": [
-            "0298bff9fa9d2e1c"
-          ]
-        }
-      ],
+      "Cloud / Private & Hybrid": [],
+      "Virtualization": [],
       "HCI": [],
-      "Kubernetes": [
-        {
-          "text": "KubeVirt被作为VMware替代评估对象提出。推断：容器平台承载虚拟机的能力可能成为虚拟化替换的竞争维度，容器产品规划需评估是否支持该类工作负载，而非默认沿用现有能力。",
-          "sources": [
-            "0298bff9fa9d2e1c"
-          ]
-        }
-      ],
-      "Cloud Management & FinOps": [
-        {
-          "text": "微软AI FinOps聚焦将上升的AI成本连接至企业价值，指出企业能力尚未就绪。推断：FinOps产品需从成本展示扩展至AI价值归因，否则难以承接客户在AI预算治理上的诉求。",
-          "sources": [
-            "e047919f8d17eeb8"
-          ]
-        }
-      ],
-      "AI Infrastructure": [
-        {
-          "text": "公开议题指向生成式AI推理平台架构原则，但正文未披露具体原则。推断：当前证据不足以支撑对推理平台架构选型的产品判断，仅可作为后续跟踪方向。",
-          "sources": [
-            "21cff3f49207e5a7"
-          ]
-        }
-      ],
-      "Agentic AI": [
-        {
-          "text": "大会讨论以混合自动化方式引入智能体AI并评估工作流可控性。推断：面向企业的智能体落地需强调既有自动化栈的编排与可控边界，而非独立智能体产品叙事。此为会议观点，非确认结论。",
-          "sources": [
-            "3df8269277a4c35f"
-          ]
-        }
-      ],
-      "AI Security": [
-        {
-          "text": "公开议题涉及多智能体系统AI网关的策略执行，以及IAM填补AI运行时访问控制缺口。推断：AI安全需求正从模型层转向运行时与网关层控制，安全产品规划需覆盖智能体与工具间的策略执行点。",
-          "sources": [
-            "79427186e0216843",
-            "ff4145857a3748ff"
-          ]
-        }
-      ]
+      "Kubernetes": [],
+      "Cloud Management & FinOps": [],
+      "AI Infrastructure": [],
+      "Agentic AI": [],
+      "AI Security": []
     },
-    "signals": [
+    "signals": [],
+    "backreads": [
       {
-        "text": "AI网关策略执行（多智能体）与AI FinOps价值归因同期出现，表明企业AI落地同时面临运行时控制与成本归属两条约束。推断：私有云AI方案若只交付算力而不含网关策略与成本归因，客户需自建两层能力，影响整体方案竞争力。",
+        "topic": "Virtualization",
+        "text": "评估 KubeVirt 能否接手 VMware 工作负载时，Gartner 把技术能力和组织的实施条件并列。对私有云选型的启示是，验证清单里应有两项独立结果：代表性虚拟机能否迁移，以及客户团队能否在 Kubernetes 上接手日常运维。",
         "sources": [
-          "79427186e0216843",
-          "e047919f8d17eeb8"
+          "0298bff9fa9d2e1c"
         ]
       },
       {
-        "text": "KubeVirt作为VMware替代选项与混合自动化引入智能体的讨论并存，指向虚拟化与智能体编排在Kubernetes路径上的交汇。推断：评估VM替代时需同时考虑智能体工作流的承载与隔离，单看虚拟机迁移能力会低估决策复杂度。",
+        "topic": "AI Security",
+        "text": "Gartner 指出，多智能体网关的策略需要覆盖模型、工具以及智能体之间的调用。评估 Zentrix 的权限设计时，可以用一次跨智能体委托来验收：接手任务的智能体调用工具时，原始授权范围是否仍然有效？",
         "sources": [
-          "0298bff9fa9d2e1c",
-          "3df8269277a4c35f"
+          "79427186e0216843"
+        ]
+      },
+      {
+        "topic": "Cloud Management & FinOps",
+        "text": "Gartner 对微软 AI FinOps 的分析把采购顺序讲得很清楚：企业应先建立成本与业务价值的衡量能力，再判断工具是否匹配。私有 AI 平台售前可以先让客户选定一项业务任务，明确费用归属和成功标准，再演示成本报表。",
+        "sources": [
+          "e047919f8d17eeb8"
         ]
       }
     ]

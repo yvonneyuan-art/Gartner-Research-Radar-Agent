@@ -44,7 +44,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "把推理请求的实时成本治理列入风险讨论，文中结论属于预测。"
+      }
     },
     {
       "id": "a65509988a97d7a0",
@@ -78,7 +82,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8377781"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "虚拟化市场选型背景，现有摘要没有厂商差异细节。"
+      }
     },
     {
       "id": "9957225c4c02e5d4",
@@ -114,7 +122,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8381581"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "priority",
+        "note": "虚拟化选型可按传统应用、私有云与 AI 工作负载分别评估。"
+      }
     },
     {
       "id": "3316694d4af53d1e",
@@ -143,7 +155,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8367249"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "适合核查智能体访问内部数据时的权限风险。"
+      }
     },
     {
       "id": "8816a83a2aae06b4",
@@ -174,7 +190,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8363049"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "说明开放权重模型的推理效率还受编排和网络影响。"
+      }
     },
     {
       "id": "ca6dac24150de111",
@@ -212,7 +232,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8353849"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "priority",
+        "note": "可用于设计容器平台选型清单，覆盖部署位置、推理任务与集群成本。"
+      }
     },
     {
       "id": "c6c4a564bdbde37e",
@@ -246,7 +270,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8345417"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "priority",
+        "note": "评估混合云时，检查管理策略能否在不同部署环境一致执行。"
+      }
     },
     {
       "id": "ec8ad6c936e73ebf",
@@ -276,7 +304,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8353449"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "priority",
+        "note": "Kubernetes 运维智能体可先做只读诊断，再评估哪些修复动作可以授权。"
+      }
     },
     {
       "id": "ea80b06282cde0ae",
@@ -313,7 +345,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8340217"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "容器管理市场的范围说明，适合查厂商选型背景。"
+      }
     },
     {
       "id": "221a518cf4b77932",
@@ -344,7 +380,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8300053"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "把智能体迭代次数列入单次业务任务成本的估算。"
+      }
     },
     {
       "id": "045e410d3494d5c8",
@@ -375,7 +415,11 @@
         "checked_on": "2026-09-18",
         "source_url": "https://www.gartner.com/en/documents/8287221"
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "priority",
+        "note": "评估推理平台时，同时比较设备利用率与有效 Token 产出。"
+      }
     }
   ],
   "analysis": {

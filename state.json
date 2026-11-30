@@ -2584,11 +2584,13 @@
       "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/5724151": {
-      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "fingerprint": "3c238b7d788692dc3cf2cfbd91bc336dbd43d11fc8466fe216724e4f04630735",
       "metadata": {
-        "published": null,
+        "published": "2024-08-30",
         "updated": null,
-        "analysts": [],
+        "analysts": [
+          "Alexandru Giurovici"
+        ],
         "research_type": "未知",
         "access": "未知"
       },
@@ -2597,11 +2599,14 @@
       "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/7439762": {
-      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "fingerprint": "0a14b6d31041839b3813721afb79bb8c689cc2699d4f8621d390a642e47680df",
       "metadata": {
-        "published": null,
+        "published": "2026-02-13",
         "updated": null,
-        "analysts": [],
+        "analysts": [
+          "Jaishiv Prakash",
+          "Sushovan Mukhopadhyay"
+        ],
         "research_type": "未知",
         "access": "未知"
       },
@@ -2610,24 +2615,29 @@
       "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/7904009": {
-      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "fingerprint": "56ca3f41afbb49df0454e1cbaa144039b9cf7925ba1e43815e5966c1dd992e4a",
       "metadata": {
         "published": null,
-        "updated": null,
-        "analysts": [],
+        "updated": "2026-11-17",
+        "analysts": [
+          "Matt Milone",
+          "Tom Powledge"
+        ],
         "research_type": "未知",
         "access": "未知"
       },
-      "updated": null,
+      "updated": "2026-11-17",
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/7987437": {
-      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "fingerprint": "bd82bd852b84baedf0f452f0f42e4f85a10d743da435f76762948a9ad562ef2f",
       "metadata": {
-        "published": null,
+        "published": "2026-06-11",
         "updated": null,
-        "analysts": [],
+        "analysts": [
+          "Dylan Roberts"
+        ],
         "research_type": "未知",
         "access": "未知"
       },
@@ -2636,11 +2646,14 @@
       "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/8510777": {
-      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "fingerprint": "68c5b8cebd1c12028b2d4ae4c2fb48c4f936b5ea81ecdf97531b34a4035e35d2",
       "metadata": {
-        "published": null,
+        "published": "2026-10-15",
         "updated": null,
-        "analysts": [],
+        "analysts": [
+          "Nicholas Carter",
+          "Varsha Mehta"
+        ],
         "research_type": "未知",
         "access": "未知"
       },
@@ -2675,11 +2688,13 @@
       "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/8632733": {
-      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "fingerprint": "38ed9fd81efd740d4d56e18c578f446575fd2eb428d9e271a404a815312e4e76",
       "metadata": {
-        "published": null,
+        "published": "2026-11-12",
         "updated": null,
-        "analysts": [],
+        "analysts": [
+          "Kumar Dhir"
+        ],
         "research_type": "未知",
         "access": "未知"
       },
@@ -2688,11 +2703,14 @@
       "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/8633333": {
-      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "fingerprint": "ac673662fb52c2e23a234300b31be1fa0d9023149769a0d29f22f31599c741b1",
       "metadata": {
-        "published": null,
+        "published": "2026-11-13",
         "updated": null,
-        "analysts": [],
+        "analysts": [
+          "Milly Xiang",
+          "Nick Ingelbrecht"
+        ],
         "research_type": "未知",
         "access": "未知"
       },

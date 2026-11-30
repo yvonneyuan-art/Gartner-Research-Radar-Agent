@@ -83,7 +83,11 @@
           "quote": "First Takes are just a sliver of what Gartner clients get"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考自主系统失效后的安全事件披露机制。"
+      }
     },
     {
       "id": "db9a5f6bd302fff3",
@@ -141,7 +145,11 @@
           "quote": "The most recent IT spending forecast research is available to Gartner clients in Gartner Market Databook, 2Q26."
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "澳大利亚区域预算背景，不宜外推为全球需求。"
+      }
     },
     {
       "id": "cc7c5d03e5ce49b4",
@@ -216,7 +224,11 @@
           "quote": "Included in Full Research."
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "仅确认评估对象与层数，尚缺可用于竞品比较的发现。"
+      }
     }
   ],
   "analysis": {

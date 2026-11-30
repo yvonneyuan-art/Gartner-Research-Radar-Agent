@@ -74,7 +74,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "重点是 CISO 汇报线和高管职责。"
+      }
     },
     {
       "id": "f919484be6dab2c0",
@@ -184,7 +188,11 @@
           "quote": "We are bringing you news and highlights from Gartner IT Symposium/Xpo"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "会议纪要，适合查找云与 AI 的议题背景。"
+      }
     },
     {
       "id": "ad981f3990566f1f",
@@ -234,7 +242,11 @@
           "quote": ""
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "十项战略趋势的总览，适合定位专题原文。"
+      }
     },
     {
       "id": "4d1fb24e2684cc12",
@@ -289,7 +301,11 @@
           "quote": "Already a Gartner client?\nLog In"
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "开源调度器的采用涉及多租户能力与额外运维成本。"
+      }
     },
     {
       "id": "5f6f0ad315905562",
@@ -350,7 +366,11 @@
           "quote": "Already a Gartner client?\nLog In\nTo access these insights and much more, talk to Gartner today."
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考分别衡量开发人员和编码代理贡献的方法。"
+      }
     },
     {
       "id": "040946934c16fe9a",
@@ -410,7 +430,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于判断微软在既有客户中的平台分发优势。"
+      }
     },
     {
       "id": "48f45f03dd45ccc6",
@@ -447,7 +471,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "可见内容为研究通用说明，不能支持供应商判断。"
+      }
     },
     {
       "id": "73e181092190eed7",
@@ -485,7 +513,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考平台团队为小型开发团队承担哪些职责。"
+      }
     },
     {
       "id": "102fa9a56deaa1ed",
@@ -522,7 +554,11 @@
           "quote": "Included in Full Research."
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于讨论技术、成本和政策变化后的架构调整。"
+      }
     },
     {
       "id": "0fb5450d28b92c50",
@@ -560,7 +596,11 @@
           "quote": "Included in Full Research."
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "没有披露具体创新机制或可比较的厂商能力。"
+      }
     },
     {
       "id": "568150dd30bc2414",
@@ -597,7 +637,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "peripheral",
+        "note": "数据中心外包采购，与平台产品决策关系有限。"
+      }
     },
     {
       "id": "83171217b7e5040c",
@@ -634,7 +678,11 @@
           "quote": ""
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "peripheral",
+        "note": "面向项目组合管理，缺乏平台层决策。"
+      }
     },
     {
       "id": "1c4563fac8bd2e82",
@@ -701,7 +749,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "企业 AI 搜索作为上下文来源的市场背景。"
+      }
     },
     {
       "id": "db39fb7ee2177eb9",
@@ -773,7 +825,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "适合梳理企业需要多种智能体平台时的重复建设风险。"
+      }
     }
   ],
   "analysis": {

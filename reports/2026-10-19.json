@@ -73,7 +73,11 @@
           "quote": "Already a Gartner client?\nLog In\nFirst Takes are just a sliver of what Gartner clients get"
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可参考平台身份整合与独立访问控制的责任划分。"
+      }
     },
     {
       "id": "42b3d7c77d4b7b5e",
@@ -118,7 +122,11 @@
           "quote": "Gartner clients can learn more in Prepare for AI Market Consolidation: Capital Write-Downs Could Exceed $4 Trillion by 2032."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "AI 基础设施投资减值情景，适合查市场风险假设。"
+      }
     },
     {
       "id": "00d420617abf05b6",
@@ -188,7 +196,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "本周更新"
+      "status": "本周更新",
+      "reading": {
+        "tier": "reference",
+        "note": "可查无代码智能体工具的用户与竞争定位。"
+      }
     },
     {
       "id": "8e35ef634db664d1",
@@ -247,7 +259,11 @@
           "quote": "Already a Gartner client?\nLog In"
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "peripheral",
+        "note": "研究对象是企业广域网与连接服务。"
+      }
     },
     {
       "id": "76a682e440839992",
@@ -307,7 +323,11 @@
           "quote": ""
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "可回溯安全峰会对智能体扩散与新威胁的讨论。"
+      }
     },
     {
       "id": "df1509bef81a7c73",
@@ -362,7 +382,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "适合查多智能体编排厂商的产品定位与销售边界。"
+      }
     },
     {
       "id": "6d4fd92ec7ea8e5d",
@@ -400,7 +424,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "只有研究用途，未披露具体能力差异。"
+      }
     },
     {
       "id": "4d1fb24e2684cc12",
@@ -500,7 +528,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于查 API 管理平台对智能体应用的覆盖。"
+      }
     },
     {
       "id": "d6e06ee8a2919bc1",
@@ -559,7 +591,11 @@
           "quote": "Journalists can receive additional information and/or request an interview with Prasad Pore by contacting Sonika Choubey at sonika.choubey@gartner.com."
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "reference",
+        "note": "数据峰会摘要，适合按具体议题查阅。"
+      }
     },
     {
       "id": "c6ad67401c6d1cbf",
@@ -609,7 +645,11 @@
           "quote": "Already a Gartner client?\nLog In"
         }
       },
-      "status": "补充背景"
+      "status": "补充背景",
+      "reading": {
+        "tier": "priority",
+        "note": "评估多智能体方案时，可先比较增加一个智能体的能力收益与运行成本。"
+      }
     }
   ],
   "analysis": {

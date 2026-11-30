@@ -77,7 +77,11 @@
           "quote": "To access these insights and much more, talk to Gartner today."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "研发部门的行业用例组合，与基础平台关系较远。"
+      }
     },
     {
       "id": "d41b6301c3dfcbe1",
@@ -121,7 +125,11 @@
           "quote": "For complete conference and registration details, please visit Gartner IT Symposium/Xpo 2026."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "大会预告没有研究结论。"
+      }
     },
     {
       "id": "ecd3166198ba6bdb",
@@ -174,7 +182,11 @@
           "quote": "Gartner clients can read more in The Forward-Deployed Engineering Playbook."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于讨论委托厂商开发智能体时的交接义务与退出条件。"
+      }
     },
     {
       "id": "86247afe37c17572",
@@ -230,7 +242,11 @@
           "quote": "Gartner clients can learn more in The Cybersecurity Executive Outlook, 4Q26. Non-clients can learn more about the top five actions to take here."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "reference",
+        "note": "可查安全负责人如何界定 AI 的管理权限与预算。"
+      }
     },
     {
       "id": "c34e662c220d6d1b",
@@ -279,7 +295,11 @@
           "quote": "Access Insights\nAlready a Gartner client?\nLog In\nTo access these insights and much more, talk to Gartner today."
         }
       },
-      "status": "本周新增"
+      "status": "本周新增",
+      "reading": {
+        "tier": "peripheral",
+        "note": "CFO 综合议程，仅附带提到 AI 成本。"
+      }
     },
     {
       "id": "2a99e7cbc57769fc",
@@ -336,7 +356,11 @@
           "quote": "Gartner client? Log\nin for personalized search results."
         }
       },
-      "status": "元数据变化·待核实"
+      "status": "元数据变化·待核实",
+      "reading": {
+        "tier": "reference",
+        "note": "可查带服务等级承诺的混合基础设施消费模式。"
+      }
     },
     {
       "id": "0cc21141169c6f82",
@@ -373,7 +397,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "可见信息只有标题与栏目文字，不能判断控制权如何转移。"
+      }
     },
     {
       "id": "4d1fdb9c9efe57d0",
@@ -410,7 +438,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "lead",
+        "note": "摘要没有列出所称四项指导的内容。"
+      }
     },
     {
       "id": "8d870d13701919b0",
@@ -447,7 +479,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "peripheral",
+        "note": "聚焦大型主机原地现代化，与当前虚拟化替代选型不同。"
+      }
     },
     {
       "id": "0a590a706ba61006",
@@ -485,7 +521,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "可用于讨论智能体作为工作负载的身份控制。"
+      }
     },
     {
       "id": "7894f9658d3e6892",
@@ -522,7 +562,11 @@
           "quote": ""
         }
       },
-      "status": "首次发现·日期未知"
+      "status": "首次发现·日期未知",
+      "reading": {
+        "tier": "reference",
+        "note": "平台团队组织与角色分工的工具入口。"
+      }
     }
   ],
   "analysis": {
