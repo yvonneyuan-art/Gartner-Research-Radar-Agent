@@ -1612,7 +1612,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/8596837": {
       "fingerprint": "93dd671193ad8a9b7d39ae2312019b05fda1c03930efd0ecc461a735c84978f8",
@@ -1813,7 +1813,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-16"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/8583373": {
       "fingerprint": "8ac29c98ce79ec499d7ec322b6004817b01a988b3743bfc92d189819ef2b1bb1",
@@ -2017,7 +2017,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/5354263": {
       "fingerprint": "520a6b7ecc23c2da25ffb416536924a86116a6e56be64be278a97969fce9bc0d",
@@ -2047,7 +2047,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-16"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/8538109": {
       "fingerprint": "5918e170c54b747e27ac29b9435b876a945bf02be07b42ad173eb61bd5f16caf",
@@ -2131,7 +2131,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/8571773": {
       "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
@@ -2195,7 +2195,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/8616833": {
       "fingerprint": "344ba2dad0d0b6ba37769837493776440b383c942aec022781acbe71b157d802",
@@ -2230,7 +2230,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/5860479": {
       "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
@@ -2243,7 +2243,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/7324830": {
       "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
@@ -2350,12 +2350,13 @@
       "last_seen": "2026-11-23"
     },
     "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-it-infrastructure-operations-and-cloud-strategies-conference-2026-london-day-2-highlights": {
-      "fingerprint": "6618e421b64d469811811f6ca83ea1ac7715d845d4220722c995c2d31445f74d",
+      "fingerprint": "db06c8b860f44ca0df7f02ba8aee64cb9e23814e47dd547bcc82097e61ca5843",
       "metadata": {
         "published": "2026-11-17",
         "updated": null,
         "analysts": [
           "Autumn Stanish",
+          "Chris Saunderson",
           "Joe Rogus"
         ],
         "research_type": "未知",
@@ -2363,7 +2364,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/newsroom/press-releases/2026-11-18-gartner-identifies-the-top-strategic-technology-trends-in-software-engineering-for-2026-and-beyond": {
       "fingerprint": "eb62b165a0416ca747a59b4aa49acff362a9784709fa7e4d8f31555b62297c3b",
@@ -2427,17 +2428,17 @@
       "last_seen": "2026-11-23"
     },
     "https://www.gartner.com/en/documents/8598637": {
-      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "fingerprint": "e368a11d8379c98cfbb2805990bbdc89587dc2c9b220b4fd4c6262a07b81c77b",
       "metadata": {
         "published": null,
         "updated": null,
         "analysts": [],
-        "research_type": "未知",
+        "research_type": "Toolkit",
         "access": "未知"
       },
       "updated": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/documents/8618833": {
       "fingerprint": "4ad37b28dd6bf8fec96a08a1eb85324b77dc7b130577f7fa15c9cf5b4ea22f4b",
@@ -2452,7 +2453,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/newsroom/press-releases/2026-05-19-gartner-forecasts-worldwide-ai-spending-to-grow-47-percent-in-2026": {
       "fingerprint": "36869068205d09caadfcca871be523f23140bf6360265eefb7f190fae0886847",
@@ -2500,7 +2501,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
     },
     "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028": {
       "fingerprint": "beb19b46ecd92dd0edb44ebea5787131645ebaf8d0d4f2831531cf8bed271e93",
@@ -2515,7 +2516,236 @@
       },
       "updated": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23"
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8669461": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8670261": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8673961": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8675161": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8675561": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/5724151": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/7439762": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/7904009": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/7987437": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8510777": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8525909": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8616433": {
+      "fingerprint": "5d1956665e81a9ab2a618bd37cf65f49921e38f428a6b40e03b3bc3c7cf5eba5",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "Insights",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8632733": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8633333": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/8650397": {
+      "fingerprint": "1e1713136263353796e6fa9734f579ffbc1f1afb2a421f1cad86052223e809eb",
+      "metadata": {
+        "published": "2026-11-18",
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-it-symposium-xpo-2026-kochi-day-1-highlights": {
+      "fingerprint": "7256dc51828199b022a2a42b73e0e62af8549fd2559e0059210679ebd8054fcf",
+      "metadata": {
+        "published": "2026-11-16",
+        "updated": null,
+        "analysts": [
+          "Manjunath Bhat",
+          "Nate Suda",
+          "Neha Kumar",
+          "Shubhangi Vashisth"
+        ],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027": {
+      "fingerprint": "630377be48d1486033b3cc573c42693e38b278f5dfd4444dc36fd7bcf2671e2f",
+      "metadata": {
+        "published": "2026-11-17",
+        "updated": null,
+        "analysts": [
+          "DD Mishra",
+          "Naresh Singh"
+        ],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
     }
   },
   "deliveries": {
