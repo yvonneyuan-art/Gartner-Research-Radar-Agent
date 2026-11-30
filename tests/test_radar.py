@@ -55,7 +55,7 @@ class RadarTests(unittest.TestCase):
         answer = {'core': [{'text': 'Fake fact', 'sources': ['nonexistent']}],
                   'themes': {}, 'signals': [{'text': 'Too broad', 'sources': [self.record['id']]}]}
         with patch('radar.research.llm', return_value=answer):
-            result = synthesize([self.record], self.config)
+            result = synthesize([self.record], self.config, date(2026, 9, 28))
         self.assertEqual(result['core'], [])
         self.assertEqual(result['signals'], [])
 
@@ -64,10 +64,26 @@ class RadarTests(unittest.TestCase):
         item = {'text': '产品选型观察', 'sources': [source['id']], 'topic': 'Virtualization'}
         reply = {'core': [item], 'themes': {'Virtualization': [item]}, 'backreads': [item, item]}
         with patch('radar.research.llm', return_value=reply):
-            result = synthesize([source], self.config)
+            result = synthesize([source], self.config, date(2026, 9, 28))
         self.assertEqual(result['core'], [])
         self.assertEqual(result['themes']['Virtualization'], [])
         self.assertEqual(result['backreads'], [item])
+
+    def test_old_research_needs_a_recent_source_date_for_a_backread(self):
+        end = date(2026, 11, 30)
+        for published, updated, eligible in [
+            ('2024-08-30', None, False), ('2026-10-31', None, False),
+            ('2026-11-01', None, True), (None, None, False),
+            ('2024-08-30', '2026-11-18', True), ('2026-12-01', None, False)
+        ]:
+            with self.subTest(published=published, updated=updated):
+                source = dict(self.record, status='补充背景', published=published, updated=updated,
+                              reading={'tier': 'priority'}, first_seen=str(end))
+                pick = {'topic': 'Virtualization', 'text': '补读', 'sources': [source['id']]}
+                with patch('radar.research.llm', return_value={'backreads': [pick]}) as model:
+                    result = synthesize([source], self.config, end)
+                self.assertEqual(bool(result['backreads']), eligible)
+                self.assertEqual(bool(model.call_args.args[1]['backread_candidates']), eligible)
 
     def test_offline_render_idempotency_and_html_escape(self):
         with tempfile.TemporaryDirectory() as directory:

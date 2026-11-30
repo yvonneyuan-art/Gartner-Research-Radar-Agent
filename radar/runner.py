@@ -87,13 +87,14 @@ def generate(config, end, data, demo=False):
                     'themes': {t: [] for t in config['topics']}, 'signals': []}
     else:
         try:
-            analysis = synthesize(records, config)
+            analysis = synthesize(records, config, end)
         except (ServiceError, TypeError, ValueError, AttributeError):
             errors.append('趋势综合失败；保留已提取的逐条摘要，不生成无证据结论')
             analysis = {'core': [], 'themes': {t: [] for t in config['topics']}, 'signals': []}
     quality = ('验证样例 · 非完整周报' if demo else
                '部分失败 · 本期覆盖不完整' if errors else '公开检索完成 · 不保证穷尽全部研究')
     report = {'initial': initial, 'start': str(start), 'end': str(end), 'demo': demo, 'topics': list(config['topics']),
+              'lookback_days': config['lookback_days'],
               'created': datetime.now(ZoneInfo(config['timezone'])).isoformat(), 'records': records,
               'analysis': analysis, 'errors': errors, 'stats': stats, 'quality': quality,
               'new_count': sum(r['status'] in ['本周新增', '本周更新'] for r in records),

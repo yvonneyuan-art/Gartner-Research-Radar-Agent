@@ -1,7 +1,8 @@
 """Presentation-only cleanup; original research and provenance remain intact."""
 import re
+from datetime import date
 from markupsafe import Markup
-from .research import canonical
+from .research import backread_date, canonical
 
 TITLE = 'Gartner 周报：虚拟化、私有云、容器、AI'
 
@@ -100,8 +101,15 @@ def notebook(editions):
         signal_points = points(edition['analysis']['signals'], 'signals')
         if signal_points:
             signals.append({'date': end, 'points': signal_points})
+        edition_records = {r['id']: r for r in edition['records']}
         for item in edition['analysis'].get('backreads', []):
-            backreads.append(dict(item, date=end))
+            sources = item.get('sources', [])
+            if len(sources) != 1:
+                continue
+            source = edition_records.get(sources[0], {})
+            stamp = backread_date(source, date.fromisoformat(end), edition.get('lookback_days', 30))
+            if stamp:
+                backreads.append(dict(item, date=end, source_date=stamp[0], date_label=stamp[1]))
         for topic in edition['active_topics']:
             topic_points = points(edition['analysis']['themes'].get(topic, []), topic)
             if topic_points:
