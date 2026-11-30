@@ -50,12 +50,34 @@ def library_groups(records):
         main['tiers'][tier].append(record)
         main['count'] += 1
         directions = list(dict.fromkeys([primary, *topics]))
+        record['direction_slugs'] = [direction_slug(t) for t in directions]
         record['direction_names'] = [DIRECTIONS.get(t, t) for t in directions]
         record['priority_label'] = PRIORITIES[tier]
         for other in directions[1:]:
             group(other)['related'].append(record)
 
     return [groups[k] for k in dict.fromkeys([*DIRECTIONS, *groups]) if k in groups]
+
+
+def group_insights(blocks, records, aliases, enabled):
+    """Use editorial topics, with cited primary directions for older untagged editions."""
+    primary = {r['anchor']: r.get('library_direction') or next(iter(r.get('topics') or ()), None)
+               for r in records}
+    for block in blocks:
+        groups = {}
+        for point in block['points']:
+            topics = point.get('topics') or []
+            if not isinstance(topics, list):
+                topics = []
+            chosen = {t for t in topics if isinstance(t, str) and t in enabled}
+            if not chosen:
+                chosen = {primary.get(aliases.get(ref)) for ref in point.get('sources', [])}
+            key = tuple(t for t in enabled if t in chosen)
+            groups.setdefault(key, []).append(point)
+        block['groups'] = [
+            dict(slugs=[direction_slug(t) for t in key], label=' · '.join(DIRECTIONS.get(t, t) for t in key),
+                 points=points) for key, points in groups.items()
+        ]
 
 
 def prose(value):
@@ -129,6 +151,8 @@ def notebook(editions):
     groups = library_groups(ordered[::-1])
     topic_sections = []
     enabled = dict.fromkeys([*editions[-1]['topics'], *themes])
+    group_insights(cores, ordered, aliases, enabled)
+    group_insights(signals, ordered, aliases, enabled)
     library_slugs = {group['slug'] for group in groups}
     for topic in dict.fromkeys([*DIRECTIONS, *enabled]):
         if topic not in enabled:
@@ -136,7 +160,7 @@ def notebook(editions):
         blocks = list(reversed(themes.get(topic, ())))
         current = blocks.pop(0) if blocks and blocks[0]['date'] == latest else None
         slug = direction_slug(topic)
-        topic_sections.append(dict(anchor='theme-' + slug, label=DIRECTIONS.get(topic, topic),
+        topic_sections.append(dict(anchor='theme-' + slug, slug=slug, label=DIRECTIONS.get(topic, topic),
                                    library='library-' + slug if slug in library_slugs else None,
                                    current=current, history=blocks))
     return dict(groups=groups, labels=PRIORITIES, topic_sections=topic_sections, title=TITLE, records=ordered[::-1], aliases=aliases, numbers=numbers, cores=cores[::-1],

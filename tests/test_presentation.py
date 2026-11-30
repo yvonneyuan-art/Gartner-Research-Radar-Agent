@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from radar.runner import load, save, render, decorate, ROOT
-from radar.presentation import library_groups, notebook, prose
+from radar.presentation import group_insights, library_groups, notebook, prose
 
 
 class PresentationTests(unittest.TestCase):
@@ -46,6 +46,16 @@ class PresentationTests(unittest.TestCase):
         self.assertEqual(vm['history'][0]['points'], [point])
         self.assertIsNone(sections['云管理与 FinOps']['current'])
         self.assertFalse(sections['云管理与 FinOps']['history'])
+
+    def test_insight_topics_follow_the_finding_and_support_legacy_aliases(self):
+        records = [dict(anchor='old', topics=['Virtualization', 'AI Security'])]
+        items = [dict(text='部署要求', topics=['HCI', 'Virtualization'], sources=['new']),
+                 dict(text='旧版判断', sources=['new'])]
+        blocks = [dict(points=items)]
+        group_insights(blocks, records, {'new': 'old'}, ['Virtualization', 'HCI', 'AI Security'])
+        self.assertEqual([g['slugs'] for g in blocks[0]['groups']],
+                         [['virtualization', 'hci'], ['virtualization']])
+        self.assertEqual([g['points'] for g in blocks[0]['groups']], [[items[0]], [items[1]]])
 
     def test_modules_merge_updates_and_preserve_source_links(self):
         old = load(ROOT / 'bootstrap/2026-09-18.json', {})

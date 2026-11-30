@@ -396,6 +396,10 @@
         "sources": [
           "9957225c4c02e5d4",
           "c6c4a564bdbde37e"
+        ],
+        "topics": [
+          "Cloud / Private & Hybrid",
+          "Virtualization"
         ]
       },
       {
@@ -403,6 +407,10 @@
         "sources": [
           "ea80b06282cde0ae",
           "ca6dac24150de111"
+        ],
+        "topics": [
+          "Kubernetes",
+          "AI Infrastructure"
         ]
       },
       {
@@ -410,6 +418,10 @@
         "sources": [
           "045e410d3494d5c8",
           "221a518cf4b77932"
+        ],
+        "topics": [
+          "Cloud Management & FinOps",
+          "AI Infrastructure"
         ]
       }
     ],
@@ -484,6 +496,10 @@
         "sources": [
           "9957225c4c02e5d4",
           "c6c4a564bdbde37e"
+        ],
+        "topics": [
+          "Virtualization",
+          "Cloud / Private & Hybrid"
         ]
       },
       {
@@ -491,6 +507,10 @@
         "sources": [
           "ea80b06282cde0ae",
           "ca6dac24150de111"
+        ],
+        "topics": [
+          "Kubernetes",
+          "AI Infrastructure"
         ]
       },
       {
@@ -498,6 +518,11 @@
         "sources": [
           "045e410d3494d5c8",
           "221a518cf4b77932"
+        ],
+        "topics": [
+          "AI Infrastructure",
+          "Cloud Management & FinOps",
+          "Agentic AI"
         ]
       }
     ]

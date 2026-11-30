@@ -22,16 +22,18 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 .library-group article:target{border:2px solid var(--brand);padding:0 10px;background:#eaf3fc}
 .theme-filter{margin:0 0 20px;gap:8px}.theme-filter a[aria-current="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
 .theme-panel{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:12px 20px;margin:10px 0}.theme-panel>summary{font-size:17px;font-weight:650}.theme-panel>summary .meta{margin-left:8px;font-weight:400}.theme-panel h4{margin:12px 0 6px}.theme-date{border-top:1px solid var(--line);padding:8px 0;margin:4px 0}.theme-date .point,.theme-panel .point{margin-bottom:8px}.theme-archive{margin:14px 0 0}.theme-panel .reading{margin:8px 0;padding:4px 14px}
-.theme-empty:not(:target){display:none}.theme-library{font-size:14px}.library-group{scroll-margin-top:92px}
+[hidden]{display:none!important}.insight-group h4{margin:16px 0 4px;font-size:14px;color:var(--brand-dark)}.hero .insight-group h4{color:#d5e5f4}.insight-group .point{margin-bottom:12px}.theme-filter{padding:10px 0;scroll-margin-top:80px}.theme-library{font-size:14px}.library-group{scroll-margin-top:92px}
 </style></head><body><main id="report-top">
 {% macro points(items) %}{% for p in items %}<p class="point">{{ p.text }} <span class="refs">{% for id in p.sources %}{% if id in aliases %}<a href="#r-{{ aliases[id] }}">[{{ numbers[aliases[id]] }}]</a> {% endif %}{% endfor %}</span></p>{% endfor %}{% endmacro %}
-<div class="overline">GARTNER / RESEARCH RADAR</div><h1>{{ title }}</h1><p class="meta">最近更新：{{ latest.end }} · 本周收录 {{ records|selectattr('is_new')|list|length }} 篇 · 确认本期发布或更新 {{ latest.new_count }} 篇</p>
+<div class="overline">GARTNER / RESEARCH RADAR</div><h1>{{ title }}</h1><p class="meta">最近更新：{{ latest.end }} · 全刊本周收录 {{ records|selectattr('is_new')|list|length }} 篇 · 确认本期发布或更新 {{ latest.new_count }} 篇</p>
 <nav class="sidebar-nav" aria-label="周报目录"><div class="nav-heading">周报目录<small>{{ latest.end }}</small></div><a href="#judgments">核心判断</a><a href="#themes">主题进展与补读</a>{% if signals %}<a href="#signals">跨主题趋势</a>{% endif %}<a href="#sources">研究汇总</a><a class="nav-top" href="#report-top">返回顶部 ↑</a></nav>
+{% if topic_sections %}<nav class="theme-filter" aria-label="整份周报的主题"><a href="?#report-top" data-topic="" aria-current="true">全部主题</a>{% for t in topic_sections %}<a href="?topic={{ t.slug }}#report-top" data-topic="{{ t.slug }}">{{ t.label }}</a>{% endfor %}</nav>{% endif %}
+{% macro insight_groups(block) %}{% for group in block.groups %}<div class="insight-group" data-topics="{{ group.slugs|join(' ') }}">{% if group.label %}<h4>{{ group.label }}</h4>{% endif %}{{ points(group.points) }}</div>{% endfor %}{% endmacro %}
 {% macro dated(d, label) %}<time>{{ d }}</time> <span class="badge status">{{ label }}</span>{% endmacro %}
 <section id="judgments"><h2>核心判断</h2>
-{% set current = cores[0] %}<div id="edition-{{ current.date }}" class="anchor {{ 'hero judgment-card' if current.points else 'judgment-empty' }}">
-{% if current.points %}<h3>{{ dated(current.date, '本周进展') }}</h3>{{ points(current.points) }}{% else %}<time>{{ current.date }}</time> · 本期暂无可确认的新判断。{% endif %}</div>
-{% if cores|length > 1 %}<details class="archive"><summary>历史核心判断</summary>{% for block in cores[1:] %}<details class="judgment-history anchor" id="edition-{{ block.date }}"><summary><time>{{ block.date }}</time></summary><div class="history-body">{{ points(block.points) if block.points else '当期未形成新判断。' }}</div></details>{% endfor %}</details>{% endif %}</section>
+{% set current = cores[0] %}<div data-insight-date id="edition-{{ current.date }}" class="anchor {{ 'hero judgment-card' if current.points else 'judgment-empty' }}">
+{% if current.points %}<h3>{{ dated(current.date, '本周进展') }}</h3>{{ insight_groups(current) }}{% else %}<time>{{ current.date }}</time> · 本期暂无可确认的新判断。{% endif %}</div>
+{% if cores|length > 1 %}<details class="archive"><summary>历史核心判断</summary>{% for block in cores[1:] %}<details data-insight-date class="judgment-history anchor" id="edition-{{ block.date }}"><summary><time>{{ block.date }}</time></summary><div class="history-body">{{ insight_groups(block) if block.points else '当期未形成新判断。' }}</div></details>{% endfor %}</details>{% endif %}<p class="meta scope-empty" hidden>该主题暂无已发布的核心判断。</p></section>
 
 {% macro theme_picks(picks) %}{% for pick in picks %}<div class="reading"><span class="meta">研究{{ pick.date_label }}于 <time>{{ pick.source_date }}</time></span>{{ points([pick]) }}</div>{% endfor %}{% endmacro %}
 {% macro topic_library(t) %}{% if t.library %}<a class="theme-library" href="#{{ t.library }}">查看「{{ t.label }}」研究汇总</a>{% endif %}{% endmacro %}
@@ -39,37 +41,111 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 {% if b.points %}<h4>当期进展</h4>{{ points(b.points) }}{% endif %}
 {% if b.picks %}<h4>当期补读</h4>{{ theme_picks(b.picks) }}{% endif %}</details>{% endfor %}{% endmacro %}
 <section id="themes"><h2>按主题看进展</h2>
-{% if topic_sections %}<nav class="theme-filter" aria-label="选择研究主题">
-<a href="#themes" aria-current="true">全部主题</a>{% for t in topic_sections %}<a href="#{{ t.anchor }}">{{ t.label }}</a>{% endfor %}</nav>{% endif %}
+
 {% for t in topic_sections|selectattr('current') %}<details class="theme-panel" id="{{ t.anchor }}" data-current open><summary>{{ t.label }}</summary>
 {% set block = t.current %}{% if block.points %}<h4>{{ dated(block.date, '本周进展') }}</h4>{{ points(block.points) }}{% endif %}
 {% if block.picks %}<h4>{{ dated(block.date, '本期补读') }}</h4>{{ theme_picks(block.picks) }}{% endif %}
 {% if t.history %}<details class="theme-archive"><summary>历史洞察与补读</summary>{{ past_findings(t.history) }}</details>{% endif %}{{ topic_library(t) }}</details>{% endfor %}
 {% for t in topic_sections|rejectattr('current') if t.history %}<details class="theme-panel" id="{{ t.anchor }}"><summary>{{ t.label }} <span class="meta">历史洞察</span></summary>{{ past_findings(t.history) }}{{ topic_library(t) }}</details>{% endfor %}
-{% for t in topic_sections if not t.current and not t.history %}<p class="theme-empty meta" id="{{ t.anchor }}">「{{ t.label }}」暂无主题洞察或补读。{{ topic_library(t) }}</p>{% endfor %}
+{% for t in topic_sections if not t.current and not t.history %}<p class="theme-empty meta" hidden id="{{ t.anchor }}">「{{ t.label }}」暂无主题洞察或补读。{{ topic_library(t) }}</p>{% endfor %}
 <p class="meta theme-summary">{{ latest.no_new_summary }}</p></section>
 
-{% if signals %}<section id="signals"><h2>跨主题趋势信号</h2>{% for b in signals if b.date==latest.end %}{{ dated(b.date,'本周进展') }}{{ points(b.points) }}{% endfor %}
-{% set past=signals|rejectattr('date','equalto',latest.end)|list %}{% if past %}<details class="archive"><summary>历史跨主题信号</summary>{% for b in past %}<details><summary>{{ b.date }}</summary>{{ points(b.points) }}</details>{% endfor %}</details>{% endif %}</section>{% endif %}
+{% if signals %}<section id="signals"><h2>跨主题趋势信号</h2>{% for b in signals if b.date==latest.end %}<div data-insight-date>{{ dated(b.date,'本周进展') }}{{ insight_groups(b) }}</div>{% endfor %}
+{% set past=signals|rejectattr('date','equalto',latest.end)|list %}{% if past %}<details class="archive"><summary>历史跨主题信号</summary>{% for b in past %}<details data-insight-date><summary>{{ b.date }}</summary>{{ insight_groups(b) }}</details>{% endfor %}</details>{% endif %}<p class="meta scope-empty" hidden>该主题暂无已发布的跨主题信号。</p></section>{% endif %}
 
-<section id="sources"><h2>研究汇总</h2><p class="meta">共 {{ records|length }} 篇。先选研究方向，再按 P1 至 P4 阅读。每篇只计入一个主方向。</p>
+<section id="sources"><h2>研究汇总</h2><p class="meta" id="library-summary">共 {{ records|length }} 篇。先选研究方向，再按 P1 至 P4 阅读。每篇只计入一个主方向。</p>
 <label class="lookup" hidden>查找研究<br><input type="search" id="lookup" placeholder="输入编号、研究方向、优先级或关键词"></label><p id="matches" class="meta" aria-live="polite"></p>
 {% for group in groups %}<details class="library-group" id="library-{{ group.slug }}"><summary>{{ group.label }} <span class="meta">· {{ group.count }} 篇{% if group.tiers.priority %} · P1 {{ group.tiers.priority|length }} 篇{% endif %}</span></summary>
 {% for tier,items in group.tiers.items() if items %}<details class="library-tier" data-tier="{{ tier }}"{% if tier=='priority' %} open{% endif %}><summary>{{ labels[tier] }} · {{ items|length }} 篇</summary>
-{% for r in items %}<article id="r-{{ r.anchor }}" data-priority="{{ labels[tier] }}" data-original-title="{{ r.title }}"><details><summary>[{{ r.number }}] {{ r.title_zh or r.title }}</summary><div class="source-body"><h3><a href="{{ r.url }}" rel="noopener noreferrer" target="_blank">{{ r.title_zh or r.title }} ↗</a></h3>
+{% for r in items %}<article id="r-{{ r.anchor }}" data-priority="{{ labels[tier] }}" data-original-title="{{ r.title }}" data-topics="{{ r.direction_slugs|join(' ') }}" data-tier="{{ tier }}" data-number="{{ r.number }}"><details><summary>[{{ r.number }}] {{ r.title_zh or r.title }}</summary><div class="source-body"><h3><a href="{{ r.url }}" rel="noopener noreferrer" target="_blank">{{ r.title_zh or r.title }} ↗</a></h3>
 <p class="meta source-meta">{{ r.direction_names|join(' / ') }}<br>发布日期：{{ r.published or '未核实' }}{% if r.updated %} · 更新日期：{{ r.updated }}{% endif %} · 收录日期：{{ r.first_seen }}{% if r.is_new %} <span class="badge status">本周收录</span>{% endif %}<br>分析师：{{ r.analysts|join('、') or '未核实' }} · 全文访问：{{ r.access }}</p><p>{{ r.summary }}</p>
 {% if r.reading and r.reading.note %}<p><strong>阅读提示</strong>　{{ r.reading.note }}</p>{% endif %}{% if r.outline %}<details><summary>公开目录</summary><ul>{% for item in r.outline %}<li>{{ item }}</li>{% endfor %}</ul></details>{% endif %}</div></details></article>{% endfor %}</details>{% endfor %}
 {% if group.related %}<details class="related"><summary>其他方向的相关研究 · {{ group.related|length }} 篇</summary>
 {% for tier,label in labels.items() %}{% set links=group.related|selectattr('priority_label','equalto',label)|list %}{% if links %}<p class="meta">{{ label }}</p><ul>{% for r in links %}<li><a href="#r-{{ r.anchor }}">[{{ r.number }}] {{ r.title_zh or r.title }}</a></li>{% endfor %}</ul>{% endif %}{% endfor %}</details>{% endif %}</details>{% endfor %}</section>
 <footer><p>研究标题为中文译名，点击可查看 Gartner 原文。摘要不等于付费全文，未披露的信息不作推测。分析与关注理由为归纳判断。</p>{% for edition in editions %}{% if edition.errors %}<details><summary>{{ edition.end }} 检索缺口</summary><ul>{% for error in edition.errors %}<li>{{ error }}</li>{% endfor %}</ul></details>{% endif %}{% endfor %}</footer></main><script>
 const query = document.getElementById('lookup');
-const groups = [...document.querySelectorAll('.library-group')];
-const cards = [...document.querySelectorAll('article[id]')];
-query.closest('label').hidden = false;
+const themeLinks = [...document.querySelectorAll('.theme-filter [data-topic]')];
+const themePanels = [...document.querySelectorAll('.theme-panel, .theme-empty')];
+const allCards = [...document.querySelectorAll('article[data-topics]')];
+const allGroups = [...document.querySelectorAll('.library-group')];
+const url = new URL(location.href);
+const legacy = themePanels.find(panel => '#' + panel.id === url.hash);
+if (legacy) {
+  url.searchParams.set('topic', legacy.id.slice(6));
+  url.hash = 'report-top';
+  if (location.protocol === 'file:') location.replace(url.href);
+  else history.replaceState(null, '', url);
+}
+let topic = url.searchParams.get('topic') || '';
+if (!themeLinks.some(link => link.dataset.topic === topic)) topic = '';
+function matchesTopic(el) { return el.dataset.topics.split(' ').includes(topic); }
+const topicLink = themeLinks.find(link => link.dataset.topic === topic);
+const cards = topic ? allCards.filter(matchesTopic) : allCards;
+const groups = topic ? allGroups.filter(group => group.id === 'library-' + topic) : allGroups;
+
+function scopeInsights(section) {
+  if (!section) return;
+  for (const group of section.querySelectorAll('.insight-group')) group.hidden = !matchesTopic(group);
+  for (const date of section.querySelectorAll('[data-insight-date]')) {
+    date.hidden = !date.querySelector('.insight-group:not([hidden])');
+  }
+  const archive = section.querySelector('.archive');
+  if (archive) archive.hidden = !archive.querySelector('[data-insight-date]:not([hidden])');
+  section.querySelector('.scope-empty').hidden = !!section.querySelector('.insight-group:not([hidden])');
+}
+
+function scopeLibrary() {
+  const label = topicLink.textContent;
+  document.getElementById('library-summary').textContent = '「' + label + '」相关研究共 ' + cards.length + ' 篇。';
+  for (const group of allGroups) group.hidden = !groups.includes(group);
+  if (!groups.length) return;
+  const group = groups[0];
+  group.open = true;
+  group.querySelector('summary').textContent = label;
+  const related = group.querySelector('.related');
+  if (related) related.remove();
+  // Move the original cards so cross-listed articles keep their citation anchors.
+  cards.sort((a, b) => Number(b.dataset.number) - Number(a.dataset.number));
+  for (const [tier, name] of {{ labels.items()|list|tojson }}) {
+    const items = cards.filter(card => card.dataset.tier === tier);
+    if (!items.length) continue;
+    let list = group.querySelector('[data-tier="' + tier + '"].library-tier');
+    if (!list) {
+      list = document.createElement('details');
+      list.className = 'library-tier';
+      list.dataset.tier = tier;
+      list.append(document.createElement('summary'));
+    }
+    list.firstElementChild.textContent = name + ' · ' + items.length + ' 篇';
+    list.open = tier === 'priority';
+    list.append(...items);
+    group.append(list);
+  }
+}
+if (topic) {
+  for (const link of themeLinks) {
+    if (link === topicLink) link.setAttribute('aria-current','true');
+    else link.removeAttribute('aria-current');
+  }
+  scopeInsights(document.getElementById('judgments'));
+  scopeInsights(document.getElementById('signals'));
+  for (const panel of themePanels) {
+    panel.hidden = panel.id !== 'theme-' + topic;
+    if (!panel.hidden && panel.matches('details')) panel.open = true;
+  }
+  document.querySelector('.theme-summary').hidden = true;
+  scopeLibrary();
+  // A cited source may belong to another team. Its canonical full-report link is always readable.
+  for (const link of document.querySelectorAll('a[href^="#r-"]')) {
+    const card = document.getElementById(link.hash.slice(1));
+    if (card && !matchesTopic(card)) link.setAttribute('href', '?' + link.hash);
+  }
+}
+query.closest('label').hidden = !cards.length;
 function searchLibrary() {
   const term = query.value.trim().toLowerCase();
-  let count = 0;
   const words = term.split(/\s+/);
+  let count = 0;
   for (const card of cards) {
     const text = (card.dataset.priority + ' ' + card.dataset.originalTitle + ' ' + card.textContent).toLowerCase();
     card.hidden = !!term && !words.every(word => text.includes(word));
@@ -83,42 +159,27 @@ function searchLibrary() {
     const related = group.querySelector('.related');
     if (related) related.hidden = !!term;
     group.hidden = !!term && !group.querySelector('article:not([hidden])');
-    group.open = !!term && !group.hidden;
+    group.open = !group.hidden && (!!term || !!topic);
   }
   document.getElementById('matches').textContent = term ? '找到 ' + count + ' 篇' : '';
 }
 query.addEventListener('input', searchLibrary);
-const themePanels = [...document.querySelectorAll('.theme-panel, .theme-empty')];
-const themeLinks = [...document.querySelectorAll('.theme-filter a')];
-function filterThemes(selected) {
-  for (const panel of themePanels) {
-    panel.hidden = !!selected && panel !== selected;
-    if (!panel.matches('details')) continue;
-    if (panel === selected) panel.open = true;
-    else if (!selected) panel.open = panel.hasAttribute('data-current');
-  }
-  const hash = selected ? '#' + selected.id : '#themes';
-  for (const link of themeLinks) {
-    if (link.hash === hash) link.setAttribute('aria-current', 'true');
-    else link.removeAttribute('aria-current');
-  }
-  document.querySelector('.theme-summary').hidden = !!selected;
-}
 function revealTarget() {
   const target = document.getElementById(location.hash.slice(1));
-  if (!target) {
-    if (!location.hash) filterThemes(null);
+  if (!target) return;
+  if (topic && ((target.matches('article') && !matchesTopic(target)) ||
+      (target.matches('[data-insight-date], .library-group') && target.hidden && !query.value))) {
+    const whole = new URL(location.href);
+    whole.searchParams.delete('topic');
+    location.replace(whole);
     return;
   }
-  const isTheme = target.matches('.theme-panel, .theme-empty');
-  if (isTheme || target.id === 'themes') filterThemes(isTheme ? target : null);
   if (target.matches('article, .library-group') && query.value) { query.value = ''; searchLibrary(); }
   for (let el = target; el; el = el.parentElement) {
     if (el.tagName === 'DETAILS') el.open = true;
   }
   if (target.matches('article')) target.querySelector('details').open = true;
-  const destination = isTheme ? document.getElementById('themes') : target;
-  requestAnimationFrame(() => destination.scrollIntoView({block:'start'}));
+  requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
 }
 window.addEventListener('hashchange', revealTarget);
 document.addEventListener('click', event => {
