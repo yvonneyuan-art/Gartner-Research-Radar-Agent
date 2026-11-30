@@ -25,12 +25,18 @@ PRIORITIES = {
 }
 
 
+def direction_slug(direction):
+    if direction in DIRECTIONS:
+        return re.sub(r'[^a-z0-9]+', '-', direction.lower()).strip('-')
+    return 'custom-' + direction.encode().hex()
+
+
 def library_groups(records):
     """One full entry per source; secondary directions link to its stable anchor."""
     groups = {}
     def group(direction):
         if direction not in groups:
-            groups[direction] = {'label': DIRECTIONS.get(direction, direction),
+            groups[direction] = {'label': DIRECTIONS.get(direction, direction), 'slug': direction_slug(direction),
                                  'count': 0, 'tiers': {t: [] for t in PRIORITIES}, 'related': []}
         return groups[direction]
 
@@ -65,7 +71,6 @@ def prose(value):
 def notebook(editions):
     """Merge documents across editions; append analysis within each module."""
     records, aliases, cores, signals, themes = {}, {}, [], [], {}
-    backreads = []
     seen = {}
     latest = editions[-1]['end']
 
@@ -102,23 +107,38 @@ def notebook(editions):
         if signal_points:
             signals.append({'date': end, 'points': signal_points})
         edition_records = {r['id']: r for r in edition['records']}
+        picks = {}
         for item in edition['analysis'].get('backreads', []):
             sources = item.get('sources', [])
             if len(sources) != 1:
                 continue
             source = edition_records.get(sources[0], {})
             stamp = backread_date(source, date.fromisoformat(end), edition.get('lookback_days', 30))
-            if stamp:
-                backreads.append(dict(item, date=end, source_date=stamp[0], date_label=stamp[1]))
-        for topic in edition['active_topics']:
-            topic_points = points(edition['analysis']['themes'].get(topic, []), topic)
-            if topic_points:
-                themes.setdefault(topic, []).append({'date': end, 'points': topic_points})
+            topic = item.get('topic') or next(iter(source.get('topics') or ()), None)
+            if stamp and topic:
+                picks.setdefault(topic, []).append(dict(item, source_date=stamp[0], date_label=stamp[1]))
+        for topic in dict.fromkeys([*edition['active_topics'], *picks]):
+            findings = (points(edition['analysis']['themes'].get(topic, []), topic)
+                        if topic in edition['active_topics'] else [])
+            if findings or topic in picks:
+                themes.setdefault(topic, []).append({'date': end, 'points': findings, 'picks': picks.get(topic, [])})
     ordered = sorted(records.values(), key=lambda r: (r.get('published') or r['first_seen'], r['first_seen'], r['title'], r['url']))
     for number, record in enumerate(ordered, start=1):
         record['number'] = f'{number:03d}'
     numbers = {r['anchor']: r['number'] for r in ordered}
     groups = library_groups(ordered[::-1])
-    return dict(groups=groups, labels=PRIORITIES, backreads=backreads, title=TITLE, records=ordered[::-1], aliases=aliases, numbers=numbers, cores=cores[::-1],
-                signals=signals[::-1], themes={topic: blocks[::-1] for topic, blocks in themes.items()},
+    topic_sections = []
+    enabled = dict.fromkeys([*editions[-1]['topics'], *themes])
+    library_slugs = {group['slug'] for group in groups}
+    for topic in dict.fromkeys([*DIRECTIONS, *enabled]):
+        if topic not in enabled:
+            continue
+        blocks = list(reversed(themes.get(topic, ())))
+        current = blocks.pop(0) if blocks and blocks[0]['date'] == latest else None
+        slug = direction_slug(topic)
+        topic_sections.append(dict(anchor='theme-' + slug, label=DIRECTIONS.get(topic, topic),
+                                   library='library-' + slug if slug in library_slugs else None,
+                                   current=current, history=blocks))
+    return dict(groups=groups, labels=PRIORITIES, topic_sections=topic_sections, title=TITLE, records=ordered[::-1], aliases=aliases, numbers=numbers, cores=cores[::-1],
+                signals=signals[::-1],
                 latest=editions[-1], editions=editions[::-1])

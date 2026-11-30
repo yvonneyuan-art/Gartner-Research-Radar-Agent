@@ -9,7 +9,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from .network import ServiceError
 from .research import discover, llm, clean_record, classify, synthesize, valid_title_zh, EXTRACT
 from . import delivery
-from .presentation import notebook, prose
+from .presentation import DIRECTIONS, notebook, prose
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -123,7 +123,7 @@ def decorate(report):
     if len(report['inactive_topics']) == len(report['topics']):
         report['no_new_summary'] = period + '未检出可确认的新增或更新研究。'
     elif report['inactive_topics']:
-        report['no_new_summary'] = period + '，' + '、'.join(report['inactive_topics']) + ' 未检出可确认的新增或更新研究。'
+        report['no_new_summary'] = period + '，' + '、'.join(DIRECTIONS.get(t, t) for t in report['inactive_topics']) + ' 未检出可确认的新增或更新研究。'
     else:
         report['no_new_summary'] = period + '所有跟踪主题均检出新增或更新研究。'
     if report.get('errors'):

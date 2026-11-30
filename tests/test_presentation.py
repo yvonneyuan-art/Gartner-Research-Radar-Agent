@@ -25,6 +25,28 @@ class PresentationTests(unittest.TestCase):
         self.assertEqual(groups['AI 安全与治理']['tiers']['reference'], [governance])
         self.assertEqual(groups['智能体 AI']['related'], [governance])
 
+    def test_team_view_keeps_findings_and_backreads_in_their_own_timeline(self):
+        old = load(ROOT / 'bootstrap/2026-09-18.json', {})
+        new = copy.deepcopy(old)
+        topic = 'Virtualization'
+        record = next(r for r in old['records'] if topic in r['topics'])
+        point = {'text': '虚拟化迁移验证', 'sources': [record['id']]}
+        old['analysis']['themes'] = {topic: [point]}
+        new['end'] = '2026-09-25'
+        new['records'] = [dict(record, status='补充背景', reading={'tier': 'priority'})]
+        new['analysis']['themes'] = {}
+        new['analysis']['backreads'] = [dict(point, topic=topic)]
+        model = notebook([decorate(old), decorate(new)])
+        sections = {s['label']: s for s in model['topic_sections']}
+        vm = sections['虚拟化']
+        self.assertEqual(vm['anchor'], 'theme-virtualization')
+        self.assertEqual(vm['library'], 'library-virtualization')
+        self.assertEqual(vm['current']['points'], [])
+        self.assertEqual(vm['current']['picks'][0]['sources'], point['sources'])
+        self.assertEqual(vm['history'][0]['points'], [point])
+        self.assertIsNone(sections['云管理与 FinOps']['current'])
+        self.assertFalse(sections['云管理与 FinOps']['history'])
+
     def test_modules_merge_updates_and_preserve_source_links(self):
         old = load(ROOT / 'bootstrap/2026-09-18.json', {})
         new = copy.deepcopy(old)

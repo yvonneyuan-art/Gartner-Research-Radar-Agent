@@ -20,6 +20,9 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 .source-body{padding:0 8px 4px}.source-body p{margin:8px 0}.library-tier,.related{margin:8px 0 4px 12px}.library-tier>summary,.related>summary{font-size:14px;padding:4px 0}.library-group>summary .meta{font-weight:400}.related a{overflow-wrap:anywhere}.lookup[hidden]{display:none}.lookup{display:block;margin:12px 0 18px}.lookup input{font:inherit;width:min(100%,34rem);padding:8px 12px;border:1px solid #9ab0c5;border-radius:5px;margin-top:4px}
 .reading{border-left:3px solid var(--brand);background:white;padding:12px 20px;margin:12px 0}.reading h4{margin:0 0 4px;color:var(--brand-dark)}.reading .point{margin:0}
 .library-group article:target{border:2px solid var(--brand);padding:0 10px;background:#eaf3fc}
+.theme-filter{margin:0 0 20px;gap:8px}.theme-filter a[aria-current="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.theme-panel{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:12px 20px;margin:10px 0}.theme-panel>summary{font-size:17px;font-weight:650}.theme-panel>summary .meta{margin-left:8px;font-weight:400}.theme-panel h4{margin:12px 0 6px}.theme-date{border-top:1px solid var(--line);padding:8px 0;margin:4px 0}.theme-date .point,.theme-panel .point{margin-bottom:8px}.theme-archive{margin:14px 0 0}.theme-panel .reading{margin:8px 0;padding:4px 14px}
+.theme-empty:not(:target){display:none}.theme-library{font-size:14px}.library-group{scroll-margin-top:92px}
 </style></head><body><main id="report-top">
 
 <div class="overline">GARTNER / RESEARCH RADAR</div><h1>Gartner 周报：虚拟化、私有云、容器、AI</h1><p class="meta">最近更新：2026-09-18 · 本周收录 11 篇 · 确认本期发布或更新 11 篇</p>
@@ -30,31 +33,57 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 <h3><time>2026-09-18</time> <span class="badge status">本周进展</span></h3><p class="point">推断：私有云的研究坐标应同时观察虚拟化与分布式混合基础设施，两类研究分别强调工作负载适配与统一管理。 <span class="refs"><a href="#r-9957225c4c02e5d4">[009]</a> <a href="#r-c6c4a564bdbde37e">[004]</a> </span></p><p class="point">推断：容器与 AI Infra 的产品边界正在交汇。容器平台的评价已经纳入 AI 负载、集群运营与治理。 <span class="refs"><a href="#r-ea80b06282cde0ae">[003]</a> <a href="#r-ca6dac24150de111">[006]</a> </span></p><p class="point">推断：AI 的经济性应衡量有效输出与任务成本；仅展示算力利用率不足以说明业务价值。 <span class="refs"><a href="#r-045e410d3494d5c8">[001]</a> <a href="#r-221a518cf4b77932">[002]</a> </span></p></div>
 </section>
 
-<section id="themes"><h2>按主题看进展</h2>
-<div class="topic"><h3>Cloud / Private &amp; Hybrid</h3><time>2026-09-18</time> <span class="badge status">本周进展</span><p class="point">公开信号：私有云是虚拟化关键能力中的明确用例；混合基础设施研究同时关注统一控制与策略执行。 <span class="refs"><a href="#r-9957225c4c02e5d4">[009]</a> <a href="#r-c6c4a564bdbde37e">[004]</a> </span></p></div><div class="topic"><h3>Virtualization</h3><time>2026-09-18</time> <span class="badge status">本周进展</span><p class="point">推断：ZVF/ZSphere 的对外论证应把市场变化、迁移选择和平台能力评估连起来。 <span class="refs"><a href="#r-a65509988a97d7a0">[010]</a> <a href="#r-9957225c4c02e5d4">[009]</a> </span></p></div><div class="topic"><h3>Kubernetes</h3><time>2026-09-18</time> <span class="badge status">本周进展</span><p class="point">推断：Zaku 的竞争维度可扩展到 AI 运行、运营一致性及平台治理，运维智能体宜从受控场景切入。 <span class="refs"><a href="#r-ca6dac24150de111">[006]</a> <a href="#r-ec8ad6c936e73ebf">[005]</a> </span></p></div><div class="topic"><h3>Cloud Management &amp; FinOps</h3><time>2026-09-18</time> <span class="badge status">本周进展</span><p class="point">推断：CMP 与 Zentrix 可以共享“成本可见—任务归因—执行中控制”的分析框架，但云资源成本与模型调用成本仍需区分。 <span class="refs"><a href="#r-c6c4a564bdbde37e">[004]</a> <a href="#r-221a518cf4b77932">[002]</a> </span></p></div><div class="topic"><h3>AI Infrastructure</h3><time>2026-09-18</time> <span class="badge status">本周进展</span><p class="point">公开信号：AI Infra 的衡量从设备指标延伸至 Token 输出效率和推理经济性。 <span class="refs"><a href="#r-045e410d3494d5c8">[001]</a> <a href="#r-8816a83a2aae06b4">[007]</a> </span></p></div><div class="topic"><h3>Agentic AI</h3><time>2026-09-18</time> <span class="badge status">本周进展</span><p class="point">推断：智能体落地需要同时管理执行权限、操作风险和高迭代成本。 <span class="refs"><a href="#r-3316694d4af53d1e">[008]</a> <a href="#r-ec8ad6c936e73ebf">[005]</a> <a href="#r-221a518cf4b77932">[002]</a> </span></p></div><div class="topic"><h3>AI Security</h3><time>2026-09-18</time> <span class="badge status">本周进展</span><p class="point">公开信号：智能体的权限提升与数据外泄风险需要单独评估；可将此作为 AI 网关治理设计的输入。 <span class="refs"><a href="#r-3316694d4af53d1e">[008]</a> </span></p></div>
 
-<p class="meta">近一个月，HCI 未检出可确认的新增或更新研究。</p>
-</section>
+
+
+<section id="themes"><h2>按主题看进展</h2>
+<nav class="theme-filter" aria-label="选择研究主题">
+<a href="#themes" aria-current="true">全部主题</a><a href="#theme-virtualization">虚拟化</a><a href="#theme-cloud-private-hybrid">云（私有云与混合云）</a><a href="#theme-hci">超融合（HCI）</a><a href="#theme-kubernetes">容器与 Kubernetes</a><a href="#theme-cloud-management-finops">云管理与 FinOps</a><a href="#theme-ai-infrastructure">AI 基础设施</a><a href="#theme-agentic-ai">智能体 AI</a><a href="#theme-ai-security">AI 安全与治理</a></nav>
+<details class="theme-panel" id="theme-virtualization" data-current open><summary>虚拟化</summary>
+<h4><time>2026-09-18</time> <span class="badge status">本周进展</span></h4><p class="point">推断：ZVF/ZSphere 的对外论证应把市场变化、迁移选择和平台能力评估连起来。 <span class="refs"><a href="#r-a65509988a97d7a0">[010]</a> <a href="#r-9957225c4c02e5d4">[009]</a> </span></p>
+
+<a class="theme-library" href="#library-virtualization">查看「虚拟化」研究汇总</a></details><details class="theme-panel" id="theme-cloud-private-hybrid" data-current open><summary>云（私有云与混合云）</summary>
+<h4><time>2026-09-18</time> <span class="badge status">本周进展</span></h4><p class="point">公开信号：私有云是虚拟化关键能力中的明确用例；混合基础设施研究同时关注统一控制与策略执行。 <span class="refs"><a href="#r-9957225c4c02e5d4">[009]</a> <a href="#r-c6c4a564bdbde37e">[004]</a> </span></p>
+
+<a class="theme-library" href="#library-cloud-private-hybrid">查看「云（私有云与混合云）」研究汇总</a></details><details class="theme-panel" id="theme-kubernetes" data-current open><summary>容器与 Kubernetes</summary>
+<h4><time>2026-09-18</time> <span class="badge status">本周进展</span></h4><p class="point">推断：Zaku 的竞争维度可扩展到 AI 运行、运营一致性及平台治理，运维智能体宜从受控场景切入。 <span class="refs"><a href="#r-ca6dac24150de111">[006]</a> <a href="#r-ec8ad6c936e73ebf">[005]</a> </span></p>
+
+<a class="theme-library" href="#library-kubernetes">查看「容器与 Kubernetes」研究汇总</a></details><details class="theme-panel" id="theme-cloud-management-finops" data-current open><summary>云管理与 FinOps</summary>
+<h4><time>2026-09-18</time> <span class="badge status">本周进展</span></h4><p class="point">推断：CMP 与 Zentrix 可以共享“成本可见—任务归因—执行中控制”的分析框架，但云资源成本与模型调用成本仍需区分。 <span class="refs"><a href="#r-c6c4a564bdbde37e">[004]</a> <a href="#r-221a518cf4b77932">[002]</a> </span></p>
+
+<a class="theme-library" href="#library-cloud-management-finops">查看「云管理与 FinOps」研究汇总</a></details><details class="theme-panel" id="theme-ai-infrastructure" data-current open><summary>AI 基础设施</summary>
+<h4><time>2026-09-18</time> <span class="badge status">本周进展</span></h4><p class="point">公开信号：AI Infra 的衡量从设备指标延伸至 Token 输出效率和推理经济性。 <span class="refs"><a href="#r-045e410d3494d5c8">[001]</a> <a href="#r-8816a83a2aae06b4">[007]</a> </span></p>
+
+<a class="theme-library" href="#library-ai-infrastructure">查看「AI 基础设施」研究汇总</a></details><details class="theme-panel" id="theme-agentic-ai" data-current open><summary>智能体 AI</summary>
+<h4><time>2026-09-18</time> <span class="badge status">本周进展</span></h4><p class="point">推断：智能体落地需要同时管理执行权限、操作风险和高迭代成本。 <span class="refs"><a href="#r-3316694d4af53d1e">[008]</a> <a href="#r-ec8ad6c936e73ebf">[005]</a> <a href="#r-221a518cf4b77932">[002]</a> </span></p>
+
+<a class="theme-library" href="#library-agentic-ai">查看「智能体 AI」研究汇总</a></details><details class="theme-panel" id="theme-ai-security" data-current open><summary>AI 安全与治理</summary>
+<h4><time>2026-09-18</time> <span class="badge status">本周进展</span></h4><p class="point">公开信号：智能体的权限提升与数据外泄风险需要单独评估；可将此作为 AI 网关治理设计的输入。 <span class="refs"><a href="#r-3316694d4af53d1e">[008]</a> </span></p>
+
+<a class="theme-library" href="#library-ai-security">查看「AI 安全与治理」研究汇总</a></details>
+
+<p class="theme-empty meta" id="theme-hci">「超融合（HCI）」暂无主题洞察或补读。</p>
+<p class="meta theme-summary">近一个月，超融合（HCI） 未检出可确认的新增或更新研究。</p></section>
 
 <section id="signals"><h2>跨主题趋势信号</h2><time>2026-09-18</time> <span class="badge status">本周进展</span><p class="point">推断｜虚拟化 × 私有云：选型叙事需要把平台特性转为用例适配，并连接跨环境的管理一致性。 <span class="refs"><a href="#r-9957225c4c02e5d4">[009]</a> <a href="#r-c6c4a564bdbde37e">[004]</a> </span></p><p class="point">推断｜容器 × AI Infra：容器平台不仅承载传统应用，也成为训练、推理与智能体运行能力的组织方式。 <span class="refs"><a href="#r-ea80b06282cde0ae">[003]</a> <a href="#r-ca6dac24150de111">[006]</a> </span></p><p class="point">推断｜AI Infra × FinOps × Agent：资源利用、有效输出与智能体任务成本需要贯通观察。 <span class="refs"><a href="#r-045e410d3494d5c8">[001]</a> <a href="#r-221a518cf4b77932">[002]</a> </span></p>
 </section>
 
 <section id="sources"><h2>研究汇总</h2><p class="meta">共 11 篇。先选研究方向，再按 P1 至 P4 阅读。每篇只计入一个主方向。</p>
 <label class="lookup" hidden>查找研究<br><input type="search" id="lookup" placeholder="输入编号、研究方向、优先级或关键词"></label><p id="matches" class="meta" aria-live="polite"></p>
-<details class="library-group"><summary>虚拟化 <span class="meta">· 2 篇</span></summary>
+<details class="library-group" id="library-virtualization"><summary>虚拟化 <span class="meta">· 2 篇</span></summary>
 <details class="library-tier" data-tier="lead"><summary>P3 待核实线索 · 2 篇</summary>
 <article id="r-a65509988a97d7a0" data-priority="P3 待核实线索" data-original-title="Gartner Magic Quadrant for Server Virtualization Platforms"><details><summary>[010] 服务器虚拟化平台魔力象限</summary><div class="source-body"><h3><a href="https://www.gartner.com/en/documents/8377781" rel="noopener noreferrer" target="_blank">服务器虚拟化平台魔力象限 ↗</a></h3>
 <p class="meta source-meta">虚拟化<br>发布日期：2026-09-14 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Tony Harvey、Daniel Bowers、Paul Delory、Tony Iams、Owen Marino · 全文访问：未知</p><p>服务器虚拟化市场发生显著变化，基础设施负责人需要重新评估供应商和技术选择。</p>
 <details><summary>公开目录</summary><ul><li>市场定义</li><li>厂商优势与注意事项</li><li>纳入标准</li><li>评估标准</li><li>市场概览</li></ul></details></div></details></article><article id="r-9957225c4c02e5d4" data-priority="P3 待核实线索" data-original-title="Critical Capabilities for Server Virtualization Platforms"><details><summary>[009] 服务器虚拟化平台关键能力评估</summary><div class="source-body"><h3><a href="https://www.gartner.com/en/documents/8381581" rel="noopener noreferrer" target="_blank">服务器虚拟化平台关键能力评估 ↗</a></h3>
 <p class="meta source-meta">虚拟化 / 云（私有云与混合云） / AI 基础设施<br>发布日期：2026-09-14 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Tony Iams、Daniel Bowers、Tony Harvey、Paul Delory · 全文访问：未知</p><p>研究以工作负载需求比较虚拟化平台能力；公开目录涵盖私有云、传统应用和 AI 等用例。</p>
 <details><summary>公开目录</summary><ul><li>隔离与计算</li><li>网络与管理</li><li>客户机操作系统</li><li>私有云</li><li>传统应用支持</li><li>AI 用例</li></ul></details></div></details></article></details>
-</details><details class="library-group"><summary>云（私有云与混合云） <span class="meta">· 1 篇</span></summary>
+</details><details class="library-group" id="library-cloud-private-hybrid"><summary>云（私有云与混合云） <span class="meta">· 1 篇</span></summary>
 <details class="library-tier" data-tier="lead"><summary>P3 待核实线索 · 1 篇</summary>
 <article id="r-c6c4a564bdbde37e" data-priority="P3 待核实线索" data-original-title="Gartner Magic Quadrant for Distributed Hybrid Infrastructure"><details><summary>[004] 分布式混合基础设施魔力象限</summary><div class="source-body"><h3><a href="https://www.gartner.com/en/documents/8345417" rel="noopener noreferrer" target="_blank">分布式混合基础设施魔力象限 ↗</a></h3>
 <p class="meta source-meta">云（私有云与混合云） / 云管理与 FinOps<br>发布日期：2026-09-07 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Julia Palmer、Elaine Zhang、Adrian Wong、Daniel Bowers · 全文访问：未知</p><p>分布式混合基础设施通过统一管理与控制平面降低多环境运维复杂度，并保持工作负载管理和策略执行一致。</p>
 <details><summary>公开目录</summary><ul><li>市场定义</li><li>厂商评估</li><li>纳入标准</li><li>评价标准</li><li>市场概览</li></ul></details></div></details></article></details>
 <details class="related"><summary>其他方向的相关研究 · 2 篇</summary>
-<p class="meta">P3 待核实线索</p><ul><li><a href="#r-9957225c4c02e5d4">[009] 服务器虚拟化平台关键能力评估</a></li><li><a href="#r-ca6dac24150de111">[006] 容器管理关键能力评估</a></li></ul></details></details><details class="library-group"><summary>容器与 Kubernetes <span class="meta">· 3 篇</span></summary>
+<p class="meta">P3 待核实线索</p><ul><li><a href="#r-9957225c4c02e5d4">[009] 服务器虚拟化平台关键能力评估</a></li><li><a href="#r-ca6dac24150de111">[006] 容器管理关键能力评估</a></li></ul></details></details><details class="library-group" id="library-kubernetes"><summary>容器与 Kubernetes <span class="meta">· 3 篇</span></summary>
 <details class="library-tier" data-tier="lead"><summary>P3 待核实线索 · 3 篇</summary>
 <article id="r-ca6dac24150de111" data-priority="P3 待核实线索" data-original-title="Critical Capabilities for Container Management"><details><summary>[006] 容器管理关键能力评估</summary><div class="source-body"><h3><a href="https://www.gartner.com/en/documents/8353849" rel="noopener noreferrer" target="_blank">容器管理关键能力评估 ↗</a></h3>
 <p class="meta source-meta">容器与 Kubernetes / 云（私有云与混合云） / AI 基础设施 / 云管理与 FinOps<br>发布日期：2026-09-08 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Tony Iams、Wataru Katsurashima、Lucas Albuquerque、Dennis Smith、Bhuvie Chhabra · 全文访问：未知</p><p>容器平台的能力评价覆盖本地与混合部署、AI 训练推理，以及分布式集群管理和成本治理。</p>
@@ -63,13 +92,13 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 <details><summary>公开目录</summary><ul><li>问题陈述</li><li>研究方法</li><li>指导框架</li><li>风险与陷阱</li></ul></details></div></details></article><article id="r-ea80b06282cde0ae" data-priority="P3 待核实线索" data-original-title="Gartner Magic Quadrant for Container Management"><details><summary>[003] 容器管理魔力象限</summary><div class="source-body"><h3><a href="https://www.gartner.com/en/documents/8340217" rel="noopener noreferrer" target="_blank">容器管理魔力象限 ↗</a></h3>
 <p class="meta source-meta">容器与 Kubernetes / AI 基础设施 / 智能体 AI<br>发布日期：2026-09-02 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Dennis Smith、Tony Iams、Wataru Katsurashima、Lucas Albuquerque、Carolin Zhou、Bhuvie Chhabra · 全文访问：需客户登录；是否单独付费未知</p><p>容器管理正在同时承接复杂应用架构与 AI 需求，关注智能体基础设施、运行一致性和安全能力。</p>
 <details><summary>公开目录</summary><ul><li>市场定义</li><li>厂商优势与注意事项</li><li>纳入标准</li><li>评价标准</li><li>市场概览</li></ul></details></div></details></article></details>
-</details><details class="library-group"><summary>云管理与 FinOps <span class="meta">· 1 篇</span></summary>
+</details><details class="library-group" id="library-cloud-management-finops"><summary>云管理与 FinOps <span class="meta">· 1 篇</span></summary>
 <details class="library-tier" data-tier="lead"><summary>P3 待核实线索 · 1 篇</summary>
 <article id="r-8e47fa95de3997b0" data-priority="P3 待核实线索" data-original-title="Gartner Unveils Top Strategic Predictions for 2027 and Beyond"><details><summary>[011] 面向 2027 年及以后的战略预测</summary><div class="source-body"><h3><a href="https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond" rel="noopener noreferrer" target="_blank">面向 2027 年及以后的战略预测 ↗</a></h3>
 <p class="meta source-meta">云管理与 FinOps / 智能体 AI / AI 安全与治理<br>发布日期：2026-09-15 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Daryl Plummer · 全文访问：新闻稿公开可读</p><p>公开预测提出推理路径上的实时成本治理、成本耗尽攻击和运行时治理；这些是未来预测，不是已发生的市场事实。</p>
 <details><summary>公开目录</summary><ul><li>AI 成本耗尽风险</li><li>成本与价值映射</li><li>推理阶段的 FinOps</li><li>运行时治理与责任</li></ul></details></div></details></article></details>
 <details class="related"><summary>其他方向的相关研究 · 5 篇</summary>
-<p class="meta">P3 待核实线索</p><ul><li><a href="#r-8816a83a2aae06b4">[007] 如何利用开放权重模型改善 AI 基础设施的成本效益</a></li><li><a href="#r-ca6dac24150de111">[006] 容器管理关键能力评估</a></li><li><a href="#r-c6c4a564bdbde37e">[004] 分布式混合基础设施魔力象限</a></li><li><a href="#r-221a518cf4b77932">[002] 如何提高数据智能体的投资回报率</a></li><li><a href="#r-045e410d3494d5c8">[001] AI 基础设施健康度象限：如何同时优化性能与 Token 效率</a></li></ul></details></details><details class="library-group"><summary>AI 基础设施 <span class="meta">· 2 篇</span></summary>
+<p class="meta">P3 待核实线索</p><ul><li><a href="#r-8816a83a2aae06b4">[007] 如何利用开放权重模型改善 AI 基础设施的成本效益</a></li><li><a href="#r-ca6dac24150de111">[006] 容器管理关键能力评估</a></li><li><a href="#r-c6c4a564bdbde37e">[004] 分布式混合基础设施魔力象限</a></li><li><a href="#r-221a518cf4b77932">[002] 如何提高数据智能体的投资回报率</a></li><li><a href="#r-045e410d3494d5c8">[001] AI 基础设施健康度象限：如何同时优化性能与 Token 效率</a></li></ul></details></details><details class="library-group" id="library-ai-infrastructure"><summary>AI 基础设施 <span class="meta">· 2 篇</span></summary>
 <details class="library-tier" data-tier="lead"><summary>P3 待核实线索 · 2 篇</summary>
 <article id="r-8816a83a2aae06b4" data-priority="P3 待核实线索" data-original-title="Leverage Open-Weight AI Models to Optimize AI Infrastructure Economics"><details><summary>[007] 如何利用开放权重模型改善 AI 基础设施的成本效益</summary><div class="source-body"><h3><a href="https://www.gartner.com/en/documents/8363049" rel="noopener noreferrer" target="_blank">如何利用开放权重模型改善 AI 基础设施的成本效益 ↗</a></h3>
 <p class="meta source-meta">AI 基础设施 / 云管理与 FinOps<br>发布日期：2026-09-09 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Enrique Castera、Yahui Kang · 全文访问：未知</p><p>开放权重模型的效率进步推动推理规模扩大；基础设施优化需要联合考虑编排、利用率、异构计算与网络。</p>
@@ -77,7 +106,7 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 <p class="meta source-meta">AI 基础设施 / 云管理与 FinOps<br>发布日期：2026-08-20 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Chandra Mukhyala、Jaishiv Prakash · 全文访问：未知</p><p>较高的设备利用率不一定产生有效 AI 输出；基础设施团队需要同时衡量 Token 输出效率。</p>
 <details><summary>公开目录</summary><ul><li>战略假设</li><li>问题</li><li>影响</li><li>进一步说明</li></ul></details></div></details></article></details>
 <details class="related"><summary>其他方向的相关研究 · 3 篇</summary>
-<p class="meta">P3 待核实线索</p><ul><li><a href="#r-9957225c4c02e5d4">[009] 服务器虚拟化平台关键能力评估</a></li><li><a href="#r-ca6dac24150de111">[006] 容器管理关键能力评估</a></li><li><a href="#r-ea80b06282cde0ae">[003] 容器管理魔力象限</a></li></ul></details></details><details class="library-group"><summary>智能体 AI <span class="meta">· 2 篇</span></summary>
+<p class="meta">P3 待核实线索</p><ul><li><a href="#r-9957225c4c02e5d4">[009] 服务器虚拟化平台关键能力评估</a></li><li><a href="#r-ca6dac24150de111">[006] 容器管理关键能力评估</a></li><li><a href="#r-ea80b06282cde0ae">[003] 容器管理魔力象限</a></li></ul></details></details><details class="library-group" id="library-agentic-ai"><summary>智能体 AI <span class="meta">· 2 篇</span></summary>
 <details class="library-tier" data-tier="lead"><summary>P3 待核实线索 · 2 篇</summary>
 <article id="r-3316694d4af53d1e" data-priority="P3 待核实线索" data-original-title="Securing Agentic AI Against Insider Data Risks"><details><summary>[008] 如何防范智能体 AI 带来的内部数据风险</summary><div class="source-body"><h3><a href="https://www.gartner.com/en/documents/8367249" rel="noopener noreferrer" target="_blank">如何防范智能体 AI 带来的内部数据风险 ↗</a></h3>
 <p class="meta source-meta">智能体 AI / AI 安全与治理<br>发布日期：2026-09-10 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Mike Huskey · 全文访问：未知</p><p>智能体可能放大权限提升和数据外泄等内部风险；研究讨论如何识别、评估和缓解这些风险。</p>
@@ -85,7 +114,7 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 <p class="meta source-meta">智能体 AI / 云管理与 FinOps<br>发布日期：2026-08-25 · 收录日期：2026-09-18 <span class="badge status">本周收录</span><br>分析师：Adam Ronthal · 全文访问：未知</p><p>数据智能体的投资回报需要同时评估业务价值与成本驱动因素，尤其要治理高迭代次数的智能体。</p>
 <details><summary>公开目录</summary><ul><li>影响</li><li>行动</li><li>注意事项</li><li>执行方法</li><li>成功衡量</li></ul></details></div></details></article></details>
 <details class="related"><summary>其他方向的相关研究 · 3 篇</summary>
-<p class="meta">P3 待核实线索</p><ul><li><a href="#r-8e47fa95de3997b0">[011] 面向 2027 年及以后的战略预测</a></li><li><a href="#r-ec8ad6c936e73ebf">[005] AI 智能体在哪些 Kubernetes 运维场景中能立即发挥作用？</a></li><li><a href="#r-ea80b06282cde0ae">[003] 容器管理魔力象限</a></li></ul></details></details><details class="library-group"><summary>AI 安全与治理 <span class="meta">· 0 篇</span></summary>
+<p class="meta">P3 待核实线索</p><ul><li><a href="#r-8e47fa95de3997b0">[011] 面向 2027 年及以后的战略预测</a></li><li><a href="#r-ec8ad6c936e73ebf">[005] AI 智能体在哪些 Kubernetes 运维场景中能立即发挥作用？</a></li><li><a href="#r-ea80b06282cde0ae">[003] 容器管理魔力象限</a></li></ul></details></details><details class="library-group" id="library-ai-security"><summary>AI 安全与治理 <span class="meta">· 0 篇</span></summary>
 
 <details class="related"><summary>其他方向的相关研究 · 2 篇</summary>
 <p class="meta">P3 待核实线索</p><ul><li><a href="#r-8e47fa95de3997b0">[011] 面向 2027 年及以后的战略预测</a></li><li><a href="#r-3316694d4af53d1e">[008] 如何防范智能体 AI 带来的内部数据风险</a></li></ul></details></details></section>
@@ -116,15 +145,37 @@ function searchLibrary() {
   document.getElementById('matches').textContent = term ? '找到 ' + count + ' 篇' : '';
 }
 query.addEventListener('input', searchLibrary);
+const themePanels = [...document.querySelectorAll('.theme-panel, .theme-empty')];
+const themeLinks = [...document.querySelectorAll('.theme-filter a')];
+function filterThemes(selected) {
+  for (const panel of themePanels) {
+    panel.hidden = !!selected && panel !== selected;
+    if (!panel.matches('details')) continue;
+    if (panel === selected) panel.open = true;
+    else if (!selected) panel.open = panel.hasAttribute('data-current');
+  }
+  const hash = selected ? '#' + selected.id : '#themes';
+  for (const link of themeLinks) {
+    if (link.hash === hash) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  }
+  document.querySelector('.theme-summary').hidden = !!selected;
+}
 function revealTarget() {
   const target = document.getElementById(location.hash.slice(1));
-  if (!target) return;
-  if (target.matches('article') && query.value) { query.value = ''; searchLibrary(); }
+  if (!target) {
+    if (!location.hash) filterThemes(null);
+    return;
+  }
+  const isTheme = target.matches('.theme-panel, .theme-empty');
+  if (isTheme || target.id === 'themes') filterThemes(isTheme ? target : null);
+  if (target.matches('article, .library-group') && query.value) { query.value = ''; searchLibrary(); }
   for (let el = target; el; el = el.parentElement) {
     if (el.tagName === 'DETAILS') el.open = true;
   }
   if (target.matches('article')) target.querySelector('details').open = true;
-  requestAnimationFrame(() => target.scrollIntoView({block:'start'}));
+  const destination = isTheme ? document.getElementById('themes') : target;
+  requestAnimationFrame(() => destination.scrollIntoView({block:'start'}));
 }
 window.addEventListener('hashchange', revealTarget);
 document.addEventListener('click', event => {
