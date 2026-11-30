@@ -954,20 +954,6 @@
     "signals": [],
     "backreads": [
       {
-        "topic": "Virtualization",
-        "text": "评估 KubeVirt 能否接手 VMware 工作负载时，Gartner 把技术能力和组织的实施条件并列。对私有云选型的启示是，验证清单里应有两项独立结果：代表性虚拟机能否迁移，以及客户团队能否在 Kubernetes 上接手日常运维。",
-        "sources": [
-          "0298bff9fa9d2e1c"
-        ]
-      },
-      {
-        "topic": "AI Security",
-        "text": "Gartner 指出，多智能体网关的策略需要覆盖模型、工具以及智能体之间的调用。评估 Zentrix 的权限设计时，可以用一次跨智能体委托来验收：接手任务的智能体调用工具时，原始授权范围是否仍然有效？",
-        "sources": [
-          "79427186e0216843"
-        ]
-      },
-      {
         "topic": "Cloud Management & FinOps",
         "text": "Gartner 对微软 AI FinOps 的分析把采购顺序讲得很清楚：企业应先建立成本与业务价值的衡量能力，再判断工具是否匹配。私有 AI 平台售前可以先让客户选定一项业务任务，明确费用归属和成功标准，再演示成本报表。",
         "sources": [
