@@ -17,7 +17,7 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 .archive,.library-group{background:white;border:1px solid var(--line);border-radius:8px;padding:11px 18px}.archive>summary,.library-group>summary{font-weight:650}
 .library-group article{padding:0;margin:0;border:0;border-top:1px solid var(--line);border-radius:0}
 .library-group article>details{margin:0;padding:12px 0}.library-group article summary{font-weight:550;overflow-wrap:anywhere}
-.source-body{padding:0 8px 4px}.source-body p{margin:8px 0}.lookup[hidden]{display:none}.lookup{display:block;margin:12px 0 18px}.lookup input{font:inherit;width:min(100%,34rem);padding:8px 12px;border:1px solid #9ab0c5;border-radius:5px;margin-top:4px}
+.source-body{padding:0 8px 4px}.source-body p{margin:8px 0}.library-tier,.related{margin:8px 0 4px 12px}.library-tier>summary,.related>summary{font-size:14px;padding:4px 0}.library-group>summary .meta{font-weight:400}.related a{overflow-wrap:anywhere}.lookup[hidden]{display:none}.lookup{display:block;margin:12px 0 18px}.lookup input{font:inherit;width:min(100%,34rem);padding:8px 12px;border:1px solid #9ab0c5;border-radius:5px;margin-top:4px}
 .reading{border-left:3px solid var(--brand);background:white;padding:12px 20px;margin:12px 0}.reading h4{margin:0 0 4px;color:var(--brand-dark)}.reading .point{margin:0}
 .library-group article:target{border:2px solid var(--brand);padding:0 10px;background:#eaf3fc}
 </style></head><body><main id="report-top">
@@ -40,12 +40,15 @@ section{padding-top:42px;scroll-margin-top:24px}.hero{display:block;background:l
 {% if signals %}<section id="signals"><h2>跨主题趋势信号</h2>{% for b in signals if b.date==latest.end %}{{ dated(b.date,'本周进展') }}{{ points(b.points) }}{% endfor %}
 {% set past=signals|rejectattr('date','equalto',latest.end)|list %}{% if past %}<details class="archive"><summary>历史跨主题信号</summary>{% for b in past %}<details><summary>{{ b.date }}</summary>{{ points(b.points) }}</details>{% endfor %}</details>{% endif %}</section>{% endif %}
 
-<section id="sources"><h2>研究汇总</h2><p class="meta">共 {{ records|length }} 篇，按阅读价值分组。点开标题可查看摘要、日期与原文。</p>
-<label class="lookup" hidden>查找研究<br><input type="search" id="lookup" placeholder="输入编号、主题或关键词"></label><p id="matches" class="meta" aria-live="polite"></p>
-{% for tier,items in groups.items() if items %}<details class="library-group" data-tier="{{ tier }}"><summary>{{ labels[tier] }} · {{ items|length }} 篇</summary>
-{% for r in items %}<article id="r-{{ r.anchor }}"><details><summary>[{{ r.number }}] {{ (r.reading.note if r.reading and r.reading.note else r.title) if tier=='priority' else r.title }}</summary><div class="source-body"><h3><a href="{{ r.url }}" rel="noopener noreferrer" target="_blank">{{ r.title }} ↗</a></h3>
-<p class="meta source-meta">{{ r.topics|join(' / ') }}<br>发布日期：{{ r.published or '未核实' }}{% if r.updated %} · 更新日期：{{ r.updated }}{% endif %} · 收录日期：{{ r.first_seen }}{% if r.is_new %} <span class="badge status">本周收录</span>{% endif %}<br>分析师：{{ r.analysts|join('、') or '未核实' }} · 全文访问：{{ r.access }}</p><p>{{ r.summary }}</p>
-{% if tier!='priority' and r.reading and r.reading.note %}<p><strong>阅读提示</strong>　{{ r.reading.note }}</p>{% endif %}{% if r.outline %}<details><summary>公开目录</summary><ul>{% for item in r.outline %}<li>{{ item }}</li>{% endfor %}</ul></details>{% endif %}</div></details></article>{% endfor %}</details>{% endfor %}</section>
+<section id="sources"><h2>研究汇总</h2><p class="meta">共 {{ records|length }} 篇。先选研究方向，再按 P1 至 P4 阅读。每篇只计入一个主方向。</p>
+<label class="lookup" hidden>查找研究<br><input type="search" id="lookup" placeholder="输入编号、研究方向、优先级或关键词"></label><p id="matches" class="meta" aria-live="polite"></p>
+{% for group in groups %}<details class="library-group"><summary>{{ group.label }} <span class="meta">· {{ group.count }} 篇{% if group.tiers.priority %} · P1 {{ group.tiers.priority|length }} 篇{% endif %}</span></summary>
+{% for tier,items in group.tiers.items() if items %}<details class="library-tier" data-tier="{{ tier }}"{% if tier=='priority' %} open{% endif %}><summary>{{ labels[tier] }} · {{ items|length }} 篇</summary>
+{% for r in items %}<article id="r-{{ r.anchor }}" data-priority="{{ labels[tier] }}"><details><summary>[{{ r.number }}] {{ r.title }}</summary><div class="source-body"><h3><a href="{{ r.url }}" rel="noopener noreferrer" target="_blank">{{ r.title }} ↗</a></h3>
+<p class="meta source-meta">{{ r.direction_names|join(' / ') }}<br>发布日期：{{ r.published or '未核实' }}{% if r.updated %} · 更新日期：{{ r.updated }}{% endif %} · 收录日期：{{ r.first_seen }}{% if r.is_new %} <span class="badge status">本周收录</span>{% endif %}<br>分析师：{{ r.analysts|join('、') or '未核实' }} · 全文访问：{{ r.access }}</p><p>{{ r.summary }}</p>
+{% if r.reading and r.reading.note %}<p><strong>阅读提示</strong>　{{ r.reading.note }}</p>{% endif %}{% if r.outline %}<details><summary>公开目录</summary><ul>{% for item in r.outline %}<li>{{ item }}</li>{% endfor %}</ul></details>{% endif %}</div></details></article>{% endfor %}</details>{% endfor %}
+{% if group.related %}<details class="related"><summary>其他方向的相关研究 · {{ group.related|length }} 篇</summary>
+{% for tier,label in labels.items() %}{% set links=group.related|selectattr('priority_label','equalto',label)|list %}{% if links %}<p class="meta">{{ label }}</p><ul>{% for r in links %}<li><a href="#r-{{ r.anchor }}">[{{ r.number }}] {{ r.title }}</a></li>{% endfor %}</ul>{% endif %}{% endfor %}</details>{% endif %}</details>{% endfor %}</section>
 <footer><p>仅使用 Gartner 公开信息。摘要不等于付费全文，未披露的信息不作推测。分析与关注理由为归纳判断。</p>{% for edition in editions %}{% if edition.errors %}<details><summary>{{ edition.end }} 检索缺口</summary><ul>{% for error in edition.errors %}<li>{{ error }}</li>{% endfor %}</ul></details>{% endif %}{% endfor %}</footer></main><script>
 const query = document.getElementById('lookup');
 const groups = [...document.querySelectorAll('.library-group')];
@@ -54,11 +57,19 @@ query.closest('label').hidden = false;
 function searchLibrary() {
   const term = query.value.trim().toLowerCase();
   let count = 0;
+  const words = term.split(/\s+/);
   for (const card of cards) {
-    card.hidden = !!term && !card.textContent.toLowerCase().includes(term);
+    const text = (card.dataset.priority + ' ' + card.textContent).toLowerCase();
+    card.hidden = !!term && !words.every(word => text.includes(word));
     if (!card.hidden) count++;
   }
   for (const group of groups) {
+    for (const tier of group.querySelectorAll('.library-tier')) {
+      tier.hidden = !!term && !tier.querySelector('article:not([hidden])');
+      tier.open = term ? !tier.hidden : tier.dataset.tier === 'priority';
+    }
+    const related = group.querySelector('.related');
+    if (related) related.hidden = !!term;
     group.hidden = !!term && !group.querySelector('article:not([hidden])');
     group.open = !!term && !group.hidden;
   }

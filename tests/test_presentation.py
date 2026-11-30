@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from radar.runner import load, save, render, decorate, ROOT
-from radar.presentation import notebook, prose
+from radar.presentation import library_groups, notebook, prose
 
 
 class PresentationTests(unittest.TestCase):
@@ -13,6 +13,17 @@ class PresentationTests(unittest.TestCase):
         self.assertEqual(prose('https://example.com/AI2026'), 'https://example.com/AI2026')
         self.assertEqual(prose('治理【b870fbd16e94e034】，参考[062]与[df1509bef81a7c73]。'),
                          '治理，参考[062]与。')
+
+    def test_cross_topic_card_has_one_primary_home_and_a_secondary_link(self):
+        kubevirt = {'topics': ['Virtualization', 'Kubernetes'], 'reading': {'tier': 'priority'}}
+        governance = {'topics': ['Agentic AI', 'AI Security'], 'library_direction': 'AI Security',
+                      'reading': {'tier': 'reference'}}
+        groups = {g['label']: g for g in library_groups([kubevirt, governance])}
+        self.assertEqual(sum(g['count'] for g in groups.values()), 2)
+        self.assertEqual(groups['虚拟化']['tiers']['priority'], [kubevirt])
+        self.assertEqual(groups['容器与 Kubernetes']['related'], [kubevirt])
+        self.assertEqual(groups['AI 安全与治理']['tiers']['reference'], [governance])
+        self.assertEqual(groups['智能体 AI']['related'], [governance])
 
     def test_modules_merge_updates_and_preserve_source_links(self):
         old = load(ROOT / 'bootstrap/2026-09-18.json', {})

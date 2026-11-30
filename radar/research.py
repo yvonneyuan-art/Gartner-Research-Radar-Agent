@@ -88,7 +88,7 @@ research_type ({value,quote}; Magic Quadrant / Critical Capabilities / Hype Cycl
 access ({value: paid or free or unknown,quote}; paid requires explicit subscription/purchase requirement; public abstract does not imply free full report),
 summary (Chinese paraphrase <=160 Chinese characters, only public content),
 outline (array of <=6 Chinese paraphrased public table-of-contents headings; [] if absent),
-why (Chinese <=120 characters, your analysis labelled as inference), topics (subset of supplied topic names).
+why (Chinese <=120 characters, your analysis labelled as inference), topics (subset of supplied topic names, primary research direction first; add secondary directions only when substantively covered).
 reading: {tier: priority|reference|lead|peripheral, note: one short Chinese sentence explaining the reader's concrete decision or why this is only a lead, quote: short exact public-source excerpt supporting a substantive finding, beyond title or boilerplate}.
 Choose priority sparingly for a specific decision relevant to our product lines. Reference is useful market or technical context. A title, event agenda, vendor ranking without reasoning, or a generic Gartner description cannot qualify as a finding. Lead for missing evidence, peripheral for incidental relevance. Exclude event announcements and standalone index pages entirely.
 Each nonempty metadata value needs an exact quote that proves it. No quote => null/unknown/empty array.

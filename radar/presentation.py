@@ -6,6 +6,51 @@ from .research import canonical
 TITLE = 'Gartner 周报：虚拟化、私有云、容器、AI'
 
 
+DIRECTIONS = {
+    'Virtualization': '虚拟化',
+    'Cloud / Private & Hybrid': '云（私有云与混合云）',
+    'HCI': '超融合（HCI）',
+    'Kubernetes': '容器与 Kubernetes',
+    'Cloud Management & FinOps': '云管理与 FinOps',
+    'AI Infrastructure': 'AI 基础设施',
+    'Agentic AI': '智能体 AI',
+    'AI Security': 'AI 安全与治理',
+}
+PRIORITIES = {
+    'priority': 'P1 优先阅读',
+    'reference': 'P2 专题参考',
+    'lead': 'P3 待核实线索',
+    'peripheral': 'P4 低相关归档',
+}
+
+
+def library_groups(records):
+    """One full entry per source; secondary directions link to its stable anchor."""
+    groups = {}
+    def group(direction):
+        if direction not in groups:
+            groups[direction] = {'label': DIRECTIONS.get(direction, direction),
+                                 'count': 0, 'tiers': {t: [] for t in PRIORITIES}, 'related': []}
+        return groups[direction]
+
+    for record in records:  # newest first within each reading tier
+        reading = record.get('reading') or {}
+        topics = list(dict.fromkeys(record.get('topics') or []))
+        primary = record.get('library_direction') or next(iter(topics), '其他研究')
+        tier = reading.get('tier')
+        tier = tier if tier in PRIORITIES else 'lead'
+        main = group(primary)
+        main['tiers'][tier].append(record)
+        main['count'] += 1
+        directions = list(dict.fromkeys([primary, *topics]))
+        record['direction_names'] = [DIRECTIONS.get(t, t) for t in directions]
+        record['priority_label'] = PRIORITIES[tier]
+        for other in directions[1:]:
+            group(other)['related'].append(record)
+
+    return [groups[k] for k in dict.fromkeys([*DIRECTIONS, *groups]) if k in groups]
+
+
 def prose(value):
     if isinstance(value, Markup) or not isinstance(value, str) or value.startswith(('https://', 'http://')):
         return value
@@ -65,11 +110,7 @@ def notebook(editions):
     for number, record in enumerate(ordered, start=1):
         record['number'] = f'{number:03d}'
     numbers = {r['anchor']: r['number'] for r in ordered}
-    labels = {'priority': '优先阅读', 'reference': '专题参考', 'lead': '待核实线索', 'peripheral': '低相关归档'}
-    groups = {tier: [] for tier in labels}
-    for r in reversed(ordered):
-        tier = r.get('reading', {}).get('tier', 'lead')
-        groups[tier if tier in groups else 'lead'].append(r)
-    return dict(groups=groups, labels=labels, backreads=backreads, title=TITLE, records=ordered[::-1], aliases=aliases, numbers=numbers, cores=cores[::-1],
+    groups = library_groups(ordered[::-1])
+    return dict(groups=groups, labels=PRIORITIES, backreads=backreads, title=TITLE, records=ordered[::-1], aliases=aliases, numbers=numbers, cores=cores[::-1],
                 signals=signals[::-1], themes={topic: blocks[::-1] for topic, blocks in themes.items()},
                 latest=editions[-1], editions=editions[::-1])
