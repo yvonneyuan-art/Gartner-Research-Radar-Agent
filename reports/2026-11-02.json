@@ -68,7 +68,8 @@
       "reading": {
         "tier": "reference",
         "note": "适合查编码代理许可费与用量费的预算边界。"
-      }
+      },
+      "library_direction": "Cloud Management & FinOps"
     },
     {
       "id": "42c6d29fecb52036",
@@ -622,7 +623,8 @@
       "reading": {
         "tier": "reference",
         "note": "可查内部审计人员关注的身份、责任与第三方依赖。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "1d5b4536ee2a14be",
@@ -1053,7 +1055,8 @@
       "reading": {
         "tier": "reference",
         "note": "可回看 I&O 对混合 AI、Token 成本和自主运维的趋势预测。"
-      }
+      },
+      "library_direction": "AI Infrastructure"
     },
     {
       "id": "02119cdc8b1d67fd",

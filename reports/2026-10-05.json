@@ -360,7 +360,8 @@
       "reading": {
         "tier": "reference",
         "note": "可查带服务等级承诺的混合基础设施消费模式。"
-      }
+      },
+      "library_direction": "Cloud / Private & Hybrid"
     },
     {
       "id": "0cc21141169c6f82",
@@ -525,7 +526,8 @@
       "reading": {
         "tier": "reference",
         "note": "可用于讨论智能体作为工作负载的身份控制。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "7894f9658d3e6892",

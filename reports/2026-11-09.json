@@ -75,7 +75,8 @@
       "reading": {
         "tier": "priority",
         "note": "可据此区分资源访问、运行时执行和独立监督三个安全控制位置。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "21a6b364f1a5e0a5",
@@ -419,7 +420,8 @@
       "reading": {
         "tier": "reference",
         "note": "可用于讨论智能体委托权限与运行时强制执行。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "423f8114e49a2684",

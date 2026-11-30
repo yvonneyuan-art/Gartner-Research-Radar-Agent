@@ -77,7 +77,8 @@
       "reading": {
         "tier": "reference",
         "note": "可参考平台身份整合与独立访问控制的责任划分。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "42b3d7c77d4b7b5e",
@@ -200,7 +201,8 @@
       "reading": {
         "tier": "reference",
         "note": "可查无代码智能体工具的用户与竞争定位。"
-      }
+      },
+      "library_direction": "Agentic AI"
     },
     {
       "id": "8e35ef634db664d1",
@@ -327,7 +329,8 @@
       "reading": {
         "tier": "reference",
         "note": "可回溯安全峰会对智能体扩散与新威胁的讨论。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "df1509bef81a7c73",
@@ -428,7 +431,8 @@
       "reading": {
         "tier": "lead",
         "note": "只有研究用途，未披露具体能力差异。"
-      }
+      },
+      "library_direction": "Cloud / Private & Hybrid"
     },
     {
       "id": "4d1fb24e2684cc12",

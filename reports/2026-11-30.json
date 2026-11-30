@@ -218,7 +218,8 @@
       "reading": {
         "tier": "reference",
         "note": "可查安全运营智能体如何结合确定性规则和智能体推理。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "761d6be0bca4af0b",
@@ -371,7 +372,8 @@
       "reading": {
         "tier": "priority",
         "note": "当一个智能体把任务交给另一个时，网关策略还需约束后续的工具调用。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "dab223b1ac4691f8",

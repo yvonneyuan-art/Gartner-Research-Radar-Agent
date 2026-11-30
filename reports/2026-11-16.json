@@ -71,7 +71,8 @@
       "reading": {
         "tier": "reference",
         "note": "可用于讨论哪些运维知识应编码为自动化策略。"
-      }
+      },
+      "library_direction": "Agentic AI"
     },
     {
       "id": "2ee97743181a17fb",
@@ -375,7 +376,8 @@
       "reading": {
         "tier": "reference",
         "note": "数据治理平台选型背景，重点在数据资产而非运行时。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "220b5b4e713ad90f",
@@ -445,7 +447,8 @@
       "reading": {
         "tier": "reference",
         "note": "可参考可观测性数据管道的跨平台传输、质量与成本维度。"
-      }
+      },
+      "library_direction": "Cloud Management & FinOps"
     },
     {
       "id": "da55feceec1fcd5c",
@@ -549,7 +552,8 @@
       "reading": {
         "tier": "peripheral",
         "note": "重点是氛围编程工具与公民开发的采用管理。"
-      }
+      },
+      "library_direction": "Agentic AI"
     },
     {
       "id": "5deb0994182a7ad1",

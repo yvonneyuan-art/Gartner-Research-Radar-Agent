@@ -600,7 +600,8 @@
       "reading": {
         "tier": "lead",
         "note": "没有披露具体创新机制或可比较的厂商能力。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "568150dd30bc2414",
@@ -829,7 +830,8 @@
       "reading": {
         "tier": "reference",
         "note": "适合梳理企业需要多种智能体平台时的重复建设风险。"
-      }
+      },
+      "library_direction": "Agentic AI"
     }
   ],
   "analysis": {

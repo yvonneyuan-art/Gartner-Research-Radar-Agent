@@ -389,7 +389,8 @@
       "reading": {
         "tier": "lead",
         "note": "缺少 I&O 效能诊断维度。"
-      }
+      },
+      "library_direction": "Cloud Management & FinOps"
     },
     {
       "id": "e0ba04891dab8d95",
@@ -554,7 +555,8 @@
       "reading": {
         "tier": "lead",
         "note": "没有披露同行实施经验。"
-      }
+      },
+      "library_direction": "Agentic AI"
     },
     {
       "id": "c86aaa370b8cc9ca",
@@ -965,7 +967,8 @@
       "reading": {
         "tier": "reference",
         "note": "可回查企业 I&O 调查中的非人类身份与运行时治理问题。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "c9620fcb5a81a76f",

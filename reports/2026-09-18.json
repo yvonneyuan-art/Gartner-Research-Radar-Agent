@@ -159,7 +159,8 @@
       "reading": {
         "tier": "reference",
         "note": "适合核查智能体访问内部数据时的权限风险。"
-      }
+      },
+      "library_direction": "AI Security"
     },
     {
       "id": "8816a83a2aae06b4",
@@ -384,7 +385,8 @@
       "reading": {
         "tier": "reference",
         "note": "把智能体迭代次数列入单次业务任务成本的估算。"
-      }
+      },
+      "library_direction": "Cloud Management & FinOps"
     },
     {
       "id": "045e410d3494d5c8",

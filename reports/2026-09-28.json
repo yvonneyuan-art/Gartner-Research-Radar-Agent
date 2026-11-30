@@ -660,7 +660,8 @@
       "reading": {
         "tier": "reference",
         "note": "用于讨论智能体工作负载选错开发路径后的重建成本。"
-      }
+      },
+      "library_direction": "Agentic AI"
     }
   ],
   "analysis": {
