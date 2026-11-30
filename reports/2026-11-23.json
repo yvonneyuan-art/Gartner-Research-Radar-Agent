@@ -19,6 +19,7 @@
       "id": "6113f9acdb8659af",
       "url": "https://www.gartner.com/en/documents/8645497",
       "title": "First Take: An Agentic Microsoft Intune Will Demand Unified Risk Governance and FinOps Controls",
+      "title_zh": "初评：微软 Intune 引入智能体后，需要统一的风险治理与 FinOps 控制",
       "topics": [
         "Cloud Management & FinOps",
         "Agentic AI",
@@ -62,6 +63,7 @@
       "id": "3df8269277a4c35f",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-it-infrastructure-operations-and-cloud-strategies-conference-2026-london-day-2-highlights",
       "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 London: Day 2 Highlights",
+      "title_zh": "2026 年 Gartner 伦敦 IT 基础设施、运维与云战略大会第二日要点",
       "topics": [
         "Cloud / Private & Hybrid",
         "Cloud Management & FinOps",
@@ -118,6 +120,7 @@
       "id": "36fd5704f8235747",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-18-gartner-identifies-the-top-strategic-technology-trends-in-software-engineering-for-2026-and-beyond",
       "title": "Gartner Identifies the Top Strategic Technology Trends in Software Engineering for 2026 and Beyond",
+      "title_zh": "2026 年及以后的软件工程战略技术趋势",
       "topics": [
         "AI Infrastructure",
         "Agentic AI",
@@ -175,6 +178,7 @@
       "id": "286fed6de8ed76ec",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-19-gartner-survey-finds-91-percent-of-c-level-executives-expect-ai-to-perform-at-least-25-percent-of-cmo-responsibilities-within-two-years1",
       "title": "Gartner Survey Finds 91% of C-Level Executives Expect AI to Perform at Least 25% of CMO Responsibilities Within Two Years",
+      "title_zh": "Gartner 调查：91% 的高管预计 AI 将在两年内承担至少四分之一的首席营销官职责",
       "topics": [
         "Agentic AI"
       ],
@@ -223,6 +227,7 @@
       "id": "b277df96df58ed51",
       "url": "https://www.gartner.com/en/documents/8629733",
       "title": "Agentic AI at the Edge Won’t Scale Without Specialized Managed Services",
+      "title_zh": "边缘智能体 AI 的规模化为何需要专业托管服务",
       "topics": [
         "Cloud Management & FinOps",
         "Agentic AI",
@@ -277,6 +282,7 @@
       "id": "42d2d8b06a267862",
       "url": "https://www.gartner.com/en/documents/8566273",
       "title": "Emerging Market Quadrant for Integrated Supply Chain AI Agents — Established Vendors",
+      "title_zh": "供应链集成式 AI 智能体新兴市场象限：成熟厂商",
       "topics": [
         "Agentic AI"
       ],
@@ -318,6 +324,7 @@
       "id": "0b4e4bbcae88af68",
       "url": "https://www.gartner.com/en/documents/8457013",
       "title": "Enable AI Securely by Implementing Adaptive Cyber-Risk Governance",
+      "title_zh": "通过自适应网络风险治理推进 AI 的安全应用",
       "topics": [
         "AI Security"
       ],
@@ -353,6 +360,7 @@
       "id": "dff91dbbca4261b8",
       "url": "https://www.gartner.com/en/documents/5860479",
       "title": "Heads of Infrastructure and IT Operations Effectiveness Diagnostic",
+      "title_zh": "基础设施与运维负责人效能诊断",
       "topics": [
         "HCI",
         "Agentic AI"
@@ -396,6 +404,7 @@
       "id": "e0ba04891dab8d95",
       "url": "https://www.gartner.com/en/documents/8513477",
       "title": "How to Set Up a Data and AI Product Delivery Model",
+      "title_zh": "如何建立数据与 AI 产品交付模式",
       "topics": [
         "AI Security"
       ],
@@ -437,6 +446,7 @@
       "id": "aefe458c649b3a7b",
       "url": "https://www.gartner.com/en/documents/8486345",
       "title": "How to Translate the Data, Analytics and AI Strategy and Operating Model Into Implementation",
+      "title_zh": "如何将数据、分析与 AI 战略及运营模式付诸实施",
       "topics": [
         "AI Security"
       ],
@@ -478,6 +488,7 @@
       "id": "a89e8eab928777f5",
       "url": "https://www.gartner.com/en/documents/7423862",
       "title": "Migration Services Disruption: Adapt to New AI-Driven Criteria or Lose",
+      "title_zh": "迁移服务变局：供应商如何适应 AI 驱动的新标准",
       "topics": [
         "Virtualization"
       ],
@@ -519,6 +530,7 @@
       "id": "3715acad5e73b112",
       "url": "https://www.gartner.com/en/documents/8648297",
       "title": "Peer Lessons Learned for Agentic Analytics Platform Implementation",
+      "title_zh": "实施智能体分析平台的同行经验",
       "topics": [
         "AI Infrastructure",
         "Agentic AI"
@@ -562,6 +574,7 @@
       "id": "c86aaa370b8cc9ca",
       "url": "https://www.gartner.com/en/documents/7907809",
       "title": "Poor Data Literacy and Governance Slow AI",
+      "title_zh": "数据素养与治理不足如何拖慢 AI 应用",
       "topics": [
         "AI Security"
       ],
@@ -603,6 +616,7 @@
       "id": "99fb32eb050f54fa",
       "url": "https://www.gartner.com/en/documents/7324830",
       "title": "Sustainability Value Scenario: Consolidate the Technology Architecture",
+      "title_zh": "可持续发展价值场景：整合技术架构",
       "topics": [
         "Virtualization",
         "HCI"
@@ -645,6 +659,7 @@
       "id": "7a72f2fe79fd5d4a",
       "url": "https://www.gartner.com/en/documents/8598637",
       "title": "Toolkit: AI Governance Charter Templates",
+      "title_zh": "工具包：AI 治理章程模板",
       "topics": [
         "AI Security"
       ],
@@ -682,6 +697,7 @@
       "id": "971141036fe4a986",
       "url": "https://www.gartner.com/en/documents/8563973",
       "title": "AI Adoption Is Outpacing Governance: Establish Dedicated Accountability to Scale AI",
+      "title_zh": "AI 应用快于治理：明确专责机制以扩大应用规模",
       "topics": [
         "AI Security",
         "Agentic AI"
@@ -753,6 +769,7 @@
       "id": "76659507144a5de2",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-05-19-gartner-forecasts-worldwide-ai-spending-to-grow-47-percent-in-2026",
       "title": "Gartner Forecasts Worldwide AI Spending to Grow 47% in 2026",
+      "title_zh": "Gartner 预测 2026 年全球 AI 支出将增长 47%",
       "topics": [
         "AI Infrastructure",
         "Agentic AI"
@@ -802,6 +819,7 @@
       "id": "588e57c96ef1f929",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-10-gartner-forecasts-worldwide-artificial-intelligence-optimized-iaas-spending-to-grow-96-percent-in-2026",
       "title": "Gartner Forecasts Worldwide AI-Optimized IaaS Spending to Grow 96% in 2026",
+      "title_zh": "Gartner 预测 2026 年全球面向 AI 优化的 IaaS 支出将增长 96%",
       "topics": [
         "AI Infrastructure",
         "Agentic AI"
@@ -851,6 +869,7 @@
       "id": "0da7f63e195f6999",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-it-infrastructure-operations-and-cloud-strategies-conference-2026-london-day-1-highlights",
       "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 London: Day 1 Highlights",
+      "title_zh": "2026 年 Gartner 伦敦 IT 基础设施、运维与云战略大会首日要点",
       "topics": [
         "Agentic AI",
         "AI Infrastructure",
@@ -922,6 +941,7 @@
       "id": "03394bda4c67bece",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-weak-artificial-intelligence-governance-will-lead-to-business-critical-service-disruptions-for-40-percent-of-infrastructure-and-operations-organizations-by-2028",
       "title": "Gartner Says Weak AI Governance Will Lead to Business-Critical Service Disruptions for 40% of I&O Organizations by 2028",
+      "title_zh": "Gartner 预测：到 2028 年，薄弱的 AI 治理将导致 40% 的基础设施与运维组织发生关键业务服务中断",
       "topics": [
         "Agentic AI",
         "AI Security",
@@ -974,6 +994,7 @@
       "id": "c9620fcb5a81a76f",
       "url": "https://www.gartner.com/en/documents/8618833",
       "title": "The Agentic AI Handbook for Infrastructure and Operations",
+      "title_zh": "面向基础设施与运维团队的智能体 AI 手册",
       "topics": [
         "Agentic AI",
         "AI Infrastructure",

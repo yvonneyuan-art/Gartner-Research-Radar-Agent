@@ -19,6 +19,7 @@
       "id": "7d1e13f2e89d3974",
       "url": "https://www.gartner.com/en/documents/8460745",
       "title": "2027 Planning Guide for Software Architecture and Integration",
+      "title_zh": "2027 年软件架构与集成规划指南",
       "topics": [
         "Agentic AI",
         "AI Infrastructure"
@@ -102,6 +103,7 @@
       "id": "6da94b3ef9aaaa4d",
       "url": "https://www.gartner.com/en/documents/8472145",
       "title": "Accelerate Innovation With AI: From Idea to Impact",
+      "title_zh": "用 AI 加速创新：从想法到实际成效",
       "topics": [
         "Agentic AI"
       ],
@@ -162,6 +164,7 @@
       "id": "99d756776ff89b7c",
       "url": "https://www.gartner.com/en/documents/8487745",
       "title": "Act Quickly to Remediate Shadow AI Data Loss",
+      "title_zh": "如何及时补救影子 AI 造成的数据泄露",
       "topics": [
         "AI Security"
       ],
@@ -227,6 +230,7 @@
       "id": "963d086bdd1db83e",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-8-gartner-hr-symposium-xpo-london-day-3-highlights",
       "title": "Gartner HR Symposium/Xpo, London: Day 3 Highlights",
+      "title_zh": "Gartner 伦敦人力资源研讨会暨博览会第三日要点",
       "topics": [
         "Agentic AI"
       ],
@@ -295,6 +299,7 @@
       "id": "f9272d19cf5097ce",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-7-gartner-survey-finds-only-38-percent-of-chros-and-cios-share-an-understanding-of-how-ai-impacts-the-future-of-work",
       "title": "Gartner Survey Finds Only 38% of CHROs and CIOs Share an Understanding of How AI Impacts the Future of Work",
+      "title_zh": "Gartner 调查：仅 38% 的首席人力资源官与首席信息官对 AI 如何影响未来工作持相同看法",
       "topics": [
         "Agentic AI"
       ],
@@ -343,6 +348,7 @@
       "id": "bb76ce70328e5164",
       "url": "https://www.gartner.com/en/documents/8471245",
       "title": "Magic Quadrant for Agentic Software Quality Assurance Platforms",
+      "title_zh": "智能体软件质量保障平台魔力象限",
       "topics": [
         "Agentic AI",
         "Kubernetes"
@@ -409,6 +415,7 @@
       "id": "df1509bef81a7c73",
       "url": "https://www.gartner.com/en/documents/8483345",
       "title": "Tech CEOs Must Go Beyond Multiagent AI Product Deployment to Grow Revenue Past Pilots",
+      "title_zh": "科技公司 CEO 如何让多智能体业务收入突破试点阶段",
       "topics": [
         "Agentic AI",
         "AI Security"
@@ -465,6 +472,7 @@
       "id": "00e1db1a8f7b46e9",
       "url": "https://www.gartner.com/en/documents/7249630",
       "title": "AI Vendor Race: Siemens is the Company to Beat in Manufacturing AI",
+      "title_zh": "AI 厂商竞争：西门子在制造业 AI 领域领先",
       "topics": [
         "AI Infrastructure",
         "Agentic AI"
@@ -523,6 +531,7 @@
       "id": "76a682e440839992",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-23-gartner-security-and-risk-management-summit-emea-2026-day-2-highlights",
       "title": "Gartner Security & Risk Management Summit 2026 London: Day 2 Highlights",
+      "title_zh": "2026 年 Gartner 伦敦安全与风险管理峰会第二日要点",
       "topics": [
         "AI Infrastructure",
         "Agentic AI",
@@ -584,6 +593,7 @@
       "id": "02bf9fd75b017643",
       "url": "https://www.gartner.com/en/documents/8485345",
       "title": "Implement 7 AI Quick Wins to Elevate Cybersecurity ...",
+      "title_zh": "用七项可快速见效的 AI 举措提升网络安全",
       "topics": [
         "AI Security",
         "Agentic AI"
@@ -626,6 +636,7 @@
       "id": "5f6f0ad315905562",
       "url": "https://www.gartner.com/en/documents/8489845",
       "title": "Measure Human vs. AI Agent Impact Across the SDLC ...",
+      "title_zh": "分别衡量人和 AI 智能体在软件开发生命周期中的贡献，提升生产效率",
       "topics": [
         "AI Security"
       ],
@@ -663,6 +674,7 @@
       "id": "e3916ee11d5163d0",
       "url": "https://www.gartner.com/en/documents/8480845",
       "title": "Select the Right Enterprise AI Assistant for Each Employee",
+      "title_zh": "如何为不同员工选择合适的企业 AI 助手",
       "topics": [
         "AI Security"
       ],
@@ -704,6 +716,7 @@
       "id": "e6d54fd76a84f82c",
       "url": "https://www.gartner.com/en/documents/7873777",
       "title": "Taming the AI Cost Curve: AI Cost Optimization Strategies",
+      "title_zh": "如何控制 AI 成本增长：成本优化策略",
       "topics": [
         "Cloud Management & FinOps",
         "AI Infrastructure"
@@ -772,6 +785,7 @@
       "id": "fbfaf8d9267eee4c",
       "url": "https://www.gartner.com/en/documents/8456813",
       "title": "Agentic AI Use-Case Examples: Creating Value for Retail",
+      "title_zh": "零售业智能体 AI 用例：如何创造业务价值",
       "topics": [
         "Agentic AI"
       ],
@@ -823,6 +837,7 @@
       "id": "41fd5be77a4d7ff9",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-21-gartner-predicts-60-percent-of-organizations-that-ignore-data-governance-culture-challenges-will-fail-to-govern-ai-successfully-by-2027",
       "title": "Gartner Predicts 60% of Organizations That Ignore Data Governance Culture Challenges Will Fail to Govern AI Successfully by 2027",
+      "title_zh": "Gartner 预测：到 2027 年，忽视数据治理文化挑战的组织中，60% 将无法有效治理 AI",
       "topics": [
         "Cloud Management & FinOps",
         "AI Security"
@@ -877,6 +892,7 @@
       "id": "276f98bac812e538",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-security-and-risk-management-summit-emea-2026-day-1-highlights",
       "title": "Gartner Security & Risk Management Summit 2026 London: Day 1 Highlights",
+      "title_zh": "2026 年 Gartner 伦敦安全与风险管理峰会首日要点",
       "topics": [
         "AI Security",
         "Agentic AI"
@@ -940,6 +956,7 @@
       "id": "c646ba6d953b93df",
       "url": "https://www.gartner.com/en/documents/8457913",
       "title": "Govern AI Agent Communications Using Gartner’s REACH Framework",
+      "title_zh": "用 Gartner 的 REACH 框架治理 AI 智能体通信",
       "topics": [
         "AI Security"
       ],

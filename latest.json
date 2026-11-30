@@ -19,6 +19,7 @@
       "id": "3df8269277a4c35f",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-it-infrastructure-operations-and-cloud-strategies-conference-2026-london-day-2-highlights",
       "title": "Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026 London: Day 2 Highlights",
+      "title_zh": "2026 年 Gartner 伦敦 IT 基础设施、运维与云战略大会第二日要点",
       "topics": [
         "Cloud / Private & Hybrid",
         "Agentic AI",
@@ -84,6 +85,7 @@
       "id": "7a72f2fe79fd5d4a",
       "url": "https://www.gartner.com/en/documents/8598637",
       "title": "Toolkit: AI Governance Charter Templates",
+      "title_zh": "工具包：AI 治理章程模板",
       "topics": [
         "AI Security"
       ],
@@ -128,6 +130,7 @@
       "id": "b776a278c5b0802b",
       "url": "https://www.gartner.com/en/documents/8673961",
       "title": "AI Investor Race — Adopt Routed Intelligence to Optimize Unit Economics",
+      "title_zh": "AI 投资竞争：利用智能路由优化单位经济效益",
       "topics": [
         "Cloud Management & FinOps",
         "AI Infrastructure"
@@ -170,6 +173,7 @@
       "id": "b4c10c42fcea00c0",
       "url": "https://www.gartner.com/en/documents/7904009",
       "title": "AI Vendor Race: Torq Is the Company to Beat in AI SOC Agents for Threat Investigation",
+      "title_zh": "AI 厂商竞争：Torq 在用于威胁调查的 AI 安全运营中心智能体领域领先",
       "topics": [
         "Agentic AI",
         "AI Security"
@@ -225,6 +229,7 @@
       "id": "761d6be0bca4af0b",
       "url": "https://www.gartner.com/en/documents/8632733",
       "title": "Anthropic: Exceptional Enterprise Momentum Meets the Economics of AI Infrastructure",
+      "title_zh": "Anthropic 的企业市场增长势头与 AI 基础设施经济性",
       "topics": [
         "AI Infrastructure"
       ],
@@ -273,6 +278,7 @@
       "id": "67073b003b6e3b3f",
       "url": "https://www.gartner.com/en/documents/8633333",
       "title": "Emerging Tech: Sovereign AI Research: Top Use Cases",
+      "title_zh": "新兴技术：主权 AI 的主要应用场景",
       "topics": [
         "AI Security"
       ],
@@ -323,6 +329,7 @@
       "id": "79427186e0216843",
       "url": "https://www.gartner.com/en/documents/8510777",
       "title": "Evolving AI Gateways for Multiagent Systems With Policy Enforcement Across Models, Tools, and Agents",
+      "title_zh": "多智能体系统的 AI 网关如何在模型、工具与智能体之间执行策略",
       "topics": [
         "Agentic AI",
         "AI Security",
@@ -379,6 +386,7 @@
       "id": "dab223b1ac4691f8",
       "url": "https://www.gartner.com/en/documents/7987437",
       "title": "Guidance Framework for Multicloud Infrastructure Observability",
+      "title_zh": "多云基础设施可观测性指导框架",
       "topics": [
         "Cloud / Private & Hybrid",
         "Cloud Management & FinOps"
@@ -428,6 +436,7 @@
       "id": "c1cb3264a83ebecd",
       "url": "https://www.gartner.com/en/documents/8675161",
       "title": "Market Overview for AI Trust, Risk and Security Management (TRiSM) Services",
+      "title_zh": "AI 信任、风险与安全管理（TRiSM）服务市场概览",
       "topics": [
         "AI Security",
         "Cloud Management & FinOps"
@@ -470,6 +479,7 @@
       "id": "ff4145857a3748ff",
       "url": "https://www.gartner.com/en/documents/8525909",
       "title": "Positioning IAM Solutions to Fill the AI Runtime Access Control Gap",
+      "title_zh": "如何用身份与访问管理方案弥补 AI 运行时访问控制缺口",
       "topics": [
         "AI Security"
       ],
@@ -511,6 +521,7 @@
       "id": "45597531ebb8d4fa",
       "url": "https://www.gartner.com/en/documents/8669461",
       "title": "Protect Negotiated Value by Governing Multiyear Cloud Commitments",
+      "title_zh": "通过治理多年期云用量承诺保住合同谈判收益",
       "topics": [
         "Cloud Management & FinOps"
       ],
@@ -552,6 +563,7 @@
       "id": "0298bff9fa9d2e1c",
       "url": "https://www.gartner.com/en/documents/5724151",
       "title": "Should I Assess KubeVirt as a Broadcom (VMware) Replacement?",
+      "title_zh": "是否应将 KubeVirt 作为博通 VMware 的替代方案进行评估？",
       "topics": [
         "Virtualization",
         "Kubernetes"
@@ -601,6 +613,7 @@
       "id": "cf020ae6a32177fb",
       "url": "https://www.gartner.com/en/documents/8675561",
       "title": "Shrink AI Costs by Shifting Routine Enterprise Workflows to Decision Models Like Jev",
+      "title_zh": "将常规企业工作流转交 Jev 等决策模型以降低 AI 成本",
       "topics": [
         "Cloud Management & FinOps",
         "AI Infrastructure"
@@ -643,6 +656,7 @@
       "id": "ffabf1adeff63fa2",
       "url": "https://www.gartner.com/en/documents/8670261",
       "title": "Stop Reporting on Uptime and Ticket Volume: Redesign Core I&O Metrics to Signal Enterprise Transformation",
+      "title_zh": "从可用性与工单量转向转型成效：重新设计基础设施与运维核心指标",
       "topics": [
         "Cloud Management & FinOps"
       ],
@@ -684,6 +698,7 @@
       "id": "21cff3f49207e5a7",
       "url": "https://www.gartner.com/en/documents/7439762",
       "title": "Top 3 GenAI Inference Platform Architecture Principles",
+      "title_zh": "生成式 AI 推理平台的三项核心架构原则",
       "topics": [
         "AI Infrastructure"
       ],
@@ -737,6 +752,7 @@
       "id": "d4d95669a21849df",
       "url": "https://www.gartner.com/en/documents/8616433",
       "title": "Understanding the CCEO’s Role in AI Governance",
+      "title_zh": "CCEO 在 AI 治理中扮演什么角色？",
       "topics": [
         "AI Security"
       ],
@@ -778,6 +794,7 @@
       "id": "e047919f8d17eeb8",
       "url": "https://www.gartner.com/en/documents/8650397",
       "title": "First Take: Microsoft AI FinOps Strives to Connect Rising AI Costs to Enterprise Value",
+      "title_zh": "初评：微软 AI FinOps 尝试将不断上升的 AI 成本与企业价值挂钩",
       "topics": [
         "Cloud Management & FinOps"
       ],
@@ -819,6 +836,7 @@
       "id": "d171621ae8361329",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-17-gartner-forecasts-india-it-spending-to-grow-10-percent-in-2027",
       "title": "Gartner Forecasts India IT Spending to Grow 10.6% in 2027",
+      "title_zh": "Gartner 预测 2027 年印度 IT 支出将增长 10.6%",
       "topics": [
         "AI Infrastructure",
         "Cloud / Private & Hybrid"
@@ -873,6 +891,7 @@
       "id": "ff4dd8207cece145",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-it-symposium-xpo-2026-kochi-day-1-highlights",
       "title": "Gartner IT Symposium/Xpo 2026 Kochi: Day 1 Highlights",
+      "title_zh": "2026 年 Gartner 科钦 IT 研讨会暨博览会首日要点",
       "topics": [
         "Agentic AI",
         "AI Security",

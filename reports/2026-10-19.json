@@ -19,6 +19,7 @@
       "id": "b870fbd16e94e034",
       "url": "https://www.gartner.com/en/documents/8508377",
       "title": "First Take: Workday’s C1.ai Acquisition Expands Agentic Identity, but Independent Controls Must Be Retained",
+      "title_zh": "初评：Workday 收购 C1.ai 扩展了智能体身份管理能力，独立控制仍需保留",
       "topics": [
         "AI Infrastructure",
         "AI Security"
@@ -84,6 +85,7 @@
       "id": "42b3d7c77d4b7b5e",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-14-gartner-says-over-us-dollars-three-and-a-half-trillion-of-artificial-intelligence-infrastructure-spending-could-be-exposed-to-impairment-by-the-end-of-2030",
       "title": "Gartner Says Over $3.5 Trillion of AI Infrastructure Spending Could Be Exposed to Impairment by the End of 2030",
+      "title_zh": "Gartner 预计：到 2030 年底，超过 3.5 万亿美元的 AI 基础设施支出可能面临减值风险",
       "topics": [
         "AI Infrastructure",
         "Cloud Management & FinOps"
@@ -133,6 +135,7 @@
       "id": "00d420617abf05b6",
       "url": "https://www.gartner.com/en/documents/7988937",
       "title": "Emerging Market Quadrant for No-Code Agent Builders — Startup Vendors",
+      "title_zh": "无代码智能体构建工具新兴市场象限：初创厂商",
       "topics": [
         "AI Infrastructure",
         "Agentic AI"
@@ -208,6 +211,7 @@
       "id": "8e35ef634db664d1",
       "url": "https://www.gartner.com/en/documents/8057633",
       "title": "AI Vendor Race: Lumen Is the Company to Beat in Enterprise WAN and Connectivity Services for AI",
+      "title_zh": "AI 厂商竞争：Lumen 在面向 AI 的企业广域网与连接服务领域领先",
       "topics": [
         "AI Infrastructure"
       ],
@@ -271,6 +275,7 @@
       "id": "76a682e440839992",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-23-gartner-security-and-risk-management-summit-emea-2026-day-2-highlights",
       "title": "Gartner Security & Risk Management Summit 2026 London: Day 2 Highlights",
+      "title_zh": "2026 年 Gartner 伦敦安全与风险管理峰会第二日要点",
       "topics": [
         "Agentic AI",
         "AI Security"
@@ -336,6 +341,7 @@
       "id": "df1509bef81a7c73",
       "url": "https://www.gartner.com/en/documents/8483345",
       "title": "Tech CEOs Must Go Beyond Multiagent AI Product Deployment to Grow Revenue Past Pilots",
+      "title_zh": "科技公司 CEO 如何让多智能体业务收入突破试点阶段",
       "topics": [
         "Agentic AI"
       ],
@@ -395,6 +401,7 @@
       "id": "6d4fd92ec7ea8e5d",
       "url": "https://www.gartner.com/en/documents/8406413",
       "title": "Critical Capabilities for Infrastructure Platform Consumption ...",
+      "title_zh": "基础设施平台按需消费服务关键能力评估",
       "topics": [
         "Cloud Management & FinOps",
         "Kubernetes"
@@ -438,6 +445,7 @@
       "id": "4d1fb24e2684cc12",
       "url": "https://www.gartner.com/en/documents/8509477",
       "title": "First Take: NVIDIA's Open-Sourcing of Run:ai Reshapes ...",
+      "title_zh": "初评：英伟达开源 Run:ai 如何改变 AI 基础设施管理市场",
       "topics": [
         "AI Infrastructure",
         "Kubernetes"
@@ -476,6 +484,7 @@
       "id": "0b600facdd420802",
       "url": "https://www.gartner.com/en/documents/8436513",
       "title": "Critical Capabilities for API Management",
+      "title_zh": "API 管理关键能力评估",
       "topics": [
         "AI Security",
         "Agentic AI"
@@ -542,6 +551,7 @@
       "id": "d6e06ee8a2919bc1",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-data-and-analytics-summit-2026-india-day-2-highlights",
       "title": "Gartner Data & Analytics Summit 2026 India: Day 2 Highlights",
+      "title_zh": "2026 年 Gartner 印度数据与分析峰会第二日要点",
       "topics": [
         "Agentic AI"
       ],
@@ -605,6 +615,7 @@
       "id": "c6ad67401c6d1cbf",
       "url": "https://www.gartner.com/en/documents/8469045",
       "title": "Unnecessary Agent Complexity Is Draining Your Budget",
+      "title_zh": "不必要的智能体架构复杂度正在消耗预算",
       "topics": [
         "Agentic AI"
       ],

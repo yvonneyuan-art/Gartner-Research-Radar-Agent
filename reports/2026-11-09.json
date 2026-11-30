@@ -19,6 +19,7 @@
       "id": "22d1f87069b78af5",
       "url": "https://www.gartner.com/en/documents/8595537",
       "title": "Emerging Tech: Agentic Security Fabric Is Needed to Control Agent Runtime Risks",
+      "title_zh": "新兴技术：用智能体安全架构管控运行时风险",
       "topics": [
         "Agentic AI",
         "AI Security"
@@ -82,6 +83,7 @@
       "id": "21a6b364f1a5e0a5",
       "url": "https://www.gartner.com/en/documents/8596837",
       "title": "Evaluate Emerging Technologies for Sourcing and Procurement",
+      "title_zh": "如何评估寻源与采购领域的新兴技术",
       "topics": [
         "Agentic AI"
       ],
@@ -145,6 +147,7 @@
       "id": "f7308f1049e52b43",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-04-gartner-customer-service-and-support-conference-day-1-highlights",
       "title": "Gartner Customer Service & Support Conference: Day 1 Highlights",
+      "title_zh": "Gartner 客户服务与支持大会首日要点",
       "topics": [
         "Agentic AI"
       ],
@@ -207,6 +210,7 @@
       "id": "632155631408452b",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-05-gartner-survey-finds-21-percent-of-service-and-support-leaders-have-reduced-human-agent-headcount-because-of-ai",
       "title": "Gartner Survey Finds 21% of Service and Support Leaders Have Reduced Human Agent Headcount Because of AI",
+      "title_zh": "Gartner 调查：21% 的服务与支持负责人因 AI 减少了人工坐席",
       "topics": [
         "Agentic AI"
       ],
@@ -260,6 +264,7 @@
       "id": "3910d4d17dea1b3b",
       "url": "https://www.gartner.com/en/documents/8605237",
       "title": "Coolest Vendor Innovations for Digital Sovereignty ...",
+      "title_zh": "数字主权领域值得关注的厂商创新",
       "topics": [
         "Cloud / Private & Hybrid"
       ],
@@ -301,6 +306,7 @@
       "id": "866fd417aafa9142",
       "url": "https://www.gartner.com/en/documents/8600137",
       "title": "Critical Capabilities for Cloud ERP for Service-Centric ...",
+      "title_zh": "服务型企业云 ERP 关键能力评估",
       "topics": [
         "Cloud Management & FinOps",
         "Agentic AI"
@@ -343,6 +349,7 @@
       "id": "7195f064a06d9fee",
       "url": "https://www.gartner.com/en/documents/8595437",
       "title": "Developing AI Fluency in Nontechnical Managers",
+      "title_zh": "如何培养非技术管理者的 AI 应用能力",
       "topics": [
         "AI Infrastructure"
       ],
@@ -384,6 +391,7 @@
       "id": "05c66d08cedde0c4",
       "url": "https://www.gartner.com/en/documents/8502877",
       "title": "How to Architect AI Agent Authorization - Gartner",
+      "title_zh": "如何设计 AI 智能体授权架构",
       "topics": [
         "Agentic AI",
         "AI Security"
@@ -427,6 +435,7 @@
       "id": "423f8114e49a2684",
       "url": "https://www.gartner.com/en/documents/8524109",
       "title": "How to Select an AI-Augmented Low-Code Application Platform",
+      "title_zh": "如何选择 AI 增强型低代码应用平台",
       "topics": [
         "Kubernetes"
       ],
@@ -468,6 +477,7 @@
       "id": "b9c5f8ad269438aa",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity",
       "title": "Gartner HR Research Finds 77% of Board Members Expect AI to Deliver Productivity and Cost Savings, Yet Just 3% of Organizations Exceed Cost Savings Goals Via Productivity",
+      "title_zh": "Gartner 人力资源研究：77% 的董事期待 AI 提升生产力并节省成本，仅 3% 的组织凭生产力提升超额完成降本目标",
       "topics": [
         "Cloud Management & FinOps",
         "Agentic AI"
@@ -522,6 +532,7 @@
       "id": "d23ddf490029d0b5",
       "url": "https://www.gartner.com/en/documents/8545809",
       "title": "Gartner Magic Quadrant for Software Asset Management Managed Services",
+      "title_zh": "软件资产管理托管服务魔力象限",
       "topics": [
         "Cloud Management & FinOps"
       ],
@@ -587,6 +598,7 @@
       "id": "f3a6563425d7aace",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-20-gartner-says-44-percent-of-ceos-struggle-to-demonstrate-ai-financial-returns-as-technology-becomes-central-to-growth",
       "title": "Gartner Says 44% of CEOs Struggle to Demonstrate AI Financial Returns as Technology Becomes Central to Growth",
+      "title_zh": "Gartner 调查：44% 的 CEO 难以证明 AI 的财务回报，技术投入正成为增长核心",
       "topics": [
         "Agentic AI"
       ],
@@ -635,6 +647,7 @@
       "id": "1c2b4ceaa1237609",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-19-gartner-survey-finds-only-13-percent-of-cios-say-their-enterprise-has-realized-significant-or-transformational-value-from-ai",
       "title": "Gartner Survey Finds Only 13% of CIOs Say Their Enterprise Has Realized Significant or Transformational Value from AI",
+      "title_zh": "Gartner 调查：仅 13% 的首席信息官认为企业已从 AI 获得显著或变革性价值",
       "topics": [
         "AI Infrastructure",
         "Agentic AI",
@@ -685,6 +698,7 @@
       "id": "5ae6b34b77b0a37a",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-02-gartner-survey-finds-two-new-ai-related-risks-emerge-in-3q26",
       "title": "Gartner Survey Finds Two New AI-Related Risks Emerge in Third-Quarter 2026 Report",
+      "title_zh": "Gartner 2026 年第三季度调查：企业面临两项新的 AI 相关风险",
       "topics": [
         "AI Security",
         "AI Infrastructure"
@@ -734,6 +748,7 @@
       "id": "cb99f232cebd45ad",
       "url": "https://www.gartner.com/en/documents/8475745",
       "title": "Gartner’s Top Strategic Technology Trends for 2027: AI Context Platforms",
+      "title_zh": "Gartner 2027 年战略技术趋势：AI 上下文平台",
       "topics": [
         "Agentic AI"
       ],

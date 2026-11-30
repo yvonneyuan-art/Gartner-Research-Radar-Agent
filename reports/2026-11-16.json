@@ -19,6 +19,7 @@
       "id": "813e2c6699ed9f3c",
       "url": "https://www.gartner.com/en/documents/8626533",
       "title": "AI Agent-Driven Autonomous Operations Requires Codified Operational Knowledge",
+      "title_zh": "AI 智能体驱动的自主运维为何需要将运维知识编码化",
       "topics": [
         "Virtualization",
         "AI Security",
@@ -78,6 +79,7 @@
       "id": "2ee97743181a17fb",
       "url": "https://www.gartner.com/en/documents/8624933",
       "title": "Critical Capabilities for Edge Distribution Platforms",
+      "title_zh": "边缘分发平台关键能力评估",
       "topics": [
         "AI Infrastructure",
         "AI Security"
@@ -144,6 +146,7 @@
       "id": "eaf6ea4122b3cdbd",
       "url": "https://www.gartner.com/en/documents/8624733",
       "title": "Cybersecurity Platform Consolidation Will Produce Fewer Vendors and More Embedded Capabilities",
+      "title_zh": "网络安全平台整合将减少厂商数量，并增加平台内置能力",
       "topics": [
         "AI Security"
       ],
@@ -204,6 +207,7 @@
       "id": "040047f9a3c047eb",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-12-gartner-forecasts-artificial-intelligence-infrastructure-spending-to-represent-59-percent-of-total-global-artificial-intelligence-spending-in-2027",
       "title": "Gartner Forecasts AI Infrastructure Spending to Represent 59% of Total Global AI Spending in 2027",
+      "title_zh": "Gartner 预测 2027 年 AI 基础设施支出将占全球 AI 总支出的 59%",
       "topics": [
         "AI Infrastructure",
         "Agentic AI"
@@ -253,6 +257,7 @@
       "id": "2b28288c6355528d",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-10-gartner-forecasts-artificial-intelligence-will-drive-a-net-increase-of-1-7-million-jobs-by-2030",
       "title": "Gartner Forecasts AI Will Drive a Net Increase of 1.7 Million Jobs by 2030",
+      "title_zh": "Gartner 预测：到 2030 年，AI 将在全球带来 170 万个净新增岗位",
       "topics": [
         "Agentic AI"
       ],
@@ -311,6 +316,7 @@
       "id": "313857b282394f60",
       "url": "https://www.gartner.com/en/documents/8625433",
       "title": "Gartner Magic Quadrant for Data and Analytics Governance Platforms",
+      "title_zh": "数据与分析治理平台魔力象限",
       "topics": [
         "AI Infrastructure",
         "AI Security"
@@ -383,6 +389,7 @@
       "id": "220b5b4e713ad90f",
       "url": "https://www.gartner.com/en/documents/8583373",
       "title": "Gartner Magic Quadrant for Observability Pipelines",
+      "title_zh": "可观测性数据管道魔力象限",
       "topics": [
         "AI Infrastructure"
       ],
@@ -454,6 +461,7 @@
       "id": "da55feceec1fcd5c",
       "url": "https://www.gartner.com/en/documents/8625333",
       "title": "How to Successfully Build AI Agents in Microsoft Foundry",
+      "title_zh": "如何在微软 Foundry 上构建 AI 智能体",
       "topics": [
         "Agentic AI",
         "AI Security"
@@ -508,6 +516,7 @@
       "id": "d107ffda286f365f",
       "url": "https://www.gartner.com/en/documents/8623633",
       "title": "Playbook for Enterprise Vibe Coding Platforms",
+      "title_zh": "企业氛围编程（Vibe Coding）平台实践指南",
       "topics": [
         "Virtualization"
       ],
@@ -559,6 +568,7 @@
       "id": "5deb0994182a7ad1",
       "url": "https://www.gartner.com/en/documents/8620033",
       "title": "Reference Architecture Brief: Customer Identity and Access Management",
+      "title_zh": "参考架构简报：客户身份与访问管理",
       "topics": [
         "AI Security"
       ],
@@ -614,6 +624,7 @@
       "id": "88af715c638c1ae0",
       "url": "https://www.gartner.com/en/documents/8627233",
       "title": "Toolkit: RACI Matrix for Planning and Operating Enterprise AI Search",
+      "title_zh": "工具包：用 RACI 责任矩阵规划和运营企业 AI 搜索",
       "topics": [
         "AI Infrastructure"
       ],
@@ -672,6 +683,7 @@
       "id": "42c6d29fecb52036",
       "url": "https://www.gartner.com/en/newsroom/2026-10-27-gartner-announces-gartner-it-infrastructure-operations-cloud-strategies-conference-2026",
       "title": "Gartner Announces Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026",
+      "title_zh": "2026 年 Gartner IT 基础设施、运维与云战略大会预告",
       "topics": [
         "Cloud Management & FinOps",
         "Agentic AI"
@@ -737,6 +749,7 @@
       "id": "b277df96df58ed51",
       "url": "https://www.gartner.com/en/documents/8629733",
       "title": "Agentic AI at the Edge Won't Scale Without Specialized Managed ...",
+      "title_zh": "边缘智能体 AI 的规模化为何需要专业托管服务",
       "topics": [
         "Cloud Management & FinOps",
         "Agentic AI",
@@ -776,6 +789,7 @@
       "id": "684e6711aad988e5",
       "url": "https://www.gartner.com/en/documents/8563473",
       "title": "Data Center Hardware Integrated Systems, Worldwide, 2Q26 - Gartner",
+      "title_zh": "2026 年第二季度全球数据中心硬件集成系统市场",
       "topics": [
         "HCI",
         "AI Infrastructure"
@@ -818,6 +832,7 @@
       "id": "2d7738a0b13bb587",
       "url": "https://www.gartner.com/en/documents/8571773",
       "title": "Navigating VMware Transitions After Broadcom VDDK Removal",
+      "title_zh": "博通移除 VDDK 后如何规划 VMware 迁移",
       "topics": [
         "Virtualization"
       ],
@@ -859,6 +874,7 @@
       "id": "749edf5ffd508093",
       "url": "https://www.gartner.com/en/newsroom/archive",
       "title": "Newsroom Archive | Gartner",
+      "title_zh": "Gartner 新闻稿归档",
       "topics": [
         "AI Infrastructure",
         "Agentic AI",
@@ -902,6 +918,7 @@
       "id": "3e5ba91d7ee12e0d",
       "url": "https://www.gartner.com/en/documents/8578673",
       "title": "8 Drivers for AI TRiSM Services",
+      "title_zh": "推动 AI 信任、风险与安全管理服务需求的八项因素",
       "topics": [
         "AI Security"
       ],
@@ -963,6 +980,7 @@
       "id": "bbcb8ff98d89665b",
       "url": "https://www.gartner.com/en/documents/8603737",
       "title": "AI Controls Assessment Findings: Focus on Governance to Manage AI Risk",
+      "title_zh": "AI 控制措施评估结果：通过治理管控 AI 风险",
       "topics": [
         "AI Security"
       ],
@@ -1017,6 +1035,7 @@
       "id": "1b2dff42a00b76fb",
       "url": "https://www.gartner.com/en/documents/8589937",
       "title": "Critical Capabilities for Data Integration Tools",
+      "title_zh": "数据集成工具关键能力评估",
       "topics": [
         "Cloud Management & FinOps"
       ],
@@ -1092,6 +1111,7 @@
       "id": "88528df8ae9cf54a",
       "url": "https://www.gartner.com/en/documents/8566573",
       "title": "Emerging Market Quadrant for AI FinOps Tools — Startup Vendors",
+      "title_zh": "AI FinOps 工具新兴市场象限：初创厂商",
       "topics": [
         "Cloud Management & FinOps",
         "Agentic AI"
@@ -1161,6 +1181,7 @@
       "id": "d4ca7238cef0f848",
       "url": "https://www.gartner.com/en/documents/8521509",
       "title": "Establish a Framework for FinOps and AI Cost Management Tool Selection",
+      "title_zh": "如何建立 FinOps 与 AI 成本管理工具的选型框架",
       "topics": [
         "Cloud Management & FinOps"
       ],
@@ -1216,6 +1237,7 @@
       "id": "5fbb09c6dad3d9da",
       "url": "https://www.gartner.com/en/documents/8542809",
       "title": "First Take: Microsoft Wants to Add Agentic AI to Contact Centers — Promising No Migration",
+      "title_zh": "初评：微软计划为联络中心引入智能体 AI，承诺无需迁移平台",
       "topics": [
         "Agentic AI"
       ],
@@ -1279,6 +1301,7 @@
       "id": "8d3cbcb33188ec4d",
       "url": "https://www.gartner.com/en/documents/8557473",
       "title": "Gartner Magic Quadrant for AI Agent Management Platforms",
+      "title_zh": "AI 智能体管理平台魔力象限",
       "topics": [
         "Agentic AI",
         "Cloud Management & FinOps",
@@ -1351,6 +1374,7 @@
       "id": "8fbd6c7dcaf601c8",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-says-aligning-artificial-intelligence-value-risk-and-safety-is-now-the-top-challenge-for-chief-information-officers",
       "title": "Gartner Says Aligning AI Value, Risk and Safety Is Now the Top Challenge for CIOs",
+      "title_zh": "Gartner 观察：协调 AI 价值、风险与安全已成为首席信息官面临的首要挑战",
       "topics": [
         "Agentic AI",
         "AI Security"
@@ -1409,6 +1433,7 @@
       "id": "8e4f6f279d0decae",
       "url": "https://www.gartner.com/en/documents/8538109",
       "title": "How to Close the AI Agent Registry Governance Gap",
+      "title_zh": "如何弥补 AI 智能体注册表的治理缺口",
       "topics": [
         "AI Security",
         "Agentic AI"
@@ -1472,6 +1497,7 @@
       "id": "4be6a3f4b810d35b",
       "url": "https://www.gartner.com/en/documents/8616833",
       "title": "Implement GenAI Infrastructure Through Workload-Aligned Architecture to Scale AI Value",
+      "title_zh": "按工作负载设计生成式 AI 基础设施，扩大业务价值",
       "topics": [
         "AI Infrastructure"
       ],
@@ -1544,6 +1570,7 @@
       "id": "6a20def00b7c5d6a",
       "url": "https://www.gartner.com/en/documents/5354263",
       "title": "Prefer Lift-and-Optimize for Cloud Migration From Broadcom (VMware)",
+      "title_zh": "从博通 VMware 迁移上云：优先考虑在迁移中优化工作负载",
       "topics": [
         "Virtualization",
         "Cloud / Private & Hybrid"

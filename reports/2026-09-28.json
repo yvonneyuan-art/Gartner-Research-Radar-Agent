@@ -19,6 +19,7 @@
       "id": "c010af9fad020476",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-24-gartner-says-cfos-must-take-a-more-disciplined-approach",
       "title": "Gartner Says CFOs Must Take a More Disciplined Approach to Finance AI Investment",
+      "title_zh": "首席财务官如何更审慎地管理财务部门的 AI 投资",
       "topics": [
         "Cloud Management & FinOps",
         "Agentic AI"
@@ -68,6 +69,7 @@
       "id": "76a682e440839992",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-23-gartner-security-and-risk-management-summit-emea-2026-day-2-highlights",
       "title": "Gartner Security & Risk Management Summit 2026 London: Day 2 Highlights",
+      "title_zh": "2026 年 Gartner 伦敦安全与风险管理峰会第二日要点",
       "topics": [
         "Agentic AI",
         "AI Security",
@@ -124,6 +126,7 @@
       "id": "730199dd3eb7732a",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-22-gartner-survey-finds-41-percent-of-cisos-reported-at-least-one-social-engineering-incident-involving-a-deepfake-in-the-past-12-months",
       "title": "Gartner Survey Finds 41% of CISOs Reported At Least One Social Engineering Incident Involving a Deepfake in the Past 12 Months",
+      "title_zh": "Gartner 调查：41% 的首席信息安全官在过去一年遇到过涉及深度伪造的社会工程事件",
       "topics": [
         "AI Security",
         "Agentic AI"
@@ -177,6 +180,7 @@
       "id": "8e35ef634db664d1",
       "url": "https://www.gartner.com/en/documents/8057633",
       "title": "AI Vendor Race: Lumen Is the Company to Beat in Enterprise WAN and Connectivity Services for AI",
+      "title_zh": "AI 厂商竞争：Lumen 在面向 AI 的企业广域网与连接服务领域领先",
       "topics": [
         "AI Infrastructure"
       ],
@@ -236,6 +240,7 @@
       "id": "76a01d57fa3fdfa8",
       "url": "https://www.gartner.com/en/documents/8060233",
       "title": "Emerging Market Quadrant for Narrative Intelligence — Startup Vendors",
+      "title_zh": "叙事情报新兴市场象限：初创厂商",
       "topics": [
         "AI Security"
       ],
@@ -310,6 +315,7 @@
       "id": "cc7c5d03e5ce49b4",
       "url": "https://www.gartner.com/en/documents/8401381",
       "title": "AI Frontier Vendor Landscape: Analysis of Amazon Web Services’ Capabilities",
+      "title_zh": "前沿 AI 厂商能力分析：亚马逊云科技（AWS）",
       "topics": [
         "AI Infrastructure",
         "Agentic AI"
@@ -574,6 +580,7 @@
       "id": "2a99e7cbc57769fc",
       "url": "https://www.gartner.com/en/documents/8402381",
       "title": "Magic Quadrant for Infrastructure Platform Consumption ...",
+      "title_zh": "基础设施平台按需消费服务魔力象限",
       "topics": [
         "Cloud Management & FinOps",
         "Cloud / Private & Hybrid"
@@ -612,6 +619,7 @@
       "id": "97ffbeceb8717abd",
       "url": "https://www.gartner.com/en/documents/8393581",
       "title": "How to Choose the Right Claude Capabilities for Business Agents",
+      "title_zh": "如何为业务智能体选择合适的 Claude 能力",
       "topics": [
         "AI Security",
         "Agentic AI"

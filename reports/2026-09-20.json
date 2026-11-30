@@ -19,6 +19,7 @@
       "id": "db9a5f6bd302fff3",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-it-spending-in-australia-to-exceed-192-billion-in-2027",
       "title": "Gartner Forecasts IT Spending in Australia to Exceed $192 Billion in 2027",
+      "title_zh": "Gartner 预测 2027 年澳大利亚 IT 支出将超过 1,920 亿澳元",
       "topics": [
         "Cloud Management & FinOps"
       ],
@@ -68,6 +69,7 @@
       "id": "4ca14cd1bdf66f30",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-worldwide-ai-spending-to-grow-49-point-5-percent-in-2026",
       "title": "Gartner Forecasts Worldwide AI Spending to Grow 49.5% in 2026",
+      "title_zh": "Gartner 预测 2026 年全球 AI 支出将增长 49.5%",
       "topics": [
         "AI Infrastructure",
         "Agentic AI"
@@ -124,6 +126,7 @@
       "id": "02333e7b63e21f43",
       "url": "https://www.gartner.com/en/documents/8351117",
       "title": "First Take: Proxmox Removes Objections With Enterprise 24/7 Support",
+      "title_zh": "初评：Proxmox 推出全天候企业支持，回应企业采用顾虑",
       "topics": [
         "Virtualization"
       ],
@@ -165,6 +168,7 @@
       "id": "ae2a101d1cf085ec",
       "url": "https://www.gartner.com/en/documents/8098997",
       "title": "The AI-Shaped Organization",
+      "title_zh": "AI 如何重塑组织",
       "topics": [
         "AI Infrastructure",
         "Cloud Management & FinOps"
@@ -224,6 +228,7 @@
       "id": "5154094fc1b73ae8",
       "url": "https://www.gartner.com/en/documents/8356849",
       "title": "Use V2V Migration Tools to Accelerate Your Virtualization ... - Gartner",
+      "title_zh": "如何使用 V2V 工具加快虚拟化平台迁移",
       "topics": [
         "Virtualization"
       ],
@@ -269,6 +274,7 @@
       "id": "c5137183dd0b6c78",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-24-gartner-forecasts-worldwide-semiconductor-revenue-to-reach-1-trillion-dollars-in-2026",
       "title": "Gartner Forecasts Worldwide Semiconductor Revenue to ...",
+      "title_zh": "2026 年全球半导体收入预测",
       "topics": [
         "AI Infrastructure"
       ],
@@ -322,6 +328,7 @@
       "id": "ba5bde83f980f49c",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-26-gartner-forecasts-the-market-for-securing-ai-will-reach-almost-5-billion-in-2027",
       "title": "Gartner Forecasts the Market for Securing AI Will Reach $4.8 Billion in 2027",
+      "title_zh": "Gartner 预测 2027 年 AI 安全市场规模将达 48 亿美元",
       "topics": [
         "AI Security",
         "AI Infrastructure"
@@ -376,6 +383,7 @@
       "id": "8159cfdd6b565839",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-09-gartner-identifies-four-shifts-shaping-the-future-of-work",
       "title": "Gartner Identifies 4 Shifts Shaping the Future of Work",
+      "title_zh": "改变未来工作方式的四大趋势",
       "topics": [
         "AI Infrastructure",
         "AI Security"
@@ -431,6 +439,7 @@
       "id": "468758113524aad1",
       "url": "https://www.gartner.com/en/newsroom/press-releases/gartner-survey-finds-only-22-percent-of-organizations-have-successfully-scaled-ai-across-multiple-business-units",
       "title": "Gartner Survey Finds Only 22% of Organizations Have ...",
+      "title_zh": "Gartner 调查：仅 22% 的组织已在多个业务部门规模化应用 AI",
       "topics": [
         "AI Infrastructure"
       ],
@@ -472,6 +481,7 @@
       "id": "c3e8d0f746b5e20b",
       "url": "https://www.gartner.com/en/documents/7242030",
       "title": "Predicts 2026: AI Agents Will Transform IT Infrastructure and Operations",
+      "title_zh": "2026 年预测：AI 智能体将改变 IT 基础设施与运维",
       "topics": [
         "Agentic AI"
       ],
@@ -540,6 +550,7 @@
       "id": "438562d2f5c95e37",
       "url": "https://www.gartner.com/en/documents/7180130",
       "title": "Predicts 2026: The New Era of Agentic Automation Begins",
+      "title_zh": "2026 年预测：智能体驱动的自动化进入新阶段",
       "topics": [
         "Agentic AI"
       ],

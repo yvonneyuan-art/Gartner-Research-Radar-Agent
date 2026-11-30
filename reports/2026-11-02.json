@@ -19,6 +19,7 @@
       "id": "76f027ede4c199b0",
       "url": "https://www.gartner.com/en/documents/8555273",
       "title": "AI Coding Agent Cost Forecasting Tool",
+      "title_zh": "AI 编码智能体成本预测工具",
       "topics": [
         "Agentic AI",
         "Cloud Management & FinOps",
@@ -75,6 +76,7 @@
       "id": "42c6d29fecb52036",
       "url": "https://www.gartner.com/en/newsroom/2026-10-27-gartner-announces-gartner-it-infrastructure-operations-cloud-strategies-conference-2026",
       "title": "Gartner Announces Gartner IT Infrastructure, Operations & Cloud Strategies Conference 2026",
+      "title_zh": "2026 年 Gartner IT 基础设施、运维与云战略大会预告",
       "topics": [
         "Cloud / Private & Hybrid",
         "HCI",
@@ -140,6 +142,7 @@
       "id": "6b1815a8d62e99fa",
       "url": "https://www.gartner.com/en/documents/8563173",
       "title": "Prevent AI Vendor Lock-In: 3 Actions to Own Enterprise Agents",
+      "title_zh": "避免 AI 厂商锁定：掌握企业智能体控制权的三项行动",
       "topics": [
         "Agentic AI"
       ],
@@ -200,6 +203,7 @@
       "id": "f919484be6dab2c0",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-21-gartner-forecasts-worldwide-it-spending-to-grow-15-percent-in-2027-totaling-7-point-35-trillion",
       "title": "Gartner Forecasts Worldwide IT Spending to Grow 15% in 2027, Totaling $7.35 Trillion",
+      "title_zh": "Gartner 预测 2027 年全球 IT 支出将增长 15%，达到 7.35 万亿美元",
       "topics": [
         "AI Infrastructure",
         "Cloud Management & FinOps"
@@ -253,6 +257,7 @@
       "id": "b9d7e718d447245c",
       "url": "https://www.gartner.com/en/documents/8021169",
       "title": "2026 Heads of Infrastructure and IT Operations Priority: Change the Conversation on Technical Debt Management",
+      "title_zh": "2026 年基础设施与 IT 运维负责人优先事项：重新审视技术债务管理",
       "topics": [
         "AI Infrastructure"
       ],
@@ -296,6 +301,7 @@
       "id": "929762a81a7efc5a",
       "url": "https://www.gartner.com/en/documents/8507977",
       "title": "2027 CIO Agenda: AI Governance, Workforce and ...",
+      "title_zh": "2027 年首席信息官议程：各行业 AI 治理、人力与财务管理基准",
       "topics": [
         "AI Security"
       ],
@@ -337,6 +343,7 @@
       "id": "624d574f9df3b7c6",
       "url": "https://www.gartner.com/en/documents/8460245",
       "title": "2027 Planning Guide for AI, Cloud and Distributed Infrastructure",
+      "title_zh": "2027 年 AI、云与分布式基础设施规划指南",
       "topics": [
         "Cloud / Private & Hybrid",
         "AI Infrastructure"
@@ -381,6 +388,7 @@
       "id": "2e28c8b444fb4f19",
       "url": "https://www.gartner.com/en/documents/8471045",
       "title": "4 Shifts to Prepare HR for Next-Generation AI Governance",
+      "title_zh": "为下一代 AI 治理做好准备：人力资源部门面临的四项转变",
       "topics": [
         "AI Security"
       ],
@@ -422,6 +430,7 @@
       "id": "d07c265b59b073d9",
       "url": "https://www.gartner.com/en/documents/8540009",
       "title": "A Journey Guide to AI Governance, Trust, Risk and Security",
+      "title_zh": "AI 治理、信任、风险与安全实施指南",
       "topics": [
         "AI Security"
       ],
@@ -463,6 +472,7 @@
       "id": "f5636e7acf3763ae",
       "url": "https://www.gartner.com/en/documents/8466145",
       "title": "AI Governance Field Guide, From Shadow AI to ...",
+      "title_zh": "AI 治理实务指南：从影子 AI 到可衡量的价值",
       "topics": [
         "AI Security"
       ],
@@ -504,6 +514,7 @@
       "id": "080785526714472b",
       "url": "https://www.gartner.com/en/documents/8568673",
       "title": "Agentic AI Security and Influence Risks Outpace Governance",
+      "title_zh": "智能体 AI 的安全与影响力风险正在超过治理能力",
       "topics": [
         "AI Security",
         "Agentic AI"
@@ -546,6 +557,7 @@
       "id": "d3d4a9bfc37aeee5",
       "url": "https://www.gartner.com/en/documents/8568073",
       "title": "First Take: Google Genie 4 Creates a New Testing Ground ...",
+      "title_zh": "初评：Google Genie 4 为智能体和机器人提供新的测试环境",
       "topics": [
         "Agentic AI",
         "AI Infrastructure"
@@ -588,6 +600,7 @@
       "id": "99edd93104971de3",
       "url": "https://www.gartner.com/en/documents/8562373",
       "title": "How Can CAEs Govern Autonomous AI Agents Before ...",
+      "title_zh": "首席审计负责人如何在问责机制失效前治理自主 AI 智能体？",
       "topics": [
         "Agentic AI"
       ],
@@ -630,6 +643,7 @@
       "id": "1d5b4536ee2a14be",
       "url": "https://www.gartner.com/en/documents/8567173",
       "title": "Magic Quadrant for Digital Communications Governance ...",
+      "title_zh": "数字通信治理与归档解决方案魔力象限",
       "topics": [
         "AI Security"
       ],
@@ -671,6 +685,7 @@
       "id": "3fe71169283d3049",
       "url": "https://www.gartner.com/en/documents/8560473",
       "title": "Prevent AI Agent Sprawl With Unified C-Suite Governance",
+      "title_zh": "通过高管层统一治理防止 AI 智能体无序扩散",
       "topics": [
         "Agentic AI"
       ],
@@ -712,6 +727,7 @@
       "id": "77c6eebf373d5dd5",
       "url": "https://www.gartner.com/en/documents/8531109",
       "title": "Reference Guide to Build AI Governance in HR for CHROs",
+      "title_zh": "人力资源部门如何建立 AI 治理：首席人力资源官参考指南",
       "topics": [
         "AI Security"
       ],
@@ -753,6 +769,7 @@
       "id": "52462669ab05e19e",
       "url": "https://www.gartner.com/en/documents/8558573",
       "title": "Reusable AI Agent Archetypes Will Unlock Enterprise Value",
+      "title_zh": "可复用的 AI 智能体原型如何创造企业价值",
       "topics": [
         "Agentic AI"
       ],
@@ -794,6 +811,7 @@
       "id": "3ca1b23a2919587d",
       "url": "https://www.gartner.com/en/documents/8535209",
       "title": "Use Cost per Task to Optimize AI Token Spend",
+      "title_zh": "用每项任务的成本优化 AI Token 支出",
       "topics": [
         "Cloud Management & FinOps",
         "AI Infrastructure"
@@ -836,6 +854,7 @@
       "id": "53a2d10961ece8c4",
       "url": "https://www.gartner.com/en/documents/8470245",
       "title": "Workload-Aware Infrastructure Enables Dynamic Agentic AI",
+      "title_zh": "如何按工作负载选择基础设施，支持智能体 AI 动态运行",
       "topics": [
         "AI Infrastructure",
         "Agentic AI",
@@ -880,6 +899,7 @@
       "id": "18c04a9ea83cb113",
       "url": "https://www.gartner.com/en/documents/8496177",
       "title": "Agentic Skills Must Be Governed as Software Assets",
+      "title_zh": "为何应将智能体技能作为软件资产治理",
       "topics": [
         "Agentic AI"
       ],
@@ -940,6 +960,7 @@
       "id": "40cd284f7f049ed7",
       "url": "https://www.gartner.com/en/documents/8552473",
       "title": "Critical Capabilities for Software Asset Management Managed Services",
+      "title_zh": "软件资产管理托管服务关键能力评估",
       "topics": [
         "Cloud Management & FinOps"
       ],
@@ -1004,6 +1025,7 @@
       "id": "49ac24c16d81c884",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-identifies-the-top-ai-trends-in-infrastructure-and-it-operations-for-2027",
       "title": "Gartner Identifies the Top AI Trends in Infrastructure and IT Operations for 2027",
+      "title_zh": "2027 年基础设施与 IT 运维领域的主要 AI 趋势",
       "topics": [
         "Cloud / Private & Hybrid",
         "Cloud Management & FinOps",
@@ -1062,6 +1084,7 @@
       "id": "02119cdc8b1d67fd",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-19-gartner-it-symposium-xpo-keynote-release-2026",
       "title": "Gartner Says AI Risk is Rising Faster Than AI Value",
+      "title_zh": "Gartner 观察：AI 风险的增长快于价值增长",
       "topics": [
         "Agentic AI",
         "AI Security"
@@ -1116,6 +1139,7 @@
       "id": "3949f755385e99c3",
       "url": "https://www.gartner.com/en/documents/8539309",
       "title": "How to Build an Effective AI Governance Program in 90 Days",
+      "title_zh": "如何在 90 天内建立有效的 AI 治理机制",
       "topics": [
         "AI Security"
       ],

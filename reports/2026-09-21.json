@@ -19,6 +19,7 @@
       "id": "5999b3c653f2541d",
       "url": "https://www.gartner.com/en/documents/8398581",
       "title": "First Take: OpenAI’s Misalignment Reporting Exposes the Limits of AI Safety Transparency",
+      "title_zh": "初评：OpenAI 的模型行为偏差报告揭示了 AI 安全透明度的局限",
       "topics": [
         "AI Security",
         "Agentic AI"
@@ -93,6 +94,7 @@
       "id": "db9a5f6bd302fff3",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-it-spending-in-australia-to-exceed-192-billion-in-2027",
       "title": "Gartner Forecasts IT Spending in Australia to Exceed $192 ...",
+      "title_zh": "Gartner 预测 2027 年澳大利亚 IT 支出将超过 1,920 亿澳元",
       "topics": [
         "Cloud Management & FinOps",
         "AI Infrastructure",
@@ -155,6 +157,7 @@
       "id": "cc7c5d03e5ce49b4",
       "url": "https://www.gartner.com/en/documents/8401381",
       "title": "AI Frontier Vendor Landscape: Analysis of Amazon Web Services ...",
+      "title_zh": "前沿 AI 厂商能力分析：亚马逊云科技（AWS）",
       "topics": [
         "AI Infrastructure"
       ],
@@ -192,6 +195,7 @@
       "id": "6ad354e364ae22c7",
       "url": "https://www.gartner.com/en/documents/8401481",
       "title": "AI Frontier Vendor Landscape: Analysis of Anthropic's Capabilities",
+      "title_zh": "前沿 AI 厂商能力分析：Anthropic",
       "topics": [
         "AI Infrastructure",
         "Agentic AI"

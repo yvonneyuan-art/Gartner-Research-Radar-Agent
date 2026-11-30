@@ -19,6 +19,7 @@
       "id": "19a21cbd4c2408d0",
       "url": "https://www.gartner.com/en/documents/8451613",
       "title": "AI Use-Case Assessment for Product Development in R&D",
+      "title_zh": "研发部门如何评估产品开发中的 AI 用例",
       "topics": [
         "Agentic AI"
       ],
@@ -87,6 +88,7 @@
       "id": "d41b6301c3dfcbe1",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-announces-gartner-it-symposium-xpo-november-16-18-in-kochi-india",
       "title": "Gartner Announces Gartner IT Symposium/Xpo, November 16-18, in Kochi, India",
+      "title_zh": "Gartner 印度科钦 IT 研讨会暨博览会预告（11 月 16 日至 18 日）",
       "topics": [
         "Agentic AI",
         "Cloud Management & FinOps"
@@ -135,6 +137,7 @@
       "id": "ecd3166198ba6bdb",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-29-gartner-predicts-70-percent-of-enterprises-will-abandon-agentic-ai-built-by-vendor-forward-deployed-engineering-by-2028",
       "title": "Gartner Predicts 70% of Enterprises Will Abandon Agentic AI Built by Vendor Forward-Deployed Engineering by 2028",
+      "title_zh": "Gartner 预测：到 2028 年，70% 的企业将放弃由厂商驻场工程团队构建的智能体 AI",
       "topics": [
         "Agentic AI",
         "AI Infrastructure",
@@ -192,6 +195,7 @@
       "id": "86247afe37c17572",
       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-30-gartner-identifies-top-five-actions-for-cisos-to-take-by-end-of-2026",
       "title": "Page Gartner Identifies Top Five Actions for CISOs To Take by End of 2026",
+      "title_zh": "首席信息安全官在 2026 年底前应采取的五项行动",
       "topics": [
         "AI Security",
         "Agentic AI"
@@ -252,6 +256,7 @@
       "id": "c34e662c220d6d1b",
       "url": "https://www.gartner.com/en/documents/8395881",
       "title": "The CFO Report: 4Q26",
+      "title_zh": "首席财务官报告：2026 年第四季度",
       "topics": [
         "Cloud Management & FinOps",
         "Agentic AI"
@@ -305,6 +310,7 @@
       "id": "2a99e7cbc57769fc",
       "url": "https://www.gartner.com/en/documents/8402381",
       "title": "Gartner Magic Quadrant for Infrastructure Platform Consumption Services",
+      "title_zh": "基础设施平台按需消费服务魔力象限",
       "topics": [
         "Kubernetes",
         "Cloud Management & FinOps"
@@ -367,6 +373,7 @@
       "id": "0cc21141169c6f82",
       "url": "https://www.gartner.com/en/documents/8449413",
       "title": "AI Agents Ignite a Fight for Control Between Application ...",
+      "title_zh": "AI 智能体引发应用厂商与数据厂商之间的控制权之争",
       "topics": [
         "Agentic AI"
       ],
@@ -408,6 +415,7 @@
       "id": "4d1fdb9c9efe57d0",
       "url": "https://www.gartner.com/en/documents/8452613",
       "title": "Machine-Driven Agents Will Destroy Legacy SaaS ...",
+      "title_zh": "机器驱动的智能体将颠覆传统 SaaS 商业模式",
       "topics": [
         "Agentic AI"
       ],
@@ -449,6 +457,7 @@
       "id": "8d870d13701919b0",
       "url": "https://www.gartner.com/en/documents/8450513",
       "title": "Market Overview for Mainframe and Midrange Migration ...",
+      "title_zh": "大型机与中型机迁移和现代化工具市场概览",
       "topics": [
         "Virtualization"
       ],
@@ -490,6 +499,7 @@
       "id": "0a590a706ba61006",
       "url": "https://www.gartner.com/en/documents/8449113",
       "title": "Secure AI Agents With Workload IAM Architecture",
+      "title_zh": "用工作负载身份与访问管理架构保护 AI 智能体",
       "topics": [
         "Agentic AI",
         "AI Security"
@@ -533,6 +543,7 @@
       "id": "7894f9658d3e6892",
       "url": "https://www.gartner.com/en/documents/8451313",
       "title": "The Blueprint for a Platform-Centric I&O Organizational ...",
+      "title_zh": "工具包：以平台为中心的基础设施与运维组织架构蓝图",
       "topics": [
         "Kubernetes"
       ],
