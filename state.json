@@ -2596,7 +2596,7 @@
       },
       "updated": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-07"
     },
     "https://www.gartner.com/en/documents/7439762": {
       "fingerprint": "0a14b6d31041839b3813721afb79bb8c689cc2699d4f8621d390a642e47680df",
@@ -2764,6 +2764,259 @@
       "updated": null,
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
+    },
+    "https://www.gartner.com/en/documents/7372430": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/7633229": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8456213": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8672561": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8685761": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8688526": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/7513253": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/7771153": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/7816017": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/7920809": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8330917": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8410713": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8554273": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8554873": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8621133": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8653697": {
+      "fingerprint": "0a1f7f450488cb6ae1f11f8a249c7b9f1d22254c39583b3c37ccd18d3f573589",
+      "metadata": {
+        "published": null,
+        "updated": "2026-11-30",
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": "2026-11-30",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/documents/8674761": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/newsroom/press-releases/2026-11-18-gartner-it-symposium-xpo-2026-kochi-day-3-highlights": {
+      "fingerprint": "837cb44a516085943f017b4dead8ae6d9d7855fd25417f37498f7d0d879159c0",
+      "metadata": {
+        "published": "2026-11-18",
+        "updated": null,
+        "analysts": [
+          "Arun Chandrasekaran",
+          "Milind Govekar",
+          "Sharat Menon"
+        ],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "https://www.gartner.com/en/newsroom/press-releases/2026-11-30-gartner-says-enterprises-risk-undermining": {
+      "fingerprint": "6dc42c6d1d1397dcd140686667f18585b66e1f8d4b148830687c9392bf5a2643",
+      "metadata": {
+        "published": "2026-11-30",
+        "updated": null,
+        "analysts": [
+          "Nauman Abbasi"
+        ],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     }
   },
   "deliveries": {
