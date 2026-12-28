@@ -2729,7 +2729,7 @@
       },
       "updated": "2026-11-30",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
     },
     "https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-it-symposium-xpo-2026-kochi-day-1-highlights": {
       "fingerprint": "7256dc51828199b022a2a42b73e0e62af8549fd2559e0059210679ebd8054fcf",
@@ -3115,7 +3115,7 @@
       },
       "updated": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-28"
     },
     "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-identifies-seven-ai-themes-every-chief-sales-officer-must-navigate": {
       "fingerprint": "3a9b5208bced5c1e785b6ccc1b3c5c0cb60398a36e4a83d38a229ddea82a3cfa",
@@ -3130,7 +3130,7 @@
       },
       "updated": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-28"
     },
     "https://www.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-says-cloud-erp-applications-will-automate-80-percent-of-transactional-finance-tasks-by-2030": {
       "fingerprint": "50fe3d0d0df2633d71faa5a1739846db5aaa9a3edaeedd2f2bd7f38e244bbd7a",
@@ -3171,7 +3171,7 @@
       },
       "updated": null,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-28"
     },
     "https://www.gartner.com/en/documents/7633031": {
       "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
@@ -3380,7 +3380,7 @@
       },
       "updated": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
     },
     "https://gcomdr.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers": {
       "fingerprint": "63db584ec39517384e680a25f955a46400666d1a4b9739a17d9efd577b7678cf",
@@ -3425,7 +3425,7 @@
       },
       "updated": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
     },
     "https://www.gartner.com/en/documents/8306653": {
       "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
@@ -3537,7 +3537,79 @@
       },
       "updated": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-28"
+    },
+    "https://gcom.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-identifies-seven-ai-themes-every-chief-sales-officer-must-navigate": {
+      "fingerprint": "3a9b5208bced5c1e785b6ccc1b3c5c0cb60398a36e4a83d38a229ddea82a3cfa",
+      "metadata": {
+        "published": "2026-12-09",
+        "updated": null,
+        "analysts": [
+          "Robert Blaisdell"
+        ],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "https://gcom.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-analyzes-ai-capabilities-of-the-worlds-most-influential-ai-frontier-model-vendors": {
+      "fingerprint": "437da2049f60c367851b1f5992d3898e3674aba3673312e8708892169ec2293d",
+      "metadata": {
+        "published": "2026-12-15",
+        "updated": null,
+        "analysts": [
+          "Daryl Plummer",
+          "Whit Andrews"
+        ],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "https://gcom.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-17-gartner-says-ai-infrastructure-shortages-will-force-enterprises-to-rethink-where-and-how-workloads-are-deployed": {
+      "fingerprint": "38121fae725242c5b2a2a19ae62c981e09d8388d44d0968ef795cda8b557048a",
+      "metadata": {
+        "published": "2026-12-17",
+        "updated": null,
+        "analysts": [
+          "Douglas Toombs"
+        ],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "https://www.gartner.com/en/documents/8572073": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
+    },
+    "https://www.gartner.com/en/documents/8728389": {
+      "fingerprint": "58cbf6dddf7f5ca8e5e888fdb3618f94c8fdab080b56db2cbf7ea12e8caed8c6",
+      "metadata": {
+        "published": null,
+        "updated": null,
+        "analysts": [],
+        "research_type": "未知",
+        "access": "未知"
+      },
+      "updated": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     }
   },
   "deliveries": {

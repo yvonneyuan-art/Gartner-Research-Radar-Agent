@@ -1,7 +1,7 @@
 {
   "initial": false,
-  "start": "2026-12-15",
-  "end": "2026-12-21",
+  "start": "2026-12-22",
+  "end": "2026-12-28",
   "demo": false,
   "topics": [
     "Cloud / Private & Hybrid",
@@ -14,19 +14,105 @@
     "AI Security"
   ],
   "lookback_days": 30,
-  "created": "2026-12-21T14:44:48.867249+08:00",
+  "created": "2026-12-28T15:40:28.831833+08:00",
   "records": [
     {
       "reading": {
-        "tier": "reference",
-        "note": "可作为评估AI厂商能力分层与生态整合度的市场背景参考。"
+        "tier": "lead",
+        "note": "仅能确认报告主题范围，公开页面无实质风险发现，宜作为线索跟踪。"
       },
-      "id": "7a513cb93bcebba5",
-      "url": "https://gcomdr.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-analyzes-ai-capabilities-of-the-worlds-most-influential-ai-frontier-model-vendors",
+      "id": "aa70dd145aab5f69",
+      "url": "https://www.gartner.com/en/documents/8728389",
+      "title": "4Q26 Emerging Risk Report",
+      "title_zh": "2026年第四季度新兴风险报告",
+      "topics": [
+        "Kubernetes",
+        "AI Infrastructure"
+      ],
+      "analysts": [],
+      "published": null,
+      "updated": null,
+      "research_type": "未知",
+      "access": "未知",
+      "summary": "页面显示这是Gartner一份名为《4Q26 Emerging Risk Report》的研究文档，标注涉及Kubernetes与AI基础设施主题；公开摘录仅为Gartner研究的通用说明，未给出报告实质内容。",
+      "outline": [],
+      "why": "（推断）新兴风险主题可能涉及Kubernetes与AI基础设施，但公开内容仅为通用介绍，缺乏可作决策依据的发现。",
+      "evidence_level": "公开页面提取",
+      "proof": {
+        "analysts": [],
+        "published": {
+          "value": null,
+          "quote": ""
+        },
+        "updated": {
+          "value": null,
+          "quote": ""
+        },
+        "research_type": {
+          "value": "unknown",
+          "quote": ""
+        },
+        "access": {
+          "value": "unknown",
+          "quote": ""
+        }
+      },
+      "status": "首次发现·日期未知"
+    },
+    {
+      "reading": {
+        "tier": "lead",
+        "note": "可作为I&O成熟度评分的线索，但当前公开内容不足以支持任何具体决策。"
+      },
+      "id": "f58b568720d3049b",
+      "url": "https://www.gartner.com/en/documents/8572073",
+      "title": "IT Score for Infrastructure and Operations",
+      "title_zh": "基础设施与运营IT评分",
+      "topics": [
+        "Cloud Management & FinOps"
+      ],
+      "analysts": [],
+      "published": null,
+      "updated": null,
+      "research_type": "未知",
+      "access": "未知",
+      "summary": "该页面仅提供Gartner研究的通用说明，提及专有研究、同行与行业最佳实践、趋势分析和量化建模，用于支持基础设施与运营的IT评分，未见具体研究内容或方法细节。",
+      "outline": [],
+      "why": "仅为通用研究介绍页，缺少可评估的具体发现；可作为I&O成熟度评估线索关注。",
+      "evidence_level": "公开页面提取",
+      "proof": {
+        "analysts": [],
+        "published": {
+          "value": null,
+          "quote": ""
+        },
+        "updated": {
+          "value": null,
+          "quote": ""
+        },
+        "research_type": {
+          "value": "unknown",
+          "quote": ""
+        },
+        "access": {
+          "value": "unknown",
+          "quote": ""
+        }
+      },
+      "status": "首次发现·日期未知"
+    },
+    {
+      "reading": {
+        "tier": "reference",
+        "note": "可用于比较前沿AI供应商在治理、平台集成与服务上的企业就绪差距，作为基础设施选型参考。"
+      },
+      "id": "f05c856c5b970c1b",
+      "url": "https://gcom.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-analyzes-ai-capabilities-of-the-worlds-most-influential-ai-frontier-model-vendors",
       "title": "Gartner Analyzes AI Capabilities of the World’s Most Influential AI Frontier Model Vendors",
-      "title_zh": "Gartner 分析全球最具影响力的人工智能前沿模型供应商的 AI 能力",
+      "title_zh": "Gartner分析全球最具影响力的AI前沿模型供应商的AI能力",
       "topics": [
         "AI Infrastructure",
+        "Cloud / Private & Hybrid",
         "Agentic AI"
       ],
       "analysts": [
@@ -37,19 +123,19 @@
       "updated": null,
       "research_type": "未知",
       "access": "未知",
-      "summary": "Gartner发布AI前沿供应商格局研究，从技术广度、客户实施、市场契合、差异化和增长潜力五项标准，评估六家领先AI厂商在十大能力层上的表现。",
+      "summary": "Gartner发布AI前沿供应商格局研究，由50余名分析师评估六家AI供应商在十个能力层级的表现，指出谷歌、微软和AWS能力广而成熟，阿里云亚太较强，Anthropic和OpenAI在治理、平台集成和服务上存在企业就绪差距，英伟达未纳入综合比较。",
       "outline": [],
-      "why": "（推断）该新闻稿可用于校准AI厂商能力评估维度与竞争格局认知，但与云/虚拟化产品线无直接对应，故列为参考。",
+      "why": "该研究有助于评估AI前沿模型供应商的企业就绪度与生态整合能力，间接关联AI基础设施选型。",
       "evidence_level": "公开页面提取",
       "proof": {
         "analysts": [
           {
-            "value": "Daryl Plummer",
-            "quote": "said Daryl Plummer, Vice President, Distinguished Analyst, Gartner Fellow and Chief of Research"
-          },
-          {
             "value": "Whit Andrews",
             "quote": "said Whit Andrews, Vice President and Distinguished Analyst at Gartner"
+          },
+          {
+            "value": "Daryl Plummer",
+            "quote": "said Daryl Plummer, Vice President, Distinguished Analyst, Gartner Fellow and Chief of Research"
           }
         ],
         "published": {
@@ -69,48 +155,47 @@
           "quote": "Additional details are available to Gartner clients in the report, AI Frontier Vendor Landscape."
         }
       },
-      "status": "本周新增"
+      "status": "补充背景"
     },
     {
       "reading": {
         "tier": "reference",
-        "note": "有助于判断AI厂商的治理与平台集成能力，但无具体云基础设施产品决策点。"
+        "note": "为代理式 AI 工作流的人工负责人、审查标准与升级权限提供治理框架，可供 AI 安全与治理客户沟通参考。"
       },
-      "id": "e3d4042b5801ea5d",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-analyzes-ai-capabilities-of-the-worlds-most-influential-ai-frontier-model-vendors",
-      "title": "Gartner Analyzes AI Capabilities of the World’s Most Influential AI Frontier Model Vendors",
-      "title_zh": "Gartner分析全球最具影响力AI前沿模型供应商的AI能力",
+      "id": "1c68bd9224282282",
+      "url": "https://gcom.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-identifies-seven-ai-themes-every-chief-sales-officer-must-navigate",
+      "title": "Gartner Identifies Seven AI Themes Every Chief Sales Officer Must Navigate",
+      "title_zh": "Gartner 确定首席销售官必须应对的七个人工智能主题",
       "topics": [
-        "AI Infrastructure",
-        "AI Security",
-        "Cloud Management & FinOps"
+        "Agentic AI",
+        "AI Security"
       ],
       "analysts": [
-        "Daryl Plummer",
-        "Whit Andrews"
+        "Robert Blaisdell"
       ],
-      "published": "2026-12-15",
+      "published": "2026-12-09",
       "updated": null,
       "research_type": "未知",
       "access": "未知",
-      "summary": "Gartner发布AI前沿供应商研究，评估六家主流AI厂商在十项AI能力上的表现，指出Google、Microsoft、AWS能力全面，Alibaba Cloud区域优势明显，Anthropic与OpenAI在治理、平台集成等方面存在短板，并提示NVIDIA尚未构成一体化供应商。",
-      "outline": [],
-      "why": "可作为AI基础设施与合作生态的参考背景，但主要聚焦模型厂商而非云管或私有云产品，属于辅助性情报。",
+      "summary": "Gartner 新闻稿根据对销售实践部门分析师的访谈，提出销售负责人需应对的七个人工智能主题，并分为需立即行动、中期准备和长期关注三类。其中强调为每个活跃的代理式销售工作流指定明确的人工负责人、审查标准和升级权限；并建议集中投资于少数高影响用例、将销售政策转化为机器可执行的规则，由人工监督高风险工作流。",
+      "outline": [
+        "需立即行动的两个主题：AI 重塑的组织与 AI 代理现实检验",
+        "中期准备：AI 优先组织的投资策略与 AI 价值差距实为风险差距",
+        "长期关注：波动性与主权、企业应用的未来、超越机器人的物理 AI",
+        "延伸阅读：Gartner 研究笔记《CSO 指南：人工智能主题——现在与未来18个月需做出的决策》"
+      ],
+      "why": "推断：面向销售领导者的 AI 主题清单，其中代理式 AI 的责任归属与治理、高风险工作流人工监督对 AI 安全与治理产品线有参考价值，但不涉及基础设施平台。",
       "evidence_level": "公开页面提取",
       "proof": {
         "analysts": [
           {
-            "value": "Daryl Plummer",
-            "quote": "said Daryl Plummer, Vice President, Distinguished Analyst, Gartner Fellow and Chief of Research"
-          },
-          {
-            "value": "Whit Andrews",
-            "quote": "said Whit Andrews, Vice President and Distinguished Analyst at Gartner"
+            "value": "Robert Blaisdell",
+            "quote": "We spoke with Robert Blaisdell, VP Analyst in the Gartner Sales Practice"
           }
         ],
         "published": {
-          "value": "2026-12-15",
-          "quote": "STAMFORD, Conn., December 15, 2026"
+          "value": "2026-12-09",
+          "quote": "STAMFORD, Conn., December 9, 2026"
         },
         "updated": {
           "value": null,
@@ -118,28 +203,28 @@
         },
         "research_type": {
           "value": "Press Release",
-          "quote": "Gartner, Inc., a business and technology insights company, has released its AI Frontier Vendor Landscape research"
+          "quote": "Members of the media can reference this material in articles with proper attribution to Gartner."
         },
         "access": {
           "value": "paid",
-          "quote": "Additional details are available to Gartner clients in the report, AI Frontier Vendor Landscape."
+          "quote": "Gartner clients can learn more in the research note: The CSO Guide to Gartner AI Themes: Decisions to Make Now and in the Next 18 Months."
         }
       },
-      "status": "本周新增"
+      "status": "补充背景"
     },
     {
       "reading": {
-        "tier": "priority",
-        "note": "该预测量化了AI推理应用因加速器容量约束而调整部署的规模，影响产品容量与多云部署规划。"
+        "tier": "lead",
+        "note": "尚缺可核对的公开结论。"
       },
-      "id": "81f3e12e46994e68",
-      "url": "https://gartner.com/en/newsroom/press-releases/2026-12-17-gartner-says-ai-infrastructure-shortages-will-force-enterprises-to-rethink-where-and-how-workloads-are-deployed",
+      "id": "187f22e4d98c6b25",
+      "url": "https://gcom.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-17-gartner-says-ai-infrastructure-shortages-will-force-enterprises-to-rethink-where-and-how-workloads-are-deployed",
       "title": "Gartner Says AI Infrastructure Shortages Will Force Enterprises to Rethink Where and How Workloads Are Deployed",
-      "title_zh": "Gartner表示AI基础设施短缺将迫使企业重新思考工作负载的部署位置和方式",
+      "title_zh": "Gartner称AI基础设施短缺将迫使企业重新思考工作负载在何处部署以及如何部署",
       "topics": [
+        "Cloud / Private & Hybrid",
         "Cloud Management & FinOps",
-        "AI Infrastructure",
-        "Cloud / Private & Hybrid"
+        "AI Infrastructure"
       ],
       "analysts": [
         "Douglas Toombs"
@@ -148,15 +233,9 @@
       "updated": null,
       "research_type": "未知",
       "access": "未知",
-      "summary": "Gartner预测，在云容量受限地区运营的企业中，30%将在2029年前被迫对工作负载部署和放置策略做出非计划变更；到2027年底，多达50%拥有AI推理应用的企业将因首选云区域的加速器容量约束而推迟、缩减或迁移至少一个部署，高于2026年的不足10%。",
-      "outline": [
-        "AI基础设施需求超过可用容量，企业可能面临更长等待时间和更少部署选择",
-        "云容量受限的原因：土地审批、电网连接、电力基础设施、数据中心建设和社区反对等复杂供应链",
-        "企业需要多区域架构、次级云登陆区和多云策略来保持灵活性",
-        "多云策略不一定自动消除容量风险，替代区域可能带来延迟、监管和数据主权问题",
-        "I&O领导者应转向思考如何应对云容量短缺，并与提供商定期讨论容量和未来需求"
-      ],
-      "why": "（推断）该预测直接关系到企业AI工作负载部署、多云与区域策略，以及云管理产品的规划。",
+      "summary": "Gartner指出，AI算力需求增速超过云商扩容速度，云区域容量紧张将迫使企业调整工作负载部署与安置。新闻稿称到2029年，容量受限区域的30%企业将被迫做出计划外部署变更；到2027年底，多达50%的AI推理企业因加速器容量约束而延迟、缩减或迁移至少一个部署。",
+      "outline": [],
+      "why": "推断：与私有云/混合云及多区域工作负载安置策略直接相关，可用于容量规划与可移植性路线决策。",
       "evidence_level": "公开页面提取",
       "proof": {
         "analysts": [
@@ -175,863 +254,11 @@
         },
         "research_type": {
           "value": "Press Release",
-          "quote": "Gartner, Inc., a business and technology insights company, predicts that 30% of enterprises operating in capacity-constrained cloud regions will be forced to make unplanned changes to workload deployment and placement strategies by 2029."
-        },
-        "access": {
-          "value": "free",
-          "quote": "Media may reference this material with proper attribution to Gartner."
-        }
-      },
-      "status": "本周新增"
-    },
-    {
-      "reading": {
-        "tier": "priority",
-        "note": "为产品规划提供容量短缺的量化预测与部署策略调整信号。"
-      },
-      "id": "2b6e66a6dd95d1e8",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-17-gartner-says-ai-infrastructure-shortages-will-force-enterprises-to-rethink-where-and-how-workloads-are-deployed",
-      "title": "Gartner Says AI Infrastructure Shortages Will Force Enterprises to Rethink Where and How Workloads Are Deployed",
-      "title_zh": "Gartner称AI基础设施短缺将迫使企业重新思考工作负载部署的地点与方式",
-      "topics": [
-        "AI Infrastructure",
-        "Cloud / Private & Hybrid",
-        "Cloud Management & FinOps"
-      ],
-      "analysts": [
-        "Douglas Toombs"
-      ],
-      "published": "2026-12-17",
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner预测AI需求将超过云容量，到2029年三成受限区域的企业被迫调整工作负载部署；到2027年底多达半数AI推理企业因加速器短缺推迟、缩减或迁移部署。建议企业建立跨区域可移植性与灵活性，并定期与云厂商沟通容量需求。",
-      "outline": [],
-      "why": "（推断）该新闻稿给出AI容量短缺的时间表与比例预测，可用于评估多云/混合部署与工作负载可移植性需求。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [
-          {
-            "value": "Douglas Toombs",
-            "quote": "We spoke with Douglas Toombs, VP Analyst at Gartner, about how infrastructure and operations (I&O) leaders should prepare for emerging cloud capacity risks."
-          }
-        ],
-        "published": {
-          "value": "2026-12-17",
-          "quote": "STAMFORD, Conn., December 17, 2026"
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Press Release",
-          "quote": "Gartner, Inc., a business and technology insights company, predicts that 30% of enterprises operating in capacity-constrained cloud regions will be forced to make unplanned changes to workload deployment and placement strategies by 2029."
-        },
-        "access": {
-          "value": "free",
-          "quote": "Media may reference this material with proper attribution to Gartner."
-        }
-      },
-      "status": "本周新增"
-    },
-    {
-      "reading": {
-        "tier": "reference",
-        "note": "适合作为向企业客户及董事会阐释AI技术投资治理与成本回报的沟通框架参考。"
-      },
-      "id": "6dc84fd2238368f6",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-says-cfos-must-rebuild-bod-confidence",
-      "title": "Gartner Says CFOs Must Rebuild the Board of Directors’ Confidence in AI and Technology Investments",
-      "title_zh": "Gartner称首席财务官必须重建董事会对人工智能与技术投资的信心",
-      "topics": [
-        "Cloud Management & FinOps"
-      ],
-      "analysts": [
-        "Dymah Paige"
-      ],
-      "published": "2026-12-15",
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner分析师撰文指出，随着企业扩大人工智能及其他新兴技术投资，董事会对投资能否得到有效治理并创造价值日益担忧。首席财务官应充当桥梁，将技术支出与业务成果挂钩，推动企业级技术组合战略，并向董事会说明决策逻辑。",
-      "outline": [
-        "董事会为何对技术投资有效性不满",
-        "首席财务官作为技术与董事会之间的桥梁",
-        "将技术投资转化为业务价值",
-        "以组合视角评估技术投资",
-        "让董事参与管理层的决策过程",
-        "面向Gartner客户与非客户的补充资源"
-      ],
-      "why": "（推断）对云管理和FinOps类的投资者沟通与董事会汇报有参考价值，但不涉及具体产品功能。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [
-          {
-            "value": "Dymah Paige",
-            "quote": "Dymah Paige  \nDirector Analyst, Gartner"
-          }
-        ],
-        "published": {
-          "value": "2026-12-15",
-          "quote": "Stamford, Conn., December 15, 2026"
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Press Release",
-          "quote": "Members of the media can reference this material in articles with proper attribution to Gartner."
-        },
-        "access": {
-          "value": "paid",
-          "quote": "Additional information is available to Gartner clients in 3 Steps to Strengthen Board Confidence in Technology Investments. Non clients can read The CFO Report."
-        }
-      },
-      "status": "本周新增"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "可作为AI落地从试验转向运营的行业信号，但主体是营销AI回报，与所列云及基础设施主题关联有限。"
-      },
-      "id": "ccb3c1c67d1438cc",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-survey-finds-only-30-percent-of-cmos-achieve-expected-returns-from-ai-investments",
-      "title": "Gartner Survey Finds Only 30% of CMOs Achieve Expected Returns from AI Investments",
-      "title_zh": "Gartner调查发现仅30%的CMO从AI投资中获得预期回报",
-      "topics": [
-        "Agentic AI"
-      ],
-      "analysts": [
-        "Carlos Guerrero"
-      ],
-      "published": "2026-12-15",
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner于2026年7月至8月调查了408位高级营销领导者，发现仅30%的首席营销官从AI投资中获得预期回报。高绩效组织更可能将AI能力完全落地，而非停留在广泛试验阶段。",
-      "outline": [],
-      "why": "推断：这属于营销职能的AI采用与回报话题，对AI基础设施产品线的采购决策关联较弱，仅提供AI落地成熟度的间接背景。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [
-          {
-            "value": "Carlos Guerrero",
-            "quote": "said Carlos Guerrero, VP Analyst in the Gartner Marketing practice"
-          }
-        ],
-        "published": {
-          "value": "2026-12-15",
-          "quote": "STAMFORD, Conn., December 15, 2026"
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Press Release",
-          "quote": "Gartner Survey Finds Only 30% of CMOs Achieve Expected Returns from AI Investments"
-        },
-        "access": {
-          "value": "unknown",
-          "quote": "Gartner clients can read more in the report How High-Performing CMOs Realize AI Returns."
-        }
-      },
-      "status": "本周新增"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "公开摘要仅给出方向性提示，缺少具体功能分析与评估证据，可作为AI FinOps趋势线索。"
-      },
-      "id": "e047919f8d17eeb8",
-      "url": "https://www.gartner.com/en/documents/8650397",
-      "title": "First Take: Microsoft AI FinOps Strives to Connect Rising AI Costs to Enterprise Value",
-      "title_zh": "首个观点：微软AI FinOps力求将不断上升的AI成本与企业价值相连接",
-      "topics": [
-        "Cloud Management & FinOps",
-        "Agentic AI"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": "2026-11-30",
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner首个观点指出，CDAO正被推动从成本报告转向AI价值管理，但企业尚未做好准备，因此面临艰巨挑战。负责AI成本的领导者应先建立AI FinOps与价值管理规范，再评估工具需求，以判断微软新功能是否适合自身。",
-      "outline": [],
-      "why": "（推断）该文虽未给出具体发现，但指出了企业导入AI FinOps时先建制度、后选工具的顺序，对我方云管理与FinOps产品面向AI成本的定位有参考价值。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": "2026-11-30",
-          "quote": "Last Updated: 30 November 2026"
-        },
-        "research_type": {
-          "value": "First Take",
-          "quote": "First Take: Microsoft AI FinOps Strives to Connect Rising AI Costs to Enterprise Value"
+          "quote": "Gartner Says AI Infrastructure Shortages Will Force Enterprises to Rethink Where and How Workloads Are Deployed"
         },
         "access": {
           "value": "unknown",
           "quote": ""
-        }
-      },
-      "status": "元数据变化·待核实"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "公开证据仅有标题和Gartner研究简介，无法据此判断战略内容或价值，需获取正文后再评估。"
-      },
-      "id": "fe1c366fa611eff0",
-      "url": "https://www.gartner.com/en/documents/8388281",
-      "title": "2027 Strategy Deck for AI-Ready Multicloud and Hybrid Cloud Implementation",
-      "title_zh": "2027年面向AI就绪的多云与混合云实施战略演示文稿",
-      "topics": [
-        "Cloud / Private & Hybrid",
-        "Cloud Management & FinOps",
-        "AI Infrastructure"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "公开页面仅显示标题，指2027年面向AI就绪的多云与混合云实施战略演示文稿；正文为Gartner研究的一般性说明，未提供具体调研内容。",
-      "outline": [],
-      "why": "公开文本缺少实质发现，仅凭标题可判断其与多云及混合云实施规划相关，但无法支撑具体决策，属线索类。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "unknown",
-          "quote": ""
-        },
-        "access": {
-          "value": "unknown",
-          "quote": ""
-        }
-      },
-      "status": "首次发现·日期未知"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "仅有标题，缺少可核验的内容，暂作为AI智能体安全治理方向的线索。"
-      },
-      "id": "900d37419b9288fb",
-      "url": "https://www.gartner.com/en/documents/8548710",
-      "title": "AI Agent Security: Roadmap for Bolstering AI Coworking Governance",
-      "title_zh": "AI智能体安全：加强AI协作治理的路线图",
-      "topics": [
-        "AI Security",
-        "Agentic AI"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "公开摘要仅显示标题，主题为AI智能体安全，提出加强AI协作治理的路线图；无更多正文信息可供概括。",
-      "outline": [],
-      "why": "（推断）标题直接指向AI智能体协作的安全治理，与AI Security议题相关，但仅有标题，无法核验具体结论，暂作线索保留。",
-      "evidence_level": "搜索摘要",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "unknown",
-          "quote": ""
-        },
-        "access": {
-          "value": "unknown",
-          "quote": ""
-        }
-      },
-      "status": "首次发现·日期未知"
-    },
-    {
-      "reading": {
-        "tier": "reference",
-        "note": "可作为FinOps工具功能评估的背景参考，但公开页面缺少具体厂商内容。"
-      },
-      "id": "60beb74508b6b0b9",
-      "url": "https://www.gartner.com/en/documents/8639197",
-      "title": "Critical Capabilities for Cloud and AI Financial Management Tools",
-      "title_zh": "云与人工智能财务管理工具的关键能力",
-      "topics": [
-        "Cloud Management & FinOps"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner发布云与AI财务管理工具的关键能力研究，补充魔力象限分析，深入评估多厂商产品如何满足具体功能需求，而非厂商整体市场定位。",
-      "outline": [],
-      "why": "（推断）该研究可帮助企业评估FinOps工具对具体功能需求的满足程度，辅助云成本管理产品的选型决策。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Critical Capabilities",
-          "quote": "Gartner Critical Capabilities research — wait exact quote: \"Gartner Critical Capabilities research complements Gartner Magic Quadrant™ analyses"
-        },
-        "access": {
-          "value": "unknown",
-          "quote": ""
-        }
-      },
-      "status": "首次发现·日期未知"
-    },
-    {
-      "reading": {
-        "tier": "reference",
-        "note": "有助于团队判断智能体运营所需的平台工程与评估能力建设方向。"
-      },
-      "id": "10307305d1daa83a",
-      "url": "https://www.gartner.com/en/documents/8306653",
-      "title": "Emerging Skills for Agentic AI Operations",
-      "title_zh": "智能体 AI 运营的新兴技能",
-      "topics": [
-        "Agentic AI"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "随着智能体 AI 扩展，I&O 技术人员需掌握监督智能体执行、人工判断与业务结果归属等新兴技能，角色将从任务自动化转向平台工程、持续评估与运营控制。",
-      "outline": [],
-      "why": "推断：为 AI 智能体运营的人才与平台能力规划提供参考，与 Agentic AI 及云基础设施运营方向相关。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "unknown",
-          "quote": ""
-        },
-        "access": {
-          "value": "unknown",
-          "quote": ""
-        }
-      },
-      "status": "首次发现·日期未知"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "公开页面无实质发现，仅供追踪AI平台与模型市场预测。"
-      },
-      "id": "21bae75646de9fb2",
-      "url": "https://www.gartner.com/en/documents/8747953",
-      "title": "Forecast: AI Platforms and Models, Worldwide, 2024-2030, 4Q26",
-      "title_zh": "预测：全球AI平台与模型，2024-2030年，2026年第4季度",
-      "topics": [
-        "AI Infrastructure"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "该Gartner报告为全球AI平台与模型市场的预测，覆盖2024至2030年，版本为2026年第四季度。公开页面仅提供Gartner研究的一般性说明，未披露具体预测数字或结论。",
-      "outline": [],
-      "why": "推断：AI平台与模型市场规模预测可支撑AI基础设施产品线的规划决策，但公开页面缺乏具体数据，仅可列为线索。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Forecast",
-          "quote": "Forecast: AI Platforms and Models, Worldwide, 2024-2030, 4Q26"
-        },
-        "access": {
-          "value": "unknown",
-          "quote": ""
-        }
-      },
-      "status": "首次发现·日期未知"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "仅凭标题和通用介绍可知其为公共云预测类研究，缺少可引用的实质发现。"
-      },
-      "id": "59a0e846000f044f",
-      "url": "https://www.gartner.com/en/documents/8743953",
-      "title": "Forecast: Public Cloud Services, Worldwide, 2024-2030, 4Q26",
-      "title_zh": "预测：全球公共云服务，2024-2030年，2026年第四季度",
-      "topics": [
-        "Cloud Management & FinOps"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner发布的全球公共云服务2024至2030年预测报告（2026年第四季度更新版）。公开页面仅含Gartner研究的通用介绍，未展示具体预测数据、细分市场或方法说明。",
-      "outline": [],
-      "why": "标题显示为公共云市场预测，可用于理解云服务支出趋势；但公开内容缺失，无法据此形成判断，仅作为线索。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Forecast",
-          "quote": "Forecast: Public Cloud Services, Worldwide, 2024-2030, 4Q26"
-        },
-        "access": {
-          "value": "unknown",
-          "quote": ""
-        }
-      },
-      "status": "首次发现·日期未知"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "主题与VMware替代及主权云高度相关，但仅有标题，缺少可支撑决策的公开发现。"
-      },
-      "id": "23cc17f4f04dc0bf",
-      "url": "https://www.gartner.com/en/documents/7518353",
-      "title": "Is Open Source the Answer for Sovereign Cloud and VMware Alternatives: The Hype, Hope, and Reality",
-      "title_zh": "开源是主权云和VMware替代方案的答案吗：炒作、希望与现实",
-      "topics": [
-        "Virtualization",
-        "Cloud / Private & Hybrid"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "该文档探讨开源方案能否作为主权云建设与VMware替代路径的现实选择，并区分其中的炒作、希望与现实。公开摘要未提供具体结论或方法细节。",
-      "outline": [],
-      "why": "推断：涉及VMware替代与主权云，对虚拟化及私有云产品定位有参考价值，但公开信息极少，仅能作为线索跟进。",
-      "evidence_level": "搜索摘要",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "unknown",
-          "quote": ""
-        },
-        "access": {
-          "value": "unknown",
-          "quote": ""
-        }
-      },
-      "status": "首次发现·日期未知"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "标题显示与AI时代的云战略重构相关，但缺少公开实质内容，需获取全文后再评估。"
-      },
-      "id": "0b67e8190ced92a3",
-      "url": "https://www.gartner.com/en/documents/7738157",
-      "title": "Rethink Your Cloud Strategy for the Age of AI in a Multipolar World",
-      "title_zh": "在多元极化世界中为人工智能时代重新思考云战略",
-      "topics": [
-        "Cloud / Private & Hybrid",
-        "Cloud Management & FinOps",
-        "Agentic AI"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "该页面仅为Gartner研究的通用介绍，标题指向在多元极化格局和AI时代重新审视云战略，但公开内容未提供可引用的具体发现或数据。",
-      "outline": [],
-      "why": "从标题看属于云战略与AI相关议题，但公开页面缺乏实质证据，仅作为线索，无法支撑具体产品决策。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "unknown",
-          "quote": ""
-        },
-        "access": {
-          "value": "unknown",
-          "quote": ""
-        }
-      },
-      "status": "首次发现·日期未知"
-    },
-    {
-      "reading": {
-        "tier": "reference",
-        "note": "可用于提醒客户本地许可成本与续约时机，但属采购财务议题，非产品线核心技术决策。"
-      },
-      "id": "f7a76acdd5a32d61",
-      "url": "https://www.gartner.com/en/documents/8708925",
-      "title": "First Take: Microsoft Costs Increase Again by Removing Price Levels for On-Premises Software",
-      "title_zh": "首个观察：微软不再为本地部署软件设置价格层级，成本再次上升",
-      "topics": [
-        "Cloud / Private & Hybrid"
-      ],
-      "analysts": [],
-      "published": null,
-      "updated": "2026-12-09",
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner指出，微软将从2027年3月1日起取消本地部署许可的批量折扣层级，可能导致基准成本上升18%至61%；建议IT采购负责人测算影响，并考虑提前承诺、替代采购或升级处理以缓解冲击。",
-      "outline": [],
-      "why": "（推断）面向本地部署/私有云采购的许可成本决策，与云与私有及混合主题直接相关，可支撑客户预算与续约策略沟通。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [],
-        "published": {
-          "value": null,
-          "quote": ""
-        },
-        "updated": {
-          "value": "2026-12-09",
-          "quote": "Last Updated: 09 December 2026"
-        },
-        "research_type": {
-          "value": "First Take",
-          "quote": "First Take: Microsoft Costs Increase Again by Removing Price Levels for On-Premises Software"
-        },
-        "access": {
-          "value": "unknown",
-          "quote": ""
-        }
-      },
-      "status": "补充背景"
-    },
-    {
-      "reading": {
-        "tier": "reference",
-        "note": "可用于了解欧洲IaaS与AI推理工作负载预算走势，属市场背景参考。"
-      },
-      "id": "4e70dc1a04a09082",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-24-gartner-forecasts-information-technology-spending-in-europe-to-grow-9-9-percent-in-2027",
-      "title": "Gartner Forecasts IT Spending in Europe to Grow 9.9% in 2027",
-      "title_zh": "高德纳预测：2027年欧洲IT支出将增长9.9%",
-      "topics": [
-        "Cloud Management & FinOps",
-        "AI Infrastructure",
-        "Agentic AI",
-        "Cloud / Private & Hybrid"
-      ],
-      "analysts": [
-        "John Lovelock",
-        "John-David Lovelock"
-      ],
-      "published": "2026-11-24",
-      "updated": null,
-      "research_type": "Forecast",
-      "access": "未知",
-      "summary": "高德纳预测2027年欧洲IT支出将达1.57万亿美元，同比增长9.9%，全球达7.35万亿美元、增15%。数据中心系统增速最快，IaaS以两位数增长，企业优先推理型工作负载；AI模型软件支出增长50%，软件采购将转向可编排跨组织工作流的智能体系统。",
-      "outline": [],
-      "why": "推断：这是区域性支出预测，可参考AI推理、IaaS与智能体软件再分配的预算走向，但与本产品线无直接决策点。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [
-          {
-            "value": "John-David Lovelock",
-            "quote": "said John-David Lovelock, Distinguished VP Analyst at Gartner"
-          },
-          {
-            "value": "John Lovelock",
-            "quote": "- John Lovelock, Distinguished VP Analyst at Gartner."
-          }
-        ],
-        "published": {
-          "value": "2026-11-24",
-          "quote": "STAMFORD, Conn., November 24, 2026"
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Forecast",
-          "quote": "according to the latest forecast by Gartner, Inc"
-        },
-        "access": {
-          "value": "paid",
-          "quote": "The most recent IT spending forecast research is available to Gartner clients in Gartner Market Databook, 3Q26."
-        }
-      },
-      "status": "补充背景"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "该调查面向采购职能而非IT基础设施，可作AI就绪度滞后于技术能力的旁证，但不足以支撑产品决策。"
-      },
-      "id": "8d72a0c042811982",
-      "url": "https://gcomdr.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers",
-      "title": "Gartner Survey Finds Cost Is Where AI Delivers the Least Value for Chief Procurement Officers",
-      "title_zh": "Gartner调查发现：成本是首席采购官从AI获得价值最少的领域",
-      "topics": [
-        "Agentic AI"
-      ],
-      "analysts": [
-        "Magnus Bergfors",
-        "Miguel Cossio"
-      ],
-      "published": "2026-12-01",
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner对213名采购高管的调查显示，仅23%的首席采购官认为AI在采购成本和商业成果上带来很高价值，低于员工生产力方面的34%；AI就绪度解释了价值差异的65%，组织在组织流程与治理等运营调整上明显滞后。",
-      "outline": [],
-      "why": "推断：内容聚焦采购职能的AI就绪度与价值衡量，与所列基础设施及AI安全产品线关联弱，仅可作为AI落地成熟度的间接参考。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [
-          {
-            "value": "Magnus Bergfors",
-            "quote": "said Magnus Bergfors, Senior Director Analyst in Gartner’s Supply Chain practice"
-          },
-          {
-            "value": "Miguel Cossio",
-            "quote": "said Miguel Cossio, Senior Director Analyst in Gartner’s Supply Chain practice"
-          }
-        ],
-        "published": {
-          "value": "2026-12-01",
-          "quote": "STAMFORD, Conn., December 1, 2026"
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Press Release",
-          "quote": "according to a survey by Gartner, Inc., a business and technology insights company"
-        },
-        "access": {
-          "value": "unknown",
-          "quote": "Gartner clients can read more in: CPO Navigator: Readiness Decides Who Gets Value From AI in Procurement."
-        }
-      },
-      "status": "补充背景"
-    },
-    {
-      "reading": {
-        "tier": "lead",
-        "note": "可用于了解企业AI代理落地时的组织就绪度与价值衡量方式，但并非云基础设施或AI平台直接证据。"
-      },
-      "id": "f70509ea9c96522f",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-01-gartner-survey-finds-cost-is-where-ai-delivers-the-least-value-for-chief-procurement-officers",
-      "title": "Gartner Survey Finds Cost Is Where AI Delivers the Least Value for Chief Procurement Officers",
-      "title_zh": "Gartner调查发现：对首席采购官而言，成本是AI创造价值最少的领域",
-      "topics": [
-        "Agentic AI"
-      ],
-      "analysts": [
-        "Magnus Bergfors",
-        "Miguel Cossio"
-      ],
-      "published": "2026-12-01",
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner对北美、西欧和亚太213名采购高管调查显示，AI在采购成本与商业成果上的高价值感知低于员工效率；组织就绪度是价值差异主因，高就绪度组织获得高价值的可能性约为低者的三倍。",
-      "outline": [],
-      "why": "推断：涉及企业AI采用与就绪度议题，但主体是采购职能，仅在AI代理能力与组织准备度层面与产品方向有间接关联。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [
-          {
-            "value": "Magnus Bergfors",
-            "quote": "“AI agent capabilities will outrun procurement’s ability to use them,” said Magnus Bergfors, Senior Director Analyst in Gartner’s Supply Chain practice."
-          },
-          {
-            "value": "Miguel Cossio",
-            "quote": "“CPOs who judge AI only on first-order returns, such as savings, will struggle to keep it funded,” said Miguel Cossio, Senior Director Analyst in Gartner’s Supply Chain practice."
-          }
-        ],
-        "published": {
-          "value": "2026-12-01",
-          "quote": "STAMFORD, Conn., December 1, 2026"
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Press Release",
-          "quote": "according to a survey by Gartner, Inc., a business and technology insights company."
-        },
-        "access": {
-          "value": "unknown",
-          "quote": "Gartner clients can read more in: CPO Navigator: Readiness Decides Who Gets Value From AI in Procurement."
-        }
-      },
-      "status": "补充背景"
-    },
-    {
-      "reading": {
-        "tier": "reference",
-        "note": "用于理解企业AI治理成熟度与人才、成本缺口，作为AI安全产品市场背景参考。"
-      },
-      "id": "8e2c6b54cb938ff1",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework",
-      "title": "Gartner Survey Finds Only 41% of Organizations Have a Formal AI Governance Framework",
-      "title_zh": "Gartner调研发现仅41%的组织拥有正式的AI治理框架",
-      "topics": [
-        "AI Security",
-        "Agentic AI"
-      ],
-      "analysts": [
-        "Cameron Roche"
-      ],
-      "published": "2026-12-14",
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "Gartner对697名AI领导者的调研显示，92%的组织在至少一个业务流程中使用AI，但仅41%具备正式治理框架。44%认为合格治理人才短缺是最大障碍；43%未将治理与合规成本纳入AI价值测算，仅15%同时追踪AI价值、总成本与未来成本预测。",
-      "outline": [],
-      "why": "推断：该调研揭示AI治理在人员、流程与经济性上的落地缺口，可为AI安全与Agentic AI治理产品定位及客户说服提供需求侧证据。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [
-          {
-            "value": "Cameron Roche",
-            "quote": "said Cameron Roche, Senior Director Analyst at Gartner"
-          }
-        ],
-        "published": {
-          "value": "2026-12-14",
-          "quote": "STAMFORD, Conn., December 14, 2026"
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Press Release",
-          "quote": "according to a survey by Gartner, Inc., a business and technology insights company"
-        },
-        "access": {
-          "value": "paid",
-          "quote": "Gartner clients can read more in AI Adoption Is Outpacing Governance: Establish Dedicated Accountability to Scale AI."
-        }
-      },
-      "status": "补充背景"
-    },
-    {
-      "reading": {
-        "tier": "peripheral",
-        "note": "研究聚焦于IT风险管理项目，与所列云、Kubernetes及AI基础设施产品方向仅有外围关联；其中网络安全风险暴露的表述可作背景线索，不构成产品决策依据。"
-      },
-      "id": "e4914787ffc9350a",
-      "url": "https://www.gartner.com/en/documents/6455907",
-      "title": "The State of IT Risk Management",
-      "title_zh": "IT风险管理现状",
-      "topics": [
-        "AI Security"
-      ],
-      "analysts": [
-        "Neeti Chandra",
-        "Vibhor Kapil"
-      ],
-      "published": "2025-05-09",
-      "updated": null,
-      "research_type": "未知",
-      "access": "未知",
-      "summary": "该研究关注网络安全的IT风险管理，探讨采用正式IT风险管理项目的组织如何持续掌握其最关键的技朮风险暴露，并以此作为高管优先事项之一进行基准对比。",
-      "outline": [],
-      "why": "推断：主题偏IT风险管理基础实践，与所列云、Kubernetes及AI基础设施等产品方向关联较弱，可作为背景参考而非决策依据。",
-      "evidence_level": "公开页面提取",
-      "proof": {
-        "analysts": [
-          {
-            "value": "Vibhor Kapil",
-            "quote": "Vibhor Kapil"
-          },
-          {
-            "value": "Neeti Chandra",
-            "quote": "Neeti Chandra"
-          }
-        ],
-        "published": {
-          "value": "2025-05-09",
-          "quote": "Published: 09 May 2025"
-        },
-        "updated": {
-          "value": null,
-          "quote": ""
-        },
-        "research_type": {
-          "value": "Insights",
-          "quote": "Included in Full Research"
-        },
-        "access": {
-          "value": "paid",
-          "quote": "Already a Gartner client?"
         }
       },
       "status": "补充背景"
@@ -1039,20 +266,7 @@
   ],
   "analysis": {
     "backreads": [],
-    "core": [
-      {
-        "text": "Gartner预测，到2027年底多达50%拥有AI推理应用的企业将因首选云区域的加速器容量约束而推迟、缩减或迁移至少一个部署（2026年不足10%）；到2029年，容量受限地区30%的企业将被迫对工作负载部署与放置策略做出非计划变更。推断：私有云/混合云与云管理产品需强化跨区域、跨云的推理工作负载放置与可移植性能力。",
-        "sources": [
-          "81f3e12e46994e68",
-          "2b6e66a6dd95d1e8"
-        ],
-        "topics": [
-          "AI Infrastructure",
-          "Cloud / Private & Hybrid",
-          "Cloud Management & FinOps"
-        ]
-      }
-    ],
+    "core": [],
     "themes": {
       "Cloud / Private & Hybrid": [],
       "Virtualization": [],
@@ -1063,39 +277,15 @@
       "Agentic AI": [],
       "AI Security": []
     },
-    "signals": [
-      {
-        "text": "Gartner对六家前沿AI厂商的十项能力评估显示，Google、Microsoft、AWS能力全面，Anthropic与OpenAI在治理与平台集成存在短板，NVIDIA尚未构成一体化供应商；同期调研显示仅41%组织具备正式AI治理框架，44%面临治理人才短缺。推断：企业选型AI基础设施时，治理与平台集成能力可能成为关键差异化因素，而非仅看模型能力。",
-        "sources": [
-          "e3d4042b5801ea5d",
-          "8e2c6b54cb938ff1"
-        ],
-        "topics": [
-          "AI Infrastructure",
-          "AI Security"
-        ]
-      },
-      {
-        "text": "Gartner预测到2027年底50%的AI推理企业将因首选云区域加速器约束调整部署，企业需采用多区域、次级登陆区与多云策略；但多云本身不自动消除容量风险，替代区域可能带来延迟、监管与数据主权问题。推断：跨区域工作负载可移植性规划需同时权衡容量、时延与合规约束，而非简单迁移。",
-        "sources": [
-          "81f3e12e46994e68",
-          "2b6e66a6dd95d1e8"
-        ],
-        "topics": [
-          "AI Infrastructure",
-          "Cloud / Private & Hybrid",
-          "Cloud Management & FinOps"
-        ]
-      }
-    ]
+    "signals": []
   },
   "errors": [],
   "stats": {
     "queries": 32,
-    "discovered": 46,
-    "processed": 46
+    "discovered": 26,
+    "processed": 26
   },
   "quality": "公开检索完成 · 不保证穷尽全部研究",
-  "new_count": 6,
-  "unchanged_count": 5
+  "new_count": 0,
+  "unchanged_count": 7
 }

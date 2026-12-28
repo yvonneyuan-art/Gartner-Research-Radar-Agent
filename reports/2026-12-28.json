@@ -1,0 +1,291 @@
+{
+  "initial": false,
+  "start": "2026-12-22",
+  "end": "2026-12-28",
+  "demo": false,
+  "topics": [
+    "Cloud / Private & Hybrid",
+    "Virtualization",
+    "HCI",
+    "Kubernetes",
+    "Cloud Management & FinOps",
+    "AI Infrastructure",
+    "Agentic AI",
+    "AI Security"
+  ],
+  "lookback_days": 30,
+  "created": "2026-12-28T15:40:28.831833+08:00",
+  "records": [
+    {
+      "reading": {
+        "tier": "lead",
+        "note": "仅能确认报告主题范围，公开页面无实质风险发现，宜作为线索跟踪。"
+      },
+      "id": "aa70dd145aab5f69",
+      "url": "https://www.gartner.com/en/documents/8728389",
+      "title": "4Q26 Emerging Risk Report",
+      "title_zh": "2026年第四季度新兴风险报告",
+      "topics": [
+        "Kubernetes",
+        "AI Infrastructure"
+      ],
+      "analysts": [],
+      "published": null,
+      "updated": null,
+      "research_type": "未知",
+      "access": "未知",
+      "summary": "页面显示这是Gartner一份名为《4Q26 Emerging Risk Report》的研究文档，标注涉及Kubernetes与AI基础设施主题；公开摘录仅为Gartner研究的通用说明，未给出报告实质内容。",
+      "outline": [],
+      "why": "（推断）新兴风险主题可能涉及Kubernetes与AI基础设施，但公开内容仅为通用介绍，缺乏可作决策依据的发现。",
+      "evidence_level": "公开页面提取",
+      "proof": {
+        "analysts": [],
+        "published": {
+          "value": null,
+          "quote": ""
+        },
+        "updated": {
+          "value": null,
+          "quote": ""
+        },
+        "research_type": {
+          "value": "unknown",
+          "quote": ""
+        },
+        "access": {
+          "value": "unknown",
+          "quote": ""
+        }
+      },
+      "status": "首次发现·日期未知"
+    },
+    {
+      "reading": {
+        "tier": "lead",
+        "note": "可作为I&O成熟度评分的线索，但当前公开内容不足以支持任何具体决策。"
+      },
+      "id": "f58b568720d3049b",
+      "url": "https://www.gartner.com/en/documents/8572073",
+      "title": "IT Score for Infrastructure and Operations",
+      "title_zh": "基础设施与运营IT评分",
+      "topics": [
+        "Cloud Management & FinOps"
+      ],
+      "analysts": [],
+      "published": null,
+      "updated": null,
+      "research_type": "未知",
+      "access": "未知",
+      "summary": "该页面仅提供Gartner研究的通用说明，提及专有研究、同行与行业最佳实践、趋势分析和量化建模，用于支持基础设施与运营的IT评分，未见具体研究内容或方法细节。",
+      "outline": [],
+      "why": "仅为通用研究介绍页，缺少可评估的具体发现；可作为I&O成熟度评估线索关注。",
+      "evidence_level": "公开页面提取",
+      "proof": {
+        "analysts": [],
+        "published": {
+          "value": null,
+          "quote": ""
+        },
+        "updated": {
+          "value": null,
+          "quote": ""
+        },
+        "research_type": {
+          "value": "unknown",
+          "quote": ""
+        },
+        "access": {
+          "value": "unknown",
+          "quote": ""
+        }
+      },
+      "status": "首次发现·日期未知"
+    },
+    {
+      "reading": {
+        "tier": "reference",
+        "note": "可用于比较前沿AI供应商在治理、平台集成与服务上的企业就绪差距，作为基础设施选型参考。"
+      },
+      "id": "f05c856c5b970c1b",
+      "url": "https://gcom.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-15-gartner-analyzes-ai-capabilities-of-the-worlds-most-influential-ai-frontier-model-vendors",
+      "title": "Gartner Analyzes AI Capabilities of the World’s Most Influential AI Frontier Model Vendors",
+      "title_zh": "Gartner分析全球最具影响力的AI前沿模型供应商的AI能力",
+      "topics": [
+        "AI Infrastructure",
+        "Cloud / Private & Hybrid",
+        "Agentic AI"
+      ],
+      "analysts": [
+        "Daryl Plummer",
+        "Whit Andrews"
+      ],
+      "published": "2026-12-15",
+      "updated": null,
+      "research_type": "未知",
+      "access": "未知",
+      "summary": "Gartner发布AI前沿供应商格局研究，由50余名分析师评估六家AI供应商在十个能力层级的表现，指出谷歌、微软和AWS能力广而成熟，阿里云亚太较强，Anthropic和OpenAI在治理、平台集成和服务上存在企业就绪差距，英伟达未纳入综合比较。",
+      "outline": [],
+      "why": "该研究有助于评估AI前沿模型供应商的企业就绪度与生态整合能力，间接关联AI基础设施选型。",
+      "evidence_level": "公开页面提取",
+      "proof": {
+        "analysts": [
+          {
+            "value": "Whit Andrews",
+            "quote": "said Whit Andrews, Vice President and Distinguished Analyst at Gartner"
+          },
+          {
+            "value": "Daryl Plummer",
+            "quote": "said Daryl Plummer, Vice President, Distinguished Analyst, Gartner Fellow and Chief of Research"
+          }
+        ],
+        "published": {
+          "value": "2026-12-15",
+          "quote": "STAMFORD, Conn., December 15, 2026"
+        },
+        "updated": {
+          "value": null,
+          "quote": ""
+        },
+        "research_type": {
+          "value": "Press Release",
+          "quote": "Gartner, Inc., a business and technology insights company, has released its AI Frontier Vendor Landscape research"
+        },
+        "access": {
+          "value": "paid",
+          "quote": "Additional details are available to Gartner clients in the report, AI Frontier Vendor Landscape."
+        }
+      },
+      "status": "补充背景"
+    },
+    {
+      "reading": {
+        "tier": "reference",
+        "note": "为代理式 AI 工作流的人工负责人、审查标准与升级权限提供治理框架，可供 AI 安全与治理客户沟通参考。"
+      },
+      "id": "1c68bd9224282282",
+      "url": "https://gcom.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-09-gartner-identifies-seven-ai-themes-every-chief-sales-officer-must-navigate",
+      "title": "Gartner Identifies Seven AI Themes Every Chief Sales Officer Must Navigate",
+      "title_zh": "Gartner 确定首席销售官必须应对的七个人工智能主题",
+      "topics": [
+        "Agentic AI",
+        "AI Security"
+      ],
+      "analysts": [
+        "Robert Blaisdell"
+      ],
+      "published": "2026-12-09",
+      "updated": null,
+      "research_type": "未知",
+      "access": "未知",
+      "summary": "Gartner 新闻稿根据对销售实践部门分析师的访谈，提出销售负责人需应对的七个人工智能主题，并分为需立即行动、中期准备和长期关注三类。其中强调为每个活跃的代理式销售工作流指定明确的人工负责人、审查标准和升级权限；并建议集中投资于少数高影响用例、将销售政策转化为机器可执行的规则，由人工监督高风险工作流。",
+      "outline": [
+        "需立即行动的两个主题：AI 重塑的组织与 AI 代理现实检验",
+        "中期准备：AI 优先组织的投资策略与 AI 价值差距实为风险差距",
+        "长期关注：波动性与主权、企业应用的未来、超越机器人的物理 AI",
+        "延伸阅读：Gartner 研究笔记《CSO 指南：人工智能主题——现在与未来18个月需做出的决策》"
+      ],
+      "why": "推断：面向销售领导者的 AI 主题清单，其中代理式 AI 的责任归属与治理、高风险工作流人工监督对 AI 安全与治理产品线有参考价值，但不涉及基础设施平台。",
+      "evidence_level": "公开页面提取",
+      "proof": {
+        "analysts": [
+          {
+            "value": "Robert Blaisdell",
+            "quote": "We spoke with Robert Blaisdell, VP Analyst in the Gartner Sales Practice"
+          }
+        ],
+        "published": {
+          "value": "2026-12-09",
+          "quote": "STAMFORD, Conn., December 9, 2026"
+        },
+        "updated": {
+          "value": null,
+          "quote": ""
+        },
+        "research_type": {
+          "value": "Press Release",
+          "quote": "Members of the media can reference this material in articles with proper attribution to Gartner."
+        },
+        "access": {
+          "value": "paid",
+          "quote": "Gartner clients can learn more in the research note: The CSO Guide to Gartner AI Themes: Decisions to Make Now and in the Next 18 Months."
+        }
+      },
+      "status": "补充背景"
+    },
+    {
+      "reading": {
+        "tier": "lead",
+        "note": "尚缺可核对的公开结论。"
+      },
+      "id": "187f22e4d98c6b25",
+      "url": "https://gcom.pdo.aws.gartner.com/en/newsroom/press-releases/2026-12-17-gartner-says-ai-infrastructure-shortages-will-force-enterprises-to-rethink-where-and-how-workloads-are-deployed",
+      "title": "Gartner Says AI Infrastructure Shortages Will Force Enterprises to Rethink Where and How Workloads Are Deployed",
+      "title_zh": "Gartner称AI基础设施短缺将迫使企业重新思考工作负载在何处部署以及如何部署",
+      "topics": [
+        "Cloud / Private & Hybrid",
+        "Cloud Management & FinOps",
+        "AI Infrastructure"
+      ],
+      "analysts": [
+        "Douglas Toombs"
+      ],
+      "published": "2026-12-17",
+      "updated": null,
+      "research_type": "未知",
+      "access": "未知",
+      "summary": "Gartner指出，AI算力需求增速超过云商扩容速度，云区域容量紧张将迫使企业调整工作负载部署与安置。新闻稿称到2029年，容量受限区域的30%企业将被迫做出计划外部署变更；到2027年底，多达50%的AI推理企业因加速器容量约束而延迟、缩减或迁移至少一个部署。",
+      "outline": [],
+      "why": "推断：与私有云/混合云及多区域工作负载安置策略直接相关，可用于容量规划与可移植性路线决策。",
+      "evidence_level": "公开页面提取",
+      "proof": {
+        "analysts": [
+          {
+            "value": "Douglas Toombs",
+            "quote": "Douglas Toombs, VP Analyst at Gartner"
+          }
+        ],
+        "published": {
+          "value": "2026-12-17",
+          "quote": "STAMFORD, Conn., December 17, 2026"
+        },
+        "updated": {
+          "value": null,
+          "quote": ""
+        },
+        "research_type": {
+          "value": "Press Release",
+          "quote": "Gartner Says AI Infrastructure Shortages Will Force Enterprises to Rethink Where and How Workloads Are Deployed"
+        },
+        "access": {
+          "value": "unknown",
+          "quote": ""
+        }
+      },
+      "status": "补充背景"
+    }
+  ],
+  "analysis": {
+    "backreads": [],
+    "core": [],
+    "themes": {
+      "Cloud / Private & Hybrid": [],
+      "Virtualization": [],
+      "HCI": [],
+      "Kubernetes": [],
+      "Cloud Management & FinOps": [],
+      "AI Infrastructure": [],
+      "Agentic AI": [],
+      "AI Security": []
+    },
+    "signals": []
+  },
+  "errors": [],
+  "stats": {
+    "queries": 32,
+    "discovered": 26,
+    "processed": 26
+  },
+  "quality": "公开检索完成 · 不保证穷尽全部研究",
+  "new_count": 0,
+  "unchanged_count": 7
+}
